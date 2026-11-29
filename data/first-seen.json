@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-11-28",
+  "snapshot": "2026-11-29",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -18274,6 +18274,12 @@
       "unconfirmed": [
         "https://job-boards.greenhouse.io/appdirect/jobs/8939253002"
       ]
+    },
+    "2026-11-29": {
+      "confirmed": [
+        "https://jobs.ashbyhq.com/bitstack/232b0ef4-83b7-44ca-80d8-09eef2a9ff0c"
+      ],
+      "unconfirmed": []
     }
   }
 }
