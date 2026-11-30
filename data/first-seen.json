@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-11-29",
+  "snapshot": "2026-11-30",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -18278,6 +18278,15 @@
     "2026-11-29": {
       "confirmed": [
         "https://jobs.ashbyhq.com/bitstack/232b0ef4-83b7-44ca-80d8-09eef2a9ff0c"
+      ],
+      "unconfirmed": []
+    },
+    "2026-11-30": {
+      "confirmed": [
+        "https://jobs.ashbyhq.com/heidihealth.com.au/a2e3f712-0921-4b4b-a561-8ed80b11d8e6",
+        "https://jobs.ashbyhq.com/heidihealth.com.au/d3bc9b4f-4cd5-4537-96b2-a66ae1fecf60",
+        "https://jobs.ashbyhq.com/horizon3ai/b4b1c163-3e73-4ff3-96b5-9570fafbf1b3",
+        "https://tulip.co/careers/job-posting/?gh_jid=8218865003"
       ],
       "unconfirmed": []
     }
