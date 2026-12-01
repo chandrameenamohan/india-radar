@@ -3,8 +3,8 @@
   "checked": 799,
   "unchecked": 2227,
   "counts": {
-    "listed": 362,
-    "no-target-roles": 437,
+    "listed": 357,
+    "no-target-roles": 442,
     "slug-unresolved": 2203,
     "probe-failed": 0,
     "empty-board-unverified": 11,
@@ -87,7 +87,6 @@
     "Cross River Bank",
     "Culture Amp",
     "Curri",
-    "Cursor",
     "Cyberhaven",
     "Databricks",
     "Dataiku",
@@ -138,7 +137,6 @@
     "GitLab",
     "Glean",
     "GoCardless",
-    "Goodfire",
     "Grafana Labs",
     "Granola",
     "Groww",
@@ -208,7 +206,6 @@
     "Matillion",
     "May Mobility",
     "MeltPlan",
-    "Mem0",
     "Mercor",
     "Meter",
     "Meticulous",
@@ -317,7 +314,6 @@
     "Stripe",
     "Substack",
     "SumUp",
-    "Suno",
     "Supabase",
     "Symphony",
     "Tailscale",
@@ -346,7 +342,6 @@
     "Tulip",
     "Turing",
     "Twin Health",
-    "Twitch",
     "Typeface",
     "Vanta",
     "Vectra Networks",
@@ -717,7 +712,7 @@
     "BlockFi": "slug-unresolved",
     "Blockchain.com": "slug-unresolved",
     "Blockratize": "slug-unresolved",
-    "Blockstream": "slug-unresolved",
+    "Blockstream": "no-target-roles",
     "Blocktool": "slug-unresolved",
     "Bloom Institute of Technology": "slug-unresolved",
     "BloomThat": "slug-unresolved",
@@ -1040,7 +1035,7 @@
     "Curebase": "slug-unresolved",
     "Current": "no-target-roles",
     "Curri": "listed",
-    "Cursor": "listed",
+    "Cursor": "slug-unresolved",
     "Curtsy": "slug-unresolved",
     "Custora": "slug-unresolved",
     "Cyan Robotics": "slug-unresolved",
@@ -1499,7 +1494,7 @@
     "GoodGrain": "slug-unresolved",
     "GoodLeap": "no-target-roles",
     "Goodcover": "slug-unresolved",
-    "Goodfire": "listed",
+    "Goodfire": "no-target-roles",
     "Goodfire AI": "slug-unresolved",
     "Gotrade": "slug-unresolved",
     "GovDash": "no-target-roles",
@@ -2000,7 +1995,7 @@
     "Meesho": "slug-unresolved",
     "Mellohead": "slug-unresolved",
     "MeltPlan": "listed",
-    "Mem0": "listed",
+    "Mem0": "no-target-roles",
     "Membrion": "slug-unresolved",
     "Memfault": "no-target-roles",
     "Mending Health": "slug-unresolved",
@@ -2927,7 +2922,7 @@
     "Sunbit": "slug-unresolved",
     "Sunday App": "slug-unresolved",
     "Sunfolding": "slug-unresolved",
-    "Suno": "listed",
+    "Suno": "no-target-roles",
     "Supabase": "listed",
     "Super": "no-target-roles",
     "Super League Enterprise": "slug-unresolved",
@@ -3101,7 +3096,7 @@
     "Turnstile Software": "slug-unresolved",
     "Tutor Intelligence": "slug-unresolved",
     "Twin Health": "listed",
-    "Twitch": "listed",
+    "Twitch": "no-target-roles",
     "Two Dots": "slug-unresolved",
     "Two Six Technologies Holdings": "slug-unresolved",
     "Tycho AI": "slug-unresolved",
@@ -3403,11 +3398,17 @@
     "xLight": "slug-unresolved",
     "zeroheight": "slug-unresolved"
   },
-  "departed": {},
+  "departed": {
+    "Cursor": "slug-unresolved",
+    "Goodfire": "no-target-roles",
+    "Mem0": "no-target-roles",
+    "Suno": "no-target-roles",
+    "Twitch": "no-target-roles"
+  },
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1208,
-    "slug_unresolved_without_website": 995
+    "slug_unresolved_with_website": 1207,
+    "slug_unresolved_without_website": 996
   },
   "shared_boards": {
     "Bright": "BrightAI",
@@ -3425,8 +3426,8 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 117,
-    "United Kingdom": 260,
+    "India": 115,
+    "United Kingdom": 257,
     "Ireland": 53,
     "Germany": 96,
     "Netherlands": 45,
@@ -3436,8 +3437,8 @@
     "Denmark": 15,
     "Norway": 9,
     "Finland": 10,
-    "Japan": 64,
-    "Singapore": 72,
+    "Japan": 63,
+    "Singapore": 71,
     "Australia": 89,
     "New Zealand": 5
   },
@@ -4557,33 +4558,6 @@
         ]
       },
       {
-        "name": "Clear Street",
-        "confidence": "exact",
-        "why": "silent; 2 companies reach the exact tier",
-        "candidates": [
-          {
-            "number": "06767387",
-            "name": "CLEAR STREET LTD",
-            "status": "dissolved",
-            "incorporated": "2008-12-08",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          },
-          {
-            "number": "15000549",
-            "name": "CLEAR STREET UK LIMITED",
-            "status": "active",
-            "incorporated": "2023-07-13",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
         "name": "Clipboard",
         "confidence": "exact",
         "why": "silent; 3 companies reach the exact tier",
@@ -4857,33 +4831,6 @@
             "name": "CULTURE AMP LIMITED",
             "status": "active",
             "incorporated": "2016-03-17",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
-        "name": "Cursor",
-        "confidence": "exact",
-        "why": "no website; 2 companies reach the exact tier",
-        "candidates": [
-          {
-            "number": "06432552",
-            "name": "CURSOR LIMITED",
-            "status": "active",
-            "incorporated": "2007-11-20",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          },
-          {
-            "number": "01841483",
-            "name": "CURSOR LIMITED",
-            "status": "dissolved",
-            "incorporated": "1984-08-16",
             "locality": "",
             "postcode": "",
             "sic": [],
@@ -6896,6 +6843,33 @@
             "name": "SCANDIT LTD",
             "status": "active",
             "incorporated": "2017-07-14",
+            "locality": "",
+            "postcode": "",
+            "sic": [],
+            "kind": ""
+          }
+        ]
+      },
+      {
+        "name": "Shift",
+        "confidence": "exact",
+        "why": "silent; 2 companies reach the exact tier",
+        "candidates": [
+          {
+            "number": "14368604",
+            "name": "SHIFT LTD",
+            "status": "active",
+            "incorporated": "2022-09-21",
+            "locality": "",
+            "postcode": "",
+            "sic": [],
+            "kind": ""
+          },
+          {
+            "number": "11895043",
+            "name": "SHIFT LIMITED",
+            "status": "dissolved",
+            "incorporated": "2019-03-20",
             "locality": "",
             "postcode": "",
             "sic": [],
