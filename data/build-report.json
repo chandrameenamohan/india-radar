@@ -3,11 +3,11 @@
   "checked": 799,
   "unchecked": 2227,
   "counts": {
-    "listed": 357,
-    "no-target-roles": 442,
-    "slug-unresolved": 2203,
+    "listed": 358,
+    "no-target-roles": 441,
+    "slug-unresolved": 2204,
     "probe-failed": 0,
-    "empty-board-unverified": 11,
+    "empty-board-unverified": 10,
     "not-qualified": 0,
     "another-companys-board": 13
   },
@@ -52,6 +52,7 @@
     "Baseten",
     "Beamery",
     "Benchling",
+    "BetterUp",
     "BitPanda",
     "Bitmovin",
     "Bitstack",
@@ -59,6 +60,7 @@
     "Bolna",
     "Braze",
     "CAIS",
+    "Cambly",
     "Campfire",
     "Canary Technologies",
     "CarbonChain",
@@ -86,7 +88,6 @@
     "Cribl",
     "Cross River Bank",
     "Culture Amp",
-    "Curri",
     "Cyberhaven",
     "Databricks",
     "Dataiku",
@@ -207,6 +208,7 @@
     "May Mobility",
     "MeltPlan",
     "Mercor",
+    "Meru Health",
     "Meter",
     "Meticulous",
     "MindTickle",
@@ -279,7 +281,6 @@
     "Ripple",
     "Roboflow",
     "Rogo",
-    "SFOX",
     "SOLIDROAD",
     "SambaNova Systems",
     "Sarvam",
@@ -672,7 +673,7 @@
     "Berbix": "slug-unresolved",
     "BetHog": "slug-unresolved",
     "BetterComp": "slug-unresolved",
-    "BetterUp": "no-target-roles",
+    "BetterUp": "listed",
     "Betterfly": "slug-unresolved",
     "Betterment": "no-target-roles",
     "Beyond Identity": "no-target-roles",
@@ -808,7 +809,7 @@
     "Camber": "no-target-roles",
     "Cambio": "no-target-roles",
     "Cambium Biomaterials": "slug-unresolved",
-    "Cambly": "no-target-roles",
+    "Cambly": "listed",
     "Cambridge Mobile Telematics": "no-target-roles",
     "Cambridge Terahertz": "slug-unresolved",
     "Cameo": "no-target-roles",
@@ -1034,7 +1035,7 @@
     "Curative": "slug-unresolved",
     "Curebase": "slug-unresolved",
     "Current": "no-target-roles",
-    "Curri": "listed",
+    "Curri": "no-target-roles",
     "Cursor": "slug-unresolved",
     "Curtsy": "slug-unresolved",
     "Custora": "slug-unresolved",
@@ -2004,7 +2005,7 @@
     "Mercury": "no-target-roles",
     "Mercury Technologies": "slug-unresolved",
     "Merkle Manufactory": "slug-unresolved",
-    "Meru Health": "no-target-roles",
+    "Meru Health": "listed",
     "Mesa Quantum Systems": "slug-unresolved",
     "MessageBird": "slug-unresolved",
     "Meta": "slug-unresolved",
@@ -2347,7 +2348,7 @@
     "Pascal Research": "slug-unresolved",
     "Passage Health": "slug-unresolved",
     "Passionfroot": "listed",
-    "PatSnap": "empty-board-unverified",
+    "PatSnap": "slug-unresolved",
     "Pathmind": "slug-unresolved",
     "Pathrise": "slug-unresolved",
     "PatientFi": "slug-unresolved",
@@ -2670,7 +2671,7 @@
     "SEALSQ": "slug-unresolved",
     "SEER Intel Holdings": "slug-unresolved",
     "SES": "no-target-roles",
-    "SFOX": "listed",
+    "SFOX": "no-target-roles",
     "SIERRA INTERNATIONAL NETWORK": "slug-unresolved",
     "SIMSALASIM": "slug-unresolved",
     "SIZABLE ENERGY": "slug-unresolved",
@@ -3399,15 +3400,12 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "Cursor": "slug-unresolved",
-    "Goodfire": "no-target-roles",
-    "Mem0": "no-target-roles",
-    "Suno": "no-target-roles",
-    "Twitch": "no-target-roles"
+    "Curri": "no-target-roles",
+    "SFOX": "no-target-roles"
   },
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1207,
+    "slug_unresolved_with_website": 1208,
     "slug_unresolved_without_website": 996
   },
   "shared_boards": {
@@ -3426,21 +3424,21 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 115,
-    "United Kingdom": 257,
+    "India": 114,
+    "United Kingdom": 256,
     "Ireland": 53,
-    "Germany": 96,
-    "Netherlands": 45,
-    "France": 58,
+    "Germany": 94,
+    "Netherlands": 44,
+    "France": 57,
     "Spain": 65,
-    "Sweden": 32,
+    "Sweden": 33,
     "Denmark": 15,
     "Norway": 9,
-    "Finland": 10,
+    "Finland": 11,
     "Japan": 63,
     "Singapore": 71,
-    "Australia": 89,
-    "New Zealand": 5
+    "Australia": 87,
+    "New Zealand": 6
   },
   "mca": {
     "records": 24102,
@@ -3771,19 +3769,6 @@
             "name": "PARKER AVERY INDIA PRIVATE LIMITED",
             "incorporated": "2023-04-25",
             "address": "S. No. 257/1/2, Florencia,Flat No. C-404, Kaspate Wasti, Wakad,Haveli,Pune,Maharashtra,411057-India",
-            "status": "Active"
-          }
-        ]
-      },
-      {
-        "name": "Payward",
-        "confidence": "prefix",
-        "candidates": [
-          {
-            "cin": "U62013HR2025FTC134684",
-            "name": "PAYWARD TRADING INDIA PRIVATE LIMITED",
-            "incorporated": "2025-08-01",
-            "address": "Plot No 19 Second Floor,,Park,Info City, Sec 33,,Sadar Bazar,Gurgaon,Haryana,122001-India",
             "status": "Active"
           }
         ]
@@ -4340,23 +4325,6 @@
             "name": "BENCHLING UK LTD",
             "status": "active",
             "incorporated": "2021-12-06",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
-        "name": "Bitmovin",
-        "confidence": "exact",
-        "why": "unreachable; one exact-tier name match",
-        "candidates": [
-          {
-            "number": "11066428",
-            "name": "BITMOVIN UK LIMITED",
-            "status": "active",
-            "incorporated": "2017-11-15",
             "locality": "",
             "postcode": "",
             "sic": [],
