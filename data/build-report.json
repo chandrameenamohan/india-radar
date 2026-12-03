@@ -1,12 +1,12 @@
 {
   "corpus_size": 3026,
-  "checked": 799,
-  "unchecked": 2227,
+  "checked": 797,
+  "unchecked": 2229,
   "counts": {
-    "listed": 358,
-    "no-target-roles": 441,
-    "slug-unresolved": 2204,
-    "probe-failed": 0,
+    "listed": 355,
+    "no-target-roles": 442,
+    "slug-unresolved": 2205,
+    "probe-failed": 1,
     "empty-board-unverified": 10,
     "not-qualified": 0,
     "another-companys-board": 13
@@ -28,12 +28,10 @@
     "AlphaSense",
     "Ambient.ai",
     "Amperity",
-    "Anchorage Digital",
     "Andela",
     "Anima",
     "Anthropic",
     "Anyscale",
-    "Apollo.io",
     "AppDirect",
     "Applied Intuition",
     "AppsFlyer",
@@ -132,7 +130,6 @@
     "FullStory",
     "Fundamental",
     "Gather AI",
-    "Gauntlet Networks",
     "General Intuition",
     "Giga",
     "GitLab",
@@ -510,7 +507,7 @@
     "Amplifier": "slug-unresolved",
     "Amplitude": "slug-unresolved",
     "Anaconda": "slug-unresolved",
-    "Anchorage Digital": "listed",
+    "Anchorage Digital": "probe-failed",
     "Andalusia Labs": "slug-unresolved",
     "Andela": "listed",
     "Anduril": "slug-unresolved",
@@ -526,7 +523,7 @@
     "Apeiron Labs": "slug-unresolved",
     "Apiphani": "no-target-roles",
     "Apollo": "no-target-roles",
-    "Apollo.io": "listed",
+    "Apollo.io": "slug-unresolved",
     "AppDirect": "listed",
     "AppWork Technologies": "slug-unresolved",
     "Applause Group": "slug-unresolved",
@@ -1445,7 +1442,7 @@
     "Garage": "no-target-roles",
     "Garage Technologies": "slug-unresolved",
     "Gather AI": "listed",
-    "Gauntlet Networks": "listed",
+    "Gauntlet Networks": "no-target-roles",
     "Gecko Robotics": "no-target-roles",
     "Gem": "slug-unresolved",
     "Gemnote": "slug-unresolved",
@@ -3400,12 +3397,13 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "Curri": "no-target-roles",
-    "SFOX": "no-target-roles"
+    "Anchorage Digital": "probe-failed",
+    "Apollo.io": "slug-unresolved",
+    "Gauntlet Networks": "no-target-roles"
   },
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1208,
+    "slug_unresolved_with_website": 1209,
     "slug_unresolved_without_website": 996
   },
   "shared_boards": {
@@ -3424,20 +3422,20 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 114,
-    "United Kingdom": 256,
-    "Ireland": 53,
+    "India": 113,
+    "United Kingdom": 253,
+    "Ireland": 51,
     "Germany": 94,
     "Netherlands": 44,
     "France": 57,
-    "Spain": 65,
+    "Spain": 67,
     "Sweden": 33,
     "Denmark": 15,
     "Norway": 9,
     "Finland": 11,
-    "Japan": 63,
+    "Japan": 64,
     "Singapore": 71,
-    "Australia": 87,
+    "Australia": 89,
     "New Zealand": 6
   },
   "mca": {
