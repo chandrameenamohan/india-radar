@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-05",
+  "snapshot": "2026-12-06",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -18837,6 +18837,16 @@
         "https://jobs.ashbyhq.com/contrast-security/dce2776d-d233-4710-be27-6eddb003cccd",
         "https://www.lookout.com/careers/job-post?gh_jid=8439484"
       ]
+    },
+    "2026-12-06": {
+      "confirmed": [
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=8428818002",
+        "https://job-boards.greenhouse.io/karat/jobs/8973448002",
+        "https://job-boards.greenhouse.io/pendo/jobs/8959693002",
+        "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1",
+        "https://jobs.ashbyhq.com/conveo/a63c7f2c-f1d6-4c8b-9a79-9a3adc3a2133"
+      ],
+      "unconfirmed": []
     }
   }
 }

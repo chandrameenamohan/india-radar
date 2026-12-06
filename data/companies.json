@@ -1,6 +1,6 @@
 {
   "schema_version": 10,
-  "snapshot": "2026-12-05",
+  "snapshot": "2026-12-06",
   "integrity": {
     "corpus_size": 3026,
     "checked": 797,
@@ -874,7 +874,7 @@
             "Spain"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -888,7 +888,7 @@
             "Japan"
           ],
           "workplace": null,
-          "department": "Community Support",
+          "department": "CS",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -972,7 +972,7 @@
             "India"
           ],
           "workplace": null,
-          "department": "Operations",
+          "department": "Business Operations",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -986,7 +986,7 @@
             "United Kingdom"
           ],
           "workplace": null,
-          "department": "Software Engineering",
+          "department": "Engineering",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1000,7 +1000,7 @@
             "Spain"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1014,7 +1014,7 @@
             "Germany"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1028,7 +1028,7 @@
             "United Kingdom"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1042,7 +1042,7 @@
             "France"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1056,7 +1056,7 @@
             "Spain"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1070,7 +1070,7 @@
             "Ireland"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1084,7 +1084,7 @@
             "Ireland"
           ],
           "workplace": null,
-          "department": "Community Support",
+          "department": "CS",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1098,7 +1098,7 @@
             "India"
           ],
           "workplace": null,
-          "department": "Operations",
+          "department": "Business Operations",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1112,7 +1112,7 @@
             "Spain"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1126,7 +1126,7 @@
             "France"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1140,7 +1140,7 @@
             "France"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1168,7 +1168,7 @@
             "United Kingdom"
           ],
           "workplace": null,
-          "department": "Business Development",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1182,7 +1182,7 @@
             "France"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1196,7 +1196,7 @@
             "Germany"
           ],
           "workplace": null,
-          "department": "Business Development",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1210,7 +1210,7 @@
             "France"
           ],
           "workplace": null,
-          "department": "Business Development",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1238,7 +1238,7 @@
             "Spain"
           ],
           "workplace": null,
-          "department": "Business Development",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1252,7 +1252,7 @@
             "Spain"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1266,7 +1266,7 @@
             "United Kingdom"
           ],
           "workplace": null,
-          "department": "Business Development",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1294,7 +1294,7 @@
             "Singapore"
           ],
           "workplace": null,
-          "department": "Public Policy",
+          "department": "Public Policy & Communications",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1378,7 +1378,7 @@
             "Japan"
           ],
           "workplace": null,
-          "department": "Business Development",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1392,7 +1392,7 @@
             "France"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1406,7 +1406,7 @@
             "Spain"
           ],
           "workplace": null,
-          "department": "Communications",
+          "department": "Public Policy & Communications",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1448,7 +1448,7 @@
             "France"
           ],
           "workplace": null,
-          "department": "Communications",
+          "department": "Public Policy & Communications",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1462,7 +1462,7 @@
             "France"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1476,7 +1476,7 @@
             "Netherlands"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1490,7 +1490,7 @@
             "United Kingdom"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1504,7 +1504,7 @@
             "Germany"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1518,7 +1518,7 @@
             "Spain"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1532,7 +1532,7 @@
             "India"
           ],
           "workplace": null,
-          "department": "Community Support",
+          "department": "CS",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1546,7 +1546,7 @@
             "India"
           ],
           "workplace": null,
-          "department": "Community Support",
+          "department": "CS",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1560,7 +1560,7 @@
             "United Kingdom"
           ],
           "workplace": null,
-          "department": "Business Development",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1574,7 +1574,7 @@
             "Australia"
           ],
           "workplace": null,
-          "department": "Business Development",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1588,7 +1588,7 @@
             "Japan"
           ],
           "workplace": null,
-          "department": "Sales",
+          "department": "Geos",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1630,7 +1630,7 @@
             "United Kingdom"
           ],
           "workplace": null,
-          "department": "Security",
+          "department": "Engineering",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1644,7 +1644,7 @@
             "India"
           ],
           "workplace": "remote",
-          "department": "Software Engineering",
+          "department": "Engineering",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1658,7 +1658,7 @@
             "India"
           ],
           "workplace": null,
-          "department": "Community Support",
+          "department": "CS",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1714,7 +1714,7 @@
             "United Kingdom"
           ],
           "workplace": null,
-          "department": "Software Engineering",
+          "department": "Engineering",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1728,7 +1728,7 @@
             "India"
           ],
           "workplace": null,
-          "department": "Community Support",
+          "department": "CS",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1742,7 +1742,7 @@
             "Ireland"
           ],
           "workplace": null,
-          "department": "Community Support",
+          "department": "CS",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -1756,7 +1756,7 @@
             "India"
           ],
           "workplace": "remote",
-          "department": "Software Engineering",
+          "department": "Engineering",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -4437,20 +4437,6 @@
         },
         {
           "title": "Applied AI Architect",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
-          "locations": [
-            "Sydney, Australia"
-          ],
-          "countries": [
-            "Australia"
-          ],
-          "workplace": null,
-          "department": "Applied AI",
-          "visa": "yes",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Applied AI Architect",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
           "locations": [
             "Bangalore, India"
@@ -4492,8 +4478,8 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Applied AI Architect, Beneficial Deployment",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+          "title": "Applied AI Architect",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5450798008",
           "locations": [
             "Sydney, Australia"
           ],
@@ -4513,6 +4499,20 @@
           ],
           "countries": [
             "India"
+          ],
+          "workplace": null,
+          "department": "Applied AI",
+          "visa": "yes",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Applied AI Architect, Beneficial Deployment",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486780008",
+          "locations": [
+            "Sydney, Australia"
+          ],
+          "countries": [
+            "Australia"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -4549,20 +4549,6 @@
         },
         {
           "title": "Applied AI Architect, Industries",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
-          "locations": [
-            "Paris, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Applied AI",
-          "visa": "yes",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Applied AI Architect, Industries",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
           "locations": [
             "London, UK"
@@ -4577,12 +4563,54 @@
         },
         {
           "title": "Applied AI Architect, Industries",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
+          "locations": [
+            "Paris, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Applied AI",
+          "visa": "yes",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Applied AI Architect, Industries",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390778008",
           "locations": [
             "Munich, Germany"
           ],
           "countries": [
             "Germany"
+          ],
+          "workplace": null,
+          "department": "Applied AI",
+          "visa": "yes",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Applied AI Architect, Partnerships",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008",
+          "locations": [
+            "London, UK"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Applied AI",
+          "visa": "yes",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Applied AI Architect, Partnerships",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
+          "locations": [
+            "Sydney, Australia"
+          ],
+          "countries": [
+            "Australia"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -4611,34 +4639,6 @@
           ],
           "countries": [
             "Germany"
-          ],
-          "workplace": null,
-          "department": "Applied AI",
-          "visa": "yes",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Applied AI Architect, Partnerships",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
-          "locations": [
-            "Sydney, Australia"
-          ],
-          "countries": [
-            "Australia"
-          ],
-          "workplace": null,
-          "department": "Applied AI",
-          "visa": "yes",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Applied AI Architect, Partnerships",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008",
-          "locations": [
-            "London, UK"
-          ],
-          "countries": [
-            "United Kingdom"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -5137,12 +5137,12 @@
         },
         {
           "title": "Finance & Strategy, Deal Strategy",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
           "locations": [
-            "London, UK"
+            "Dublin, IE"
           ],
           "countries": [
-            "United Kingdom"
+            "Ireland"
           ],
           "workplace": null,
           "department": "Finance",
@@ -5151,12 +5151,12 @@
         },
         {
           "title": "Finance & Strategy, Deal Strategy",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5437933008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433843008",
           "locations": [
-            "Dublin, IE"
+            "London, UK"
           ],
           "countries": [
-            "Ireland"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Finance",
@@ -5193,6 +5193,20 @@
         },
         {
           "title": "Forward Deployed Engineer",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
+          "locations": [
+            "Munich, Germany"
+          ],
+          "countries": [
+            "Germany"
+          ],
+          "workplace": null,
+          "department": "Applied AI",
+          "visa": "yes",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Forward Deployed Engineer",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391021008",
           "locations": [
             "Paris, France"
@@ -5213,20 +5227,6 @@
           ],
           "countries": [
             "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Applied AI",
-          "visa": "yes",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Forward Deployed Engineer",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5391016008",
-          "locations": [
-            "Munich, Germany"
-          ],
-          "countries": [
-            "Germany"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -5445,12 +5445,12 @@
         },
         {
           "title": "Manager, Forward Deployed Engineering",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
           "locations": [
-            "London, UK"
+            "Paris, France"
           ],
           "countries": [
-            "United Kingdom"
+            "France"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -5473,12 +5473,12 @@
         },
         {
           "title": "Manager, Forward Deployed Engineering",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5471721008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008",
           "locations": [
-            "Paris, France"
+            "London, UK"
           ],
           "countries": [
-            "France"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -5683,12 +5683,12 @@
         },
         {
           "title": "Regional Research Economist, Economic Research",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
           "locations": [
-            "Singapore"
+            "Bangalore, India"
           ],
           "countries": [
-            "Singapore"
+            "India"
           ],
           "workplace": null,
           "department": "Public Benefit",
@@ -5697,12 +5697,12 @@
         },
         {
           "title": "Regional Research Economist, Economic Research",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
           "locations": [
-            "Sydney, Australia"
+            "Singapore"
           ],
           "countries": [
-            "Australia"
+            "Singapore"
           ],
           "workplace": null,
           "department": "Public Benefit",
@@ -5725,12 +5725,12 @@
         },
         {
           "title": "Regional Research Economist, Economic Research",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460524008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
           "locations": [
-            "Bangalore, India"
+            "Sydney, Australia"
           ],
           "countries": [
-            "India"
+            "Australia"
           ],
           "workplace": null,
           "department": "Public Benefit",
@@ -14517,12 +14517,12 @@
         },
         {
           "title": "Enterprise Account Executive",
-          "url": "https://job-boards.greenhouse.io/chainguard/jobs/4714160006",
+          "url": "https://job-boards.greenhouse.io/chainguard/jobs/4702610006",
           "locations": [
-            "Singapore - Remote"
+            "India - Remote"
           ],
           "countries": [
-            "Singapore"
+            "India"
           ],
           "workplace": "remote",
           "department": "International Sales",
@@ -14531,12 +14531,12 @@
         },
         {
           "title": "Enterprise Account Executive",
-          "url": "https://job-boards.greenhouse.io/chainguard/jobs/4702610006",
+          "url": "https://job-boards.greenhouse.io/chainguard/jobs/4714160006",
           "locations": [
-            "India - Remote"
+            "Singapore - Remote"
           ],
           "countries": [
-            "India"
+            "Singapore"
           ],
           "workplace": "remote",
           "department": "International Sales",
@@ -18167,6 +18167,20 @@
           "hire_from_abroad": "unknown"
         },
         {
+          "title": "Senior Product Designer (Information Design)",
+          "url": "https://jobs.ashbyhq.com/conveo/a63c7f2c-f1d6-4c8b-9a79-9a3adc3a2133",
+          "locations": [
+            "London"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": "hybrid",
+          "department": "Product & Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
           "title": "People Operations Manager (London)",
           "url": "https://jobs.ashbyhq.com/conveo/7d3d21b4-d5a8-4f9f-9635-cc47e9e37881",
           "locations": [
@@ -19421,12 +19435,12 @@
         },
         {
           "title": "Delivery Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860663002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8813844002",
           "locations": [
-            "Stockholm, Sweden"
+            "Tokyo, Japan"
           ],
           "countries": [
-            "Sweden"
+            "Japan"
           ],
           "workplace": null,
           "department": "Delivery Solutions Architects",
@@ -19491,20 +19505,6 @@
         },
         {
           "title": "Delivery Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8813844002",
-          "locations": [
-            "Tokyo, Japan"
-          ],
-          "countries": [
-            "Japan"
-          ],
-          "workplace": null,
-          "department": "Delivery Solutions Architects",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Delivery Solutions Architect",
           "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870718002",
           "locations": [
             "Munich, Germany; Z\u00fcrich, Switzerland"
@@ -19514,6 +19514,20 @@
           ],
           "workplace": null,
           "department": "Field Engineering - FE Invested DSA",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Delivery Solutions Architect",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8860663002",
+          "locations": [
+            "Stockholm, Sweden"
+          ],
+          "countries": [
+            "Sweden"
+          ],
+          "workplace": null,
+          "department": "Delivery Solutions Architects",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -19533,54 +19547,12 @@
         },
         {
           "title": "Deployment Strategist",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922945002",
-          "locations": [
-            "Sydney, Australia"
-          ],
-          "countries": [
-            "Australia"
-          ],
-          "workplace": null,
-          "department": "Professional Services Operations",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Deployment Strategist",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630011002",
-          "locations": [
-            "India"
-          ],
-          "countries": [
-            "India"
-          ],
-          "workplace": null,
-          "department": "Professional Services Operations",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Deployment Strategist",
           "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960976002",
           "locations": [
             "Munich, Germany"
           ],
           "countries": [
             "Germany"
-          ],
-          "workplace": null,
-          "department": "Professional Services Operations",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Deployment Strategist",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960960002",
-          "locations": [
-            "Amsterdam, Netherlands"
-          ],
-          "countries": [
-            "Netherlands"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -19603,12 +19575,26 @@
         },
         {
           "title": "Deployment Strategist",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8630011002",
           "locations": [
-            "London, United Kingdom"
+            "India"
           ],
           "countries": [
-            "United Kingdom"
+            "India"
+          ],
+          "workplace": null,
+          "department": "Professional Services Operations",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Deployment Strategist",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922945002",
+          "locations": [
+            "Sydney, Australia"
+          ],
+          "countries": [
+            "Australia"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -19623,6 +19609,34 @@
           ],
           "countries": [
             "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Professional Services Operations",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Deployment Strategist",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002",
+          "locations": [
+            "London, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Professional Services Operations",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Deployment Strategist",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8960960002",
+          "locations": [
+            "Amsterdam, Netherlands"
+          ],
+          "countries": [
+            "Netherlands"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -20079,6 +20093,20 @@
         },
         {
           "title": "GTM Talent Sourcer (Contract)",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200547002",
+          "locations": [
+            "Sydney, Australia"
+          ],
+          "countries": [
+            "Australia"
+          ],
+          "workplace": null,
+          "department": "Recruiting",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "GTM Talent Sourcer (Contract)",
           "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8546786002",
           "locations": [
             "Singapore"
@@ -20099,20 +20127,6 @@
           ],
           "countries": [
             "Japan"
-          ],
-          "workplace": null,
-          "department": "Recruiting",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "GTM Talent Sourcer (Contract)",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200547002",
-          "locations": [
-            "Sydney, Australia"
-          ],
-          "countries": [
-            "Australia"
           ],
           "workplace": null,
           "department": "Recruiting",
@@ -20177,12 +20191,12 @@
         },
         {
           "title": "Lakebase Sales Specialist",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569594002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569533002",
           "locations": [
-            "Singapore"
+            "Stockholm, Sweden"
           ],
           "countries": [
-            "Singapore"
+            "Sweden"
           ],
           "workplace": null,
           "department": "HQ Management",
@@ -20205,12 +20219,12 @@
         },
         {
           "title": "Lakebase Sales Specialist",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569533002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569594002",
           "locations": [
-            "Stockholm, Sweden"
+            "Singapore"
           ],
           "countries": [
-            "Sweden"
+            "Singapore"
           ],
           "workplace": null,
           "department": "HQ Management",
@@ -20331,40 +20345,12 @@
         },
         {
           "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
           "locations": [
-            "Remote - France"
+            "Remote - Germany"
           ],
           "countries": [
-            "France"
-          ],
-          "workplace": "remote",
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
-          "locations": [
-            "Remote - Sweden"
-          ],
-          "countries": [
-            "Sweden"
-          ],
-          "workplace": "remote",
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002",
-          "locations": [
-            "Remote - United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
+            "Germany"
           ],
           "workplace": "remote",
           "department": "Field Engineering - Other",
@@ -20387,12 +20373,40 @@
         },
         {
           "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
           "locations": [
-            "Remote - Germany"
+            "Remote - Sweden"
           ],
           "countries": [
-            "Germany"
+            "Sweden"
+          ],
+          "workplace": "remote",
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
+          "locations": [
+            "Remote - France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": "remote",
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002",
+          "locations": [
+            "Remote - United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
           ],
           "workplace": "remote",
           "department": "Field Engineering - Other",
@@ -20513,20 +20527,6 @@
         },
         {
           "title": "Manager, Forward Deployed Engineering",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002",
-          "locations": [
-            "Remote - India"
-          ],
-          "countries": [
-            "India"
-          ],
-          "workplace": "remote",
-          "department": "Professional Services Operations",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Manager, Forward Deployed Engineering",
           "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8445817002",
           "locations": [
             "Sydney, Australia"
@@ -20535,6 +20535,20 @@
             "Australia"
           ],
           "workplace": null,
+          "department": "Professional Services Operations",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Manager, Forward Deployed Engineering",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002",
+          "locations": [
+            "Remote - India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": "remote",
           "department": "Professional Services Operations",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
@@ -20863,12 +20877,12 @@
         },
         {
           "title": "Senior Delivery Partner Manager, Services",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002",
           "locations": [
-            "London, United Kingdom"
+            "Paris, France"
           ],
           "countries": [
-            "United Kingdom"
+            "France"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -20877,12 +20891,12 @@
         },
         {
           "title": "Senior Delivery Partner Manager, Services",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002",
           "locations": [
-            "Paris, France"
+            "London, United Kingdom"
           ],
           "countries": [
-            "France"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -20905,12 +20919,12 @@
         },
         {
           "title": "Senior Engagement Manager, Forward Deployed Engineering",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002",
           "locations": [
-            "Amsterdam, Netherlands"
+            "London, United Kingdom"
           ],
           "countries": [
-            "Netherlands"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -20919,12 +20933,12 @@
         },
         {
           "title": "Senior Engagement Manager, Forward Deployed Engineering",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002",
           "locations": [
-            "London, United Kingdom"
+            "Amsterdam, Netherlands"
           ],
           "countries": [
-            "United Kingdom"
+            "Netherlands"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -20989,12 +21003,12 @@
         },
         {
           "title": "Senior Manager, AI Forward Deployed Engineering",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937360002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948900002",
           "locations": [
-            "Amsterdam, Netherlands"
+            "Paris, France"
           ],
           "countries": [
-            "Netherlands"
+            "France"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -21003,12 +21017,12 @@
         },
         {
           "title": "Senior Manager, AI Forward Deployed Engineering",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948900002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937360002",
           "locations": [
-            "Paris, France"
+            "Amsterdam, Netherlands"
           ],
           "countries": [
-            "France"
+            "Netherlands"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -21073,12 +21087,12 @@
         },
         {
           "title": "Senior Manager, Capability Engineering & Customer Training, EMEA",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964093002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963388002",
           "locations": [
-            "Amsterdam, Netherlands"
+            "London, United Kingdom"
           ],
           "countries": [
-            "Netherlands"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Education & Training",
@@ -21087,12 +21101,12 @@
         },
         {
           "title": "Senior Manager, Capability Engineering & Customer Training, EMEA",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8963388002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8964093002",
           "locations": [
-            "London, United Kingdom"
+            "Amsterdam, Netherlands"
           ],
           "countries": [
-            "United Kingdom"
+            "Netherlands"
           ],
           "workplace": null,
           "department": "Education & Training",
@@ -21269,12 +21283,12 @@
         },
         {
           "title": "Senior Solutions Architect - Digital Natives",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002",
           "locations": [
-            "Sweden"
+            "Finland"
           ],
           "countries": [
-            "Sweden"
+            "Finland"
           ],
           "workplace": null,
           "department": "Field Engineering - Other",
@@ -21283,12 +21297,12 @@
         },
         {
           "title": "Senior Solutions Architect - Digital Natives",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002",
           "locations": [
-            "Finland"
+            "Sweden"
           ],
           "countries": [
-            "Finland"
+            "Sweden"
           ],
           "workplace": null,
           "department": "Field Engineering - Other",
@@ -21367,12 +21381,12 @@
         },
         {
           "title": "Senior Solutions Architect - Lakebase",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8567991002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932964002",
           "locations": [
-            "Amsterdam, Netherlands"
+            "Stockholm, Sweden"
           ],
           "countries": [
-            "Netherlands"
+            "Sweden"
           ],
           "workplace": null,
           "department": "Field Engineering - Other",
@@ -21381,12 +21395,12 @@
         },
         {
           "title": "Senior Solutions Architect - Lakebase",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932964002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8567991002",
           "locations": [
-            "Stockholm, Sweden"
+            "Amsterdam, Netherlands"
           ],
           "countries": [
-            "Sweden"
+            "Netherlands"
           ],
           "workplace": null,
           "department": "Field Engineering - Other",
@@ -21535,6 +21549,20 @@
         },
         {
           "title": "Senior Staff Software Engineer (Backend)",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651326002",
+          "locations": [
+            "Bengaluru, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Executive Engineering - Pipeline",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Senior Staff Software Engineer (Backend)",
           "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002",
           "locations": [
             "Bengaluru, India"
@@ -21548,13 +21576,13 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Senior Staff Software Engineer (Backend)",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651326002",
+          "title": "Senior Staff Software Engineer - Delta",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002",
           "locations": [
-            "Bengaluru, India"
+            "London, United Kingdom"
           ],
           "countries": [
-            "India"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Executive Engineering - Pipeline",
@@ -21577,20 +21605,6 @@
         },
         {
           "title": "Senior Staff Software Engineer - Delta",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002",
-          "locations": [
-            "Amsterdam, Netherlands"
-          ],
-          "countries": [
-            "Netherlands"
-          ],
-          "workplace": null,
-          "department": "Executive Engineering - Pipeline",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Senior Staff Software Engineer - Delta",
           "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002",
           "locations": [
             "Berlin, Germany"
@@ -21605,12 +21619,12 @@
         },
         {
           "title": "Senior Staff Software Engineer - Delta",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002",
           "locations": [
-            "London, United Kingdom"
+            "Amsterdam, Netherlands"
           ],
           "countries": [
-            "United Kingdom"
+            "Netherlands"
           ],
           "workplace": null,
           "department": "Executive Engineering - Pipeline",
@@ -21801,6 +21815,104 @@
         },
         {
           "title": "Solutions Architect",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885069002",
+          "locations": [
+            "Bengaluru, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Solutions Architect",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874892002",
+          "locations": [
+            "Australia"
+          ],
+          "countries": [
+            "Australia"
+          ],
+          "workplace": null,
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Solutions Architect",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002",
+          "locations": [
+            "Singapore"
+          ],
+          "countries": [
+            "Singapore"
+          ],
+          "workplace": null,
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Solutions Architect",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8608603002",
+          "locations": [
+            "Munich, Germany"
+          ],
+          "countries": [
+            "Germany"
+          ],
+          "workplace": null,
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Solutions Architect",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8919008002",
+          "locations": [
+            "Germany; Munich, Germany"
+          ],
+          "countries": [
+            "Germany"
+          ],
+          "workplace": null,
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Solutions Architect",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937362002",
+          "locations": [
+            "Denmark"
+          ],
+          "countries": [
+            "Denmark"
+          ],
+          "workplace": null,
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Solutions Architect",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934786002",
+          "locations": [
+            "Stockholm, Sweden"
+          ],
+          "countries": [
+            "Sweden"
+          ],
+          "workplace": null,
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Solutions Architect",
           "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8795446002",
           "locations": [
             "Bengaluru, India"
@@ -21829,12 +21941,12 @@
         },
         {
           "title": "Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934786002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8603684002",
           "locations": [
-            "Stockholm, Sweden"
+            "Auckland, New Zealand"
           ],
           "countries": [
-            "Sweden"
+            "New Zealand"
           ],
           "workplace": null,
           "department": "Field Engineering - Other",
@@ -21857,104 +21969,6 @@
         },
         {
           "title": "Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8919008002",
-          "locations": [
-            "Germany; Munich, Germany"
-          ],
-          "countries": [
-            "Germany"
-          ],
-          "workplace": null,
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937350002",
-          "locations": [
-            "Singapore"
-          ],
-          "countries": [
-            "Singapore"
-          ],
-          "workplace": null,
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937362002",
-          "locations": [
-            "Denmark"
-          ],
-          "countries": [
-            "Denmark"
-          ],
-          "workplace": null,
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885069002",
-          "locations": [
-            "Bengaluru, India"
-          ],
-          "countries": [
-            "India"
-          ],
-          "workplace": null,
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8608603002",
-          "locations": [
-            "Munich, Germany"
-          ],
-          "countries": [
-            "Germany"
-          ],
-          "workplace": null,
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874892002",
-          "locations": [
-            "Australia"
-          ],
-          "countries": [
-            "Australia"
-          ],
-          "workplace": null,
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8603684002",
-          "locations": [
-            "Auckland, New Zealand"
-          ],
-          "countries": [
-            "New Zealand"
-          ],
-          "workplace": null,
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Solutions Architect",
           "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8437008002",
           "locations": [
             "Queensland, Australia"
@@ -21969,7 +21983,7 @@
         },
         {
           "title": "Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937350002",
           "locations": [
             "Singapore"
           ],
@@ -21997,20 +22011,6 @@
         },
         {
           "title": "Solutions Architect, CustomerLake",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967229002",
-          "locations": [
-            "Amsterdam, Netherlands"
-          ],
-          "countries": [
-            "Netherlands"
-          ],
-          "workplace": null,
-          "department": "Field Engineering - Unassigned and Exec",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Solutions Architect, CustomerLake",
           "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967232002",
           "locations": [
             "Berlin, Germany; Munich, Germany"
@@ -22025,12 +22025,12 @@
         },
         {
           "title": "Solutions Architect, CustomerLake",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927851002",
           "locations": [
-            "Paris, France"
+            "London, United Kingdom"
           ],
           "countries": [
-            "France"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Field Engineering - Unassigned and Exec",
@@ -22039,12 +22039,26 @@
         },
         {
           "title": "Solutions Architect, CustomerLake",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927851002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967229002",
           "locations": [
-            "London, United Kingdom"
+            "Amsterdam, Netherlands"
           ],
           "countries": [
-            "United Kingdom"
+            "Netherlands"
+          ],
+          "workplace": null,
+          "department": "Field Engineering - Unassigned and Exec",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Solutions Architect, CustomerLake",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002",
+          "locations": [
+            "Paris, France"
+          ],
+          "countries": [
+            "France"
           ],
           "workplace": null,
           "department": "Field Engineering - Unassigned and Exec",
@@ -22277,9 +22291,9 @@
         },
         {
           "title": "Specialist Solutions Architect - AI/ML",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
           "locations": [
-            "Mumbai, India"
+            "Bengaluru, India"
           ],
           "countries": [
             "India"
@@ -22291,9 +22305,9 @@
         },
         {
           "title": "Specialist Solutions Architect - AI/ML",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002",
           "locations": [
-            "Bengaluru, India"
+            "Mumbai, India"
           ],
           "countries": [
             "India"
@@ -22361,12 +22375,12 @@
         },
         {
           "title": "Sr. Delivery Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8849858002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8583353002",
           "locations": [
-            "Singapore"
+            "Tokyo, Japan"
           ],
           "countries": [
-            "Singapore"
+            "Japan"
           ],
           "workplace": null,
           "department": "Delivery Solutions Architects",
@@ -22375,12 +22389,12 @@
         },
         {
           "title": "Sr. Delivery Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8583353002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8849858002",
           "locations": [
-            "Tokyo, Japan"
+            "Singapore"
           ],
           "countries": [
-            "Japan"
+            "Singapore"
           ],
           "workplace": null,
           "department": "Delivery Solutions Architects",
@@ -22445,12 +22459,12 @@
         },
         {
           "title": "Sr. Engagement Manager, FDE",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829903002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885045002",
           "locations": [
-            "Singapore"
+            "Munich, Germany; Z\u00fcrich, Switzerland"
           ],
           "countries": [
-            "Singapore"
+            "Germany"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -22459,12 +22473,12 @@
         },
         {
           "title": "Sr. Engagement Manager, FDE",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885045002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829903002",
           "locations": [
-            "Munich, Germany; Z\u00fcrich, Switzerland"
+            "Singapore"
           ],
           "countries": [
-            "Germany"
+            "Singapore"
           ],
           "workplace": null,
           "department": "Professional Services Operations",
@@ -22739,12 +22753,12 @@
         },
         {
           "title": "Sr. Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8753679002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785045002",
           "locations": [
-            "Sydney, Australia"
+            "Auckland, New Zealand"
           ],
           "countries": [
-            "Australia"
+            "New Zealand"
           ],
           "workplace": null,
           "department": "Field Engineering - Other",
@@ -22759,6 +22773,20 @@
           ],
           "countries": [
             "Australia"
+          ],
+          "workplace": null,
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Sr. Solutions Architect",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002",
+          "locations": [
+            "Singapore"
+          ],
+          "countries": [
+            "Singapore"
           ],
           "workplace": null,
           "department": "Field Engineering - Other",
@@ -22795,40 +22823,26 @@
         },
         {
           "title": "Sr. Solutions Architect",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8753679002",
+          "locations": [
+            "Sydney, Australia"
+          ],
+          "countries": [
+            "Australia"
+          ],
+          "workplace": null,
+          "department": "Field Engineering - Other",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Sr. Solutions Architect",
           "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720995002",
           "locations": [
             "Munich, Germany"
           ],
           "countries": [
             "Germany"
-          ],
-          "workplace": null,
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Sr. Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8785045002",
-          "locations": [
-            "Auckland, New Zealand"
-          ],
-          "countries": [
-            "New Zealand"
-          ],
-          "workplace": null,
-          "department": "Field Engineering - Other",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Sr. Solutions Architect",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002",
-          "locations": [
-            "Singapore"
-          ],
-          "countries": [
-            "Singapore"
           ],
           "workplace": null,
           "department": "Field Engineering - Other",
@@ -23130,16 +23144,16 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Staff Forward Deployed Engineer",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
+          "title": "Staff Developer Advocate",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8428818002",
           "locations": [
-            "Remote - India"
+            "Sydney, Australia"
           ],
           "countries": [
-            "India"
+            "Australia"
           ],
-          "workplace": "remote",
-          "department": "Professional Services Operations",
+          "workplace": null,
+          "department": "Product",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -23158,16 +23172,16 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Staff Product Manager",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649409002",
+          "title": "Staff Forward Deployed Engineer",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002",
           "locations": [
-            "Amsterdam, Netherlands"
+            "Remote - India"
           ],
           "countries": [
-            "Netherlands"
+            "India"
           ],
-          "workplace": null,
-          "department": "Product",
+          "workplace": "remote",
+          "department": "Professional Services Operations",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -23179,6 +23193,20 @@
           ],
           "countries": [
             "Germany"
+          ],
+          "workplace": null,
+          "department": "Product",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Staff Product Manager",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7649409002",
+          "locations": [
+            "Amsterdam, Netherlands"
+          ],
+          "countries": [
+            "Netherlands"
           ],
           "workplace": null,
           "department": "Product",
@@ -23224,12 +23252,12 @@
         },
         {
           "title": "Staff Software Engineer - Backend",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002",
           "locations": [
-            "Amsterdam, Netherlands"
+            "Berlin, Germany"
           ],
           "countries": [
-            "Netherlands"
+            "Germany"
           ],
           "workplace": null,
           "department": "Engineering - Pipeline",
@@ -23238,12 +23266,12 @@
         },
         {
           "title": "Staff Software Engineer - Backend",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002",
           "locations": [
-            "Berlin, Germany"
+            "Amsterdam, Netherlands"
           ],
           "countries": [
-            "Germany"
+            "Netherlands"
           ],
           "workplace": null,
           "department": "Engineering - Pipeline",
@@ -23322,7 +23350,7 @@
         },
         {
           "title": "Staff Software Engineer - Ingestion",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8201686002",
           "locations": [
             "Bengaluru, India"
           ],
@@ -23336,7 +23364,7 @@
         },
         {
           "title": "Staff Software Engineer - Ingestion",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8201686002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
           "locations": [
             "Bengaluru, India"
           ],
@@ -23588,12 +23616,12 @@
         },
         {
           "title": "Strategic Core Account Executive",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8883463002",
           "locations": [
-            "Paris, France"
+            "Madrid"
           ],
           "countries": [
-            "France"
+            "Spain"
           ],
           "workplace": null,
           "department": "Enterprise Sales",
@@ -23602,12 +23630,12 @@
         },
         {
           "title": "Strategic Core Account Executive",
-          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8883463002",
+          "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002",
           "locations": [
-            "Madrid"
+            "Paris, France"
           ],
           "countries": [
-            "Spain"
+            "France"
           ],
           "workplace": null,
           "department": "Enterprise Sales",
@@ -35207,20 +35235,6 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Territory Manager - Beef (Deniliquin)",
-          "url": "https://jobs.ashbyhq.com/halter/d1130d59-3745-4292-bcdc-303cc8d379c5",
-          "locations": [
-            "New South Wales"
-          ],
-          "countries": [
-            "Australia"
-          ],
-          "workplace": "remote",
-          "department": "Sales & Account Management",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
           "title": "Billing Administrator",
           "url": "https://jobs.ashbyhq.com/halter/53a95f77-bc1b-4415-b946-7285cbb2f7f3",
           "locations": [
@@ -46212,12 +46226,12 @@
         },
         {
           "title": "Cloud Security Engineer",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/8028029",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/8028152",
           "locations": [
-            "Dublin, Ireland"
+            "London, England"
           ],
           "countries": [
-            "Ireland"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Engineering",
@@ -46226,12 +46240,12 @@
         },
         {
           "title": "Cloud Security Engineer",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/8028152",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/8028029",
           "locations": [
-            "London, England"
+            "Dublin, Ireland"
           ],
           "countries": [
-            "United Kingdom"
+            "Ireland"
           ],
           "workplace": null,
           "department": "Engineering",
@@ -46383,12 +46397,12 @@
         },
         {
           "title": "Principal Engineer",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/6386427",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/6386426",
           "locations": [
-            "London, England"
+            "Dublin, Ireland"
           ],
           "countries": [
-            "United Kingdom"
+            "Ireland"
           ],
           "workplace": null,
           "department": "Engineering",
@@ -46397,12 +46411,12 @@
         },
         {
           "title": "Principal Engineer",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/6386426",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/6386427",
           "locations": [
-            "Dublin, Ireland"
+            "London, England"
           ],
           "countries": [
-            "Ireland"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Engineering",
@@ -46566,12 +46580,12 @@
         },
         {
           "title": "Senior Customer Success Manager",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/7600712",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/7600671",
           "locations": [
-            "London, England"
+            "Dublin, Ireland"
           ],
           "countries": [
-            "United Kingdom"
+            "Ireland"
           ],
           "workplace": null,
           "department": "Customer Success & Solutions",
@@ -46580,12 +46594,12 @@
         },
         {
           "title": "Senior Customer Success Manager",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/7600671",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/7600712",
           "locations": [
-            "Dublin, Ireland"
+            "London, England"
           ],
           "countries": [
-            "Ireland"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Customer Success & Solutions",
@@ -46636,12 +46650,12 @@
         },
         {
           "title": "Senior Machine Learning Scientist",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/7271603",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/6531495",
           "locations": [
-            "London, England"
+            "Dublin, Ireland"
           ],
           "countries": [
-            "United Kingdom"
+            "Ireland"
           ],
           "workplace": null,
           "department": "AI Group",
@@ -46650,12 +46664,12 @@
         },
         {
           "title": "Senior Machine Learning Scientist",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/6531495",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/7271603",
           "locations": [
-            "Dublin, Ireland"
+            "London, England"
           ],
           "countries": [
-            "Ireland"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "AI Group",
@@ -46678,12 +46692,12 @@
         },
         {
           "title": "Senior Product Designer",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/7861866",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/7862050",
           "locations": [
-            "London, England"
+            "Dublin, Ireland"
           ],
           "countries": [
-            "United Kingdom"
+            "Ireland"
           ],
           "workplace": null,
           "department": "Product Design",
@@ -46692,12 +46706,12 @@
         },
         {
           "title": "Senior Product Designer",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/7862050",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/7861866",
           "locations": [
-            "Dublin, Ireland"
+            "London, England"
           ],
           "countries": [
-            "Ireland"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Product Design",
@@ -46720,7 +46734,7 @@
         },
         {
           "title": "Senior Product Engineer",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/5107681",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/6428372",
           "locations": [
             "London, England"
           ],
@@ -46734,7 +46748,7 @@
         },
         {
           "title": "Senior Product Engineer",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/6428372",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/5107681",
           "locations": [
             "London, England"
           ],
@@ -46847,12 +46861,12 @@
         },
         {
           "title": "Senior Solutions Architect",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/7594453",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/8375076",
           "locations": [
-            "Dublin, Ireland"
+            "Sydney, Australia"
           ],
           "countries": [
-            "Ireland"
+            "Australia"
           ],
           "workplace": null,
           "department": "Customer Success & Solutions",
@@ -46861,12 +46875,12 @@
         },
         {
           "title": "Senior Solutions Architect",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/8375076",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/7594453",
           "locations": [
-            "Sydney, Australia"
+            "Dublin, Ireland"
           ],
           "countries": [
-            "Australia"
+            "Ireland"
           ],
           "workplace": null,
           "department": "Customer Success & Solutions",
@@ -46945,6 +46959,20 @@
         },
         {
           "title": "Staff/Principal Product Designer",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
+          "locations": [
+            "London, England"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Product Design",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Staff/Principal Product Designer",
           "url": "https://job-boards.greenhouse.io/intercom/jobs/7862038",
           "locations": [
             "Dublin, Ireland"
@@ -46972,20 +47000,6 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Staff/Principal Product Designer",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/7862042",
-          "locations": [
-            "London, England"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Product Design",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
           "title": "Staff Product Engineer",
           "url": "https://job-boards.greenhouse.io/intercom/jobs/7371916",
           "locations": [
@@ -46993,6 +47007,20 @@
           ],
           "countries": [
             "Germany"
+          ],
+          "workplace": null,
+          "department": "Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Staff Product Engineer",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/6386430",
+          "locations": [
+            "London, England"
+          ],
+          "countries": [
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Engineering",
@@ -47014,16 +47042,16 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Staff Product Engineer",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/6386430",
+          "title": "Staff Product Engineer, AI",
+          "url": "https://job-boards.greenhouse.io/intercom/jobs/7393922",
           "locations": [
-            "London, England"
+            "Berlin, Germany"
           ],
           "countries": [
-            "United Kingdom"
+            "Germany"
           ],
           "workplace": null,
-          "department": "Engineering",
+          "department": "AI Group",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -47049,20 +47077,6 @@
           ],
           "countries": [
             "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "AI Group",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Staff Product Engineer, AI",
-          "url": "https://job-boards.greenhouse.io/intercom/jobs/7393922",
-          "locations": [
-            "Berlin, Germany"
-          ],
-          "countries": [
-            "Germany"
           ],
           "workplace": null,
           "department": "AI Group",
@@ -48160,6 +48174,20 @@
           "department": "Product Management",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Senior Product Designer (India)",
+          "url": "https://job-boards.greenhouse.io/karat/jobs/8973448002",
+          "locations": [
+            "Remote (India - Bangalore ONLY)"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": "remote",
+          "department": "Product Design",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
         }
       ],
       "countries": [
@@ -48358,7 +48386,7 @@
         },
         {
           "title": "Senior Analyst, Tier 2",
-          "url": "https://www.kaseya.com/careers/jobs/id/6208508004/?gh_jid=6208508004",
+          "url": "https://www.kaseya.com/careers/jobs/id/6225268004/?gh_jid=6225268004",
           "locations": [
             "Bangalore, India"
           ],
@@ -48372,7 +48400,7 @@
         },
         {
           "title": "Senior Analyst, Tier 2",
-          "url": "https://www.kaseya.com/careers/jobs/id/6225268004/?gh_jid=6225268004",
+          "url": "https://www.kaseya.com/careers/jobs/id/6208508004/?gh_jid=6208508004",
           "locations": [
             "Bangalore, India"
           ],
@@ -48918,6 +48946,22 @@
             "United Kingdom"
           ],
           "workplace": "onsite",
+          "department": "Trading & Research",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+          "url": "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1",
+          "locations": [
+            "London",
+            "London",
+            "London OR Brussels"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
           "department": "Trading & Research",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
@@ -54909,20 +54953,6 @@
           ],
           "workplace": "onsite",
           "department": "Go-To-Market",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "IT Administration & Automation Manager (all genders)",
-          "url": "https://jobs.ashbyhq.com/lio/f79d4405-c784-4953-98cd-826e217fda1d",
-          "locations": [
-            "Munich Office"
-          ],
-          "countries": [
-            "Germany"
-          ],
-          "workplace": "onsite",
-          "department": "Business Operations",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -61612,12 +61642,12 @@
         },
         {
           "title": "Senior Software Engineer - Graph Analytics for Snowflake",
-          "url": "https://boards.greenhouse.io/neo4j/jobs/4683815006?gh_jid=4683815006",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4683819006?gh_jid=4683819006",
           "locations": [
-            "London"
+            "Malm\u00f6"
           ],
           "countries": [
-            "United Kingdom"
+            "Sweden"
           ],
           "workplace": null,
           "department": "Graph Data Science",
@@ -61626,12 +61656,12 @@
         },
         {
           "title": "Senior Software Engineer - Graph Analytics for Snowflake",
-          "url": "https://boards.greenhouse.io/neo4j/jobs/4683819006?gh_jid=4683819006",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4683815006?gh_jid=4683815006",
           "locations": [
-            "Malm\u00f6"
+            "London"
           ],
           "countries": [
-            "Sweden"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Graph Data Science",
@@ -61682,20 +61712,6 @@
         },
         {
           "title": "Software Engineer - Cloud Platform (Networks)",
-          "url": "https://boards.greenhouse.io/neo4j/jobs/4692129006?gh_jid=4692129006",
-          "locations": [
-            "Malm\u00f6"
-          ],
-          "countries": [
-            "Sweden"
-          ],
-          "workplace": null,
-          "department": "Engineering",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Software Engineer - Cloud Platform (Networks)",
           "url": "https://boards.greenhouse.io/neo4j/jobs/4692127006?gh_jid=4692127006",
           "locations": [
             "London"
@@ -61709,8 +61725,8 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Software Engineer - Connectors",
-          "url": "https://boards.greenhouse.io/neo4j/jobs/4711499006?gh_jid=4711499006",
+          "title": "Software Engineer - Cloud Platform (Networks)",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4692129006?gh_jid=4692129006",
           "locations": [
             "Malm\u00f6"
           ],
@@ -61718,7 +61734,7 @@
             "Sweden"
           ],
           "workplace": null,
-          "department": "Connectors",
+          "department": "Engineering",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -61730,6 +61746,20 @@
           ],
           "countries": [
             "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Connectors",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Software Engineer - Connectors",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4711499006?gh_jid=4711499006",
+          "locations": [
+            "Malm\u00f6"
+          ],
+          "countries": [
+            "Sweden"
           ],
           "workplace": null,
           "department": "Connectors",
@@ -61794,12 +61824,12 @@
         },
         {
           "title": "Software Engineer \u2013 Database Kernel",
-          "url": "https://boards.greenhouse.io/neo4j/jobs/4727062006?gh_jid=4727062006",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4727060006?gh_jid=4727060006",
           "locations": [
-            "Malm\u00f6"
+            "London"
           ],
           "countries": [
-            "Sweden"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Kernel",
@@ -61808,12 +61838,12 @@
         },
         {
           "title": "Software Engineer \u2013 Database Kernel",
-          "url": "https://boards.greenhouse.io/neo4j/jobs/4727060006?gh_jid=4727060006",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4727062006?gh_jid=4727062006",
           "locations": [
-            "London"
+            "Malm\u00f6"
           ],
           "countries": [
-            "United Kingdom"
+            "Sweden"
           ],
           "workplace": null,
           "department": "Kernel",
@@ -61907,20 +61937,6 @@
         },
         {
           "title": "Software Engineering - Clustering & Distributed Systems",
-          "url": "https://boards.greenhouse.io/neo4j/jobs/4714099006?gh_jid=4714099006",
-          "locations": [
-            "London"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Cluster",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Software Engineering - Clustering & Distributed Systems",
           "url": "https://boards.greenhouse.io/neo4j/jobs/4660592006?gh_jid=4660592006",
           "locations": [
             "Malm\u00f6"
@@ -61934,16 +61950,16 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Software Engineer - Kubernetes & Go",
-          "url": "https://boards.greenhouse.io/neo4j/jobs/4688690006?gh_jid=4688690006",
+          "title": "Software Engineering - Clustering & Distributed Systems",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4714099006?gh_jid=4714099006",
           "locations": [
-            "Malm\u00f6"
+            "London"
           ],
           "countries": [
-            "Sweden"
+            "United Kingdom"
           ],
           "workplace": null,
-          "department": "Engineering",
+          "department": "Cluster",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -61962,16 +61978,16 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Software Engineer - Platform Security",
-          "url": "https://boards.greenhouse.io/neo4j/jobs/4687941006?gh_jid=4687941006",
+          "title": "Software Engineer - Kubernetes & Go",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4688690006?gh_jid=4688690006",
           "locations": [
-            "London"
+            "Malm\u00f6"
           ],
           "countries": [
-            "United Kingdom"
+            "Sweden"
           ],
           "workplace": null,
-          "department": "Aura - Platform Security",
+          "department": "Engineering",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -61983,6 +61999,20 @@
           ],
           "countries": [
             "Sweden"
+          ],
+          "workplace": null,
+          "department": "Aura - Platform Security",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Software Engineer - Platform Security",
+          "url": "https://boards.greenhouse.io/neo4j/jobs/4687941006?gh_jid=4687941006",
+          "locations": [
+            "London"
+          ],
+          "countries": [
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Aura - Platform Security",
@@ -67340,12 +67370,12 @@
       "roles": [
         {
           "title": "Account Executive, Enterprise",
-          "url": "https://job-boards.greenhouse.io/onetrust/jobs/7939882",
+          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8413878",
           "locations": [
-            "Amsterdam, Netherlands"
+            "Munich, Germany"
           ],
           "countries": [
-            "Netherlands"
+            "Germany"
           ],
           "workplace": null,
           "department": "Sales",
@@ -67354,12 +67384,12 @@
         },
         {
           "title": "Account Executive, Enterprise",
-          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8413878",
+          "url": "https://job-boards.greenhouse.io/onetrust/jobs/7939882",
           "locations": [
-            "Munich, Germany"
+            "Amsterdam, Netherlands"
           ],
           "countries": [
-            "Germany"
+            "Netherlands"
           ],
           "workplace": null,
           "department": "Sales",
@@ -67493,20 +67523,6 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Regional People Operations Specialist",
-          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8153030",
-          "locations": [
-            "Bengaluru, India"
-          ],
-          "countries": [
-            "India"
-          ],
-          "workplace": null,
-          "department": "People",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
           "title": "Regional Vice President",
           "url": "https://job-boards.greenhouse.io/onetrust/jobs/8413721",
           "locations": [
@@ -67634,7 +67650,7 @@
         },
         {
           "title": "Senior Staff Software Engineer",
-          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8405034",
+          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8405016",
           "locations": [
             "Bengaluru, India"
           ],
@@ -67662,7 +67678,7 @@
         },
         {
           "title": "Senior Staff Software Engineer",
-          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8405016",
+          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8327115",
           "locations": [
             "Bengaluru, India"
           ],
@@ -67676,7 +67692,7 @@
         },
         {
           "title": "Senior Staff Software Engineer",
-          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8327115",
+          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8405034",
           "locations": [
             "Bengaluru, India"
           ],
@@ -67816,7 +67832,21 @@
         },
         {
           "title": "Staff Software Engineer",
-          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8380548",
+          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8405022",
+          "locations": [
+            "Bengaluru, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Staff Software Engineer",
+          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8405020",
           "locations": [
             "Bengaluru, India"
           ],
@@ -67844,21 +67874,7 @@
         },
         {
           "title": "Staff Software Engineer",
-          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8405022",
-          "locations": [
-            "Bengaluru, India"
-          ],
-          "countries": [
-            "India"
-          ],
-          "workplace": null,
-          "department": "Engineering",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Staff Software Engineer",
-          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8405020",
+          "url": "https://job-boards.greenhouse.io/onetrust/jobs/8380548",
           "locations": [
             "Bengaluru, India"
           ],
@@ -72163,6 +72179,20 @@
       "ats": "greenhouse",
       "slug": "pendo",
       "roles": [
+        {
+          "title": "Customer Engineer (Pre & Post Sales)",
+          "url": "https://job-boards.greenhouse.io/pendo/jobs/8959693002",
+          "locations": [
+            "London, UK"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Customer Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
         {
           "title": "Sr. Customer Engineer, Enterprise (Pre & Post Sales)",
           "url": "https://job-boards.greenhouse.io/pendo/jobs/8859968002",
@@ -78835,7 +78865,7 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Staff Data Scientist (TLM)",
+          "title": "Staff Data Scientist - Operation Research",
           "url": "https://job-boards.greenhouse.io/quince/jobs/5381608008",
           "locations": [
             "Bengaluru, Karnataka, India"
@@ -89365,20 +89395,6 @@
       "slug": "sumup",
       "roles": [
         {
-          "title": "Account Executive",
-          "url": "https://sumup.com/careers/positions/8097315002?gh_jid=8097315002",
-          "locations": [
-            "London, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Direct Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
           "title": "Account Manager (HVM) - English",
           "url": "https://sumup.com/careers/positions/8507779002?gh_jid=8507779002",
           "locations": [
@@ -89520,9 +89536,9 @@
         },
         {
           "title": "Commercial(e) Terrain - Ind\u00e9pendant (Freelance)",
-          "url": "https://sumup.com/careers/positions/7875409002?gh_jid=7875409002",
+          "url": "https://sumup.com/careers/positions/8354954002?gh_jid=8354954002",
           "locations": [
-            "Bagneux, Hauts-de-Seine, France"
+            "Levallois-Perret, Hauts-de-Seine, France"
           ],
           "countries": [
             "France"
@@ -89548,9 +89564,9 @@
         },
         {
           "title": "Commercial(e) Terrain - Ind\u00e9pendant (Freelance)",
-          "url": "https://sumup.com/careers/positions/8354954002?gh_jid=8354954002",
+          "url": "https://sumup.com/careers/positions/7875409002?gh_jid=7875409002",
           "locations": [
-            "Levallois-Perret, Hauts-de-Seine, France"
+            "Bagneux, Hauts-de-Seine, France"
           ],
           "countries": [
             "France"
@@ -89590,20 +89606,6 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8370153002?gh_jid=8370153002",
-          "locations": [
-            "Mont-de-Marsan, Landes, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) ind\u00e9pendant",
           "url": "https://sumup.com/careers/positions/7988642002?gh_jid=7988642002",
           "locations": [
             "Nantes, Loire-Atlantique, France"
@@ -89618,9 +89620,9 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/7988606002?gh_jid=7988606002",
+          "url": "https://sumup.com/careers/positions/8370115002?gh_jid=8370115002",
           "locations": [
-            "Rennes, Ille-et-Vilaine, France"
+            "Bordeaux, Gironde, France"
           ],
           "countries": [
             "France"
@@ -89632,9 +89634,23 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8370115002?gh_jid=8370115002",
+          "url": "https://sumup.com/careers/positions/8370153002?gh_jid=8370153002",
           "locations": [
-            "Bordeaux, Gironde, France"
+            "Mont-de-Marsan, Landes, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/7988606002?gh_jid=7988606002",
+          "locations": [
+            "Rennes, Ille-et-Vilaine, France"
           ],
           "countries": [
             "France"
@@ -89688,9 +89704,51 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/7927596002?gh_jid=7927596002",
+          "locations": [
+            "Metz, Moselle, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/7927598002?gh_jid=7927598002",
+          "locations": [
+            "Nancy, Meurthe-et-Moselle, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
           "url": "https://sumup.com/careers/positions/8699015002?gh_jid=8699015002",
           "locations": [
             "Dijon, C\u00f4te-d\u2019Or, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/7868915002?gh_jid=7868915002",
+          "locations": [
+            "Strasbourg, Bas-Rhin, France"
           ],
           "countries": [
             "France"
@@ -89716,23 +89774,9 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/7927624002?gh_jid=7927624002",
+          "url": "https://sumup.com/careers/positions/8927958002?gh_jid=8927958002",
           "locations": [
-            "Reims, Marne, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8013034002?gh_jid=8013034002",
-          "locations": [
-            "Lyon, Rh\u00f4ne, France"
+            "Arles, Bouches-du-Rh\u00f4ne, France"
           ],
           "countries": [
             "France"
@@ -89758,9 +89802,51 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/7868915002?gh_jid=7868915002",
+          "url": "https://sumup.com/careers/positions/7927624002?gh_jid=7927624002",
           "locations": [
-            "Strasbourg, Bas-Rhin, France"
+            "Reims, Marne, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8949592002?gh_jid=8949592002",
+          "locations": [
+            "Montreuil, Seine-Saint-Denis, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8013034002?gh_jid=8013034002",
+          "locations": [
+            "Lyon, Rh\u00f4ne, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8947080002?gh_jid=8947080002",
+          "locations": [
+            "Pantin, Seine-Saint-Denis, France"
           ],
           "countries": [
             "France"
@@ -89800,76 +89886,6 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8947080002?gh_jid=8947080002",
-          "locations": [
-            "Pantin, Seine-Saint-Denis, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8949592002?gh_jid=8949592002",
-          "locations": [
-            "Montreuil, Seine-Saint-Denis, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8927958002?gh_jid=8927958002",
-          "locations": [
-            "Arles, Bouches-du-Rh\u00f4ne, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/7927596002?gh_jid=7927596002",
-          "locations": [
-            "Metz, Moselle, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/7927598002?gh_jid=7927598002",
-          "locations": [
-            "Nancy, Meurthe-et-Moselle, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
           "url": "https://sumup.com/careers/positions/8947064002?gh_jid=8947064002",
           "locations": [
             "Aubervilliers, Seine-Saint-Denis, France"
@@ -89884,9 +89900,9 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)",
-          "url": "https://sumup.com/careers/positions/8354976002?gh_jid=8354976002",
+          "url": "https://sumup.com/careers/positions/7875376002?gh_jid=7875376002",
           "locations": [
-            "Montrouge, Hauts-de-Seine, France"
+            "Le Havre, Seine-Maritime, France"
           ],
           "countries": [
             "France"
@@ -89912,20 +89928,6 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)",
-          "url": "https://sumup.com/careers/positions/8370114002?gh_jid=8370114002",
-          "locations": [
-            "Mont-de-Marsan, Landes, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)",
           "url": "https://sumup.com/careers/positions/8354975002?gh_jid=8354975002",
           "locations": [
             "Antony, Hauts-de-Seine, France; Bagneux, Hauts-de-Seine, France; Boulogne-Billancourt, Hauts-de-Seine, France; Courbevoie, Hauts-de-Seine, France; Hauts-de-Seine, France; Levallois-Perret, Hauts-de-Seine, France; Nanterre, Hauts-de-Seine, France"
@@ -89940,9 +89942,23 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)",
-          "url": "https://sumup.com/careers/positions/7875376002?gh_jid=7875376002",
+          "url": "https://sumup.com/careers/positions/8354976002?gh_jid=8354976002",
           "locations": [
-            "Le Havre, Seine-Maritime, France"
+            "Montrouge, Hauts-de-Seine, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)",
+          "url": "https://sumup.com/careers/positions/8370114002?gh_jid=8370114002",
+          "locations": [
+            "Mont-de-Marsan, Landes, France"
           ],
           "countries": [
             "France"
@@ -89957,6 +89973,20 @@
           "url": "https://sumup.com/careers/positions/8354974002?gh_jid=8354974002",
           "locations": [
             "Hauts-de-Seine, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8488967002?gh_jid=8488967002",
+          "locations": [
+            "Biarritz, Pyr\u00e9n\u00e9es-Atlantiques, France"
           ],
           "countries": [
             "France"
@@ -90023,10 +90053,24 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8488967002?gh_jid=8488967002",
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0 ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/7988683002?gh_jid=7988683002",
           "locations": [
-            "Biarritz, Pyr\u00e9n\u00e9es-Atlantiques, France"
+            "Tours, Indre-et-Loire, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0 ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/7875400002?gh_jid=7875400002",
+          "locations": [
+            "Neuilly-sur-Seine, Hauts-de-Seine, France"
           ],
           "countries": [
             "France"
@@ -90055,34 +90099,6 @@
           "url": "https://sumup.com/careers/positions/7993293002?gh_jid=7993293002",
           "locations": [
             "Nantes, Loire-Atlantique, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0 ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/7988683002?gh_jid=7988683002",
-          "locations": [
-            "Tours, Indre-et-Loire, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0 ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/7875400002?gh_jid=7875400002",
-          "locations": [
-            "Neuilly-sur-Seine, Hauts-de-Seine, France"
           ],
           "countries": [
             "France"
@@ -90192,20 +90208,6 @@
         },
         {
           "title": "Erfahrener Au\u00dfendienstmitarbeiter (m/w/d)",
-          "url": "https://sumup.com/careers/positions/7869240002?gh_jid=7869240002",
-          "locations": [
-            "Dortmund, North Rhine-Westphalia, Germany"
-          ],
-          "countries": [
-            "Germany"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Erfahrener Au\u00dfendienstmitarbeiter (m/w/d)",
           "url": "https://sumup.com/careers/positions/8317973002?gh_jid=8317973002",
           "locations": [
             "D\u00fcsseldorf, North Rhine-Westphalia, Germany"
@@ -90220,9 +90222,9 @@
         },
         {
           "title": "Erfahrener Au\u00dfendienstmitarbeiter (m/w/d)",
-          "url": "https://sumup.com/careers/positions/7945103002?gh_jid=7945103002",
+          "url": "https://sumup.com/careers/positions/7869240002?gh_jid=7869240002",
           "locations": [
-            "Cologne, Germany"
+            "Dortmund, North Rhine-Westphalia, Germany"
           ],
           "countries": [
             "Germany"
@@ -90247,13 +90249,13 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Ervaren buitendienstmedewerker",
-          "url": "https://sumup.com/careers/positions/8874545002?gh_jid=8874545002",
+          "title": "Erfahrener Au\u00dfendienstmitarbeiter (m/w/d)",
+          "url": "https://sumup.com/careers/positions/7945103002?gh_jid=7945103002",
           "locations": [
-            "Amsterdam, Netherlands; Rotterdam, South Holland, Netherlands"
+            "Cologne, Germany"
           ],
           "countries": [
-            "Netherlands"
+            "Germany"
           ],
           "workplace": null,
           "department": "Field Sales",
@@ -90289,13 +90291,13 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8209395002?gh_jid=8209395002",
+          "title": "Ervaren buitendienstmedewerker",
+          "url": "https://sumup.com/careers/positions/8874545002?gh_jid=8874545002",
           "locations": [
-            "Manchester, England, United Kingdom"
+            "Amsterdam, Netherlands; Rotterdam, South Holland, Netherlands"
           ],
           "countries": [
-            "United Kingdom"
+            "Netherlands"
           ],
           "workplace": null,
           "department": "Field Sales",
@@ -90304,79 +90306,9 @@
         },
         {
           "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8878860002?gh_jid=8878860002",
+          "url": "https://sumup.com/careers/positions/8874270002?gh_jid=8874270002",
           "locations": [
-            "Chester, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8878859002?gh_jid=8878859002",
-          "locations": [
-            "Liverpool, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8878873002?gh_jid=8878873002",
-          "locations": [
-            "Blackpool, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8878886002?gh_jid=8878886002",
-          "locations": [
-            "Stoke-on-Trent, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8883202002?gh_jid=8883202002",
-          "locations": [
-            "Maidstone, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8883203002?gh_jid=8883203002",
-          "locations": [
-            "Canterbury, England, United Kingdom"
+            "United Kingdom "
           ],
           "countries": [
             "United Kingdom"
@@ -90416,40 +90348,12 @@
         },
         {
           "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8472179002?gh_jid=8472179002",
-          "locations": [
-            "Dartford, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
           "url": "https://sumup.com/careers/positions/8874361002?gh_jid=8874361002",
           "locations": [
             "Dublin, Dublin, Ireland"
           ],
           "countries": [
             "Ireland"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8874270002?gh_jid=8874270002",
-          "locations": [
-            "United Kingdom "
-          ],
-          "countries": [
-            "United Kingdom"
           ],
           "workplace": null,
           "department": "Field Sales",
@@ -90528,20 +90432,6 @@
         },
         {
           "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8660631002?gh_jid=8660631002",
-          "locations": [
-            "Kilkenny, Ireland"
-          ],
-          "countries": [
-            "Ireland"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
           "url": "https://sumup.com/careers/positions/8870907002?gh_jid=8870907002",
           "locations": [
             "Waterford, Ireland"
@@ -90556,9 +90446,135 @@
         },
         {
           "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8878859002?gh_jid=8878859002",
+          "locations": [
+            "Liverpool, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8878860002?gh_jid=8878860002",
+          "locations": [
+            "Chester, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
           "url": "https://sumup.com/careers/positions/8878871002?gh_jid=8878871002",
           "locations": [
             "Crewe, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8878873002?gh_jid=8878873002",
+          "locations": [
+            "Blackpool, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8878886002?gh_jid=8878886002",
+          "locations": [
+            "Stoke-on-Trent, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8883202002?gh_jid=8883202002",
+          "locations": [
+            "Maidstone, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8883203002?gh_jid=8883203002",
+          "locations": [
+            "Canterbury, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8660631002?gh_jid=8660631002",
+          "locations": [
+            "Kilkenny, Ireland"
+          ],
+          "countries": [
+            "Ireland"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8472179002?gh_jid=8472179002",
+          "locations": [
+            "Dartford, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8209395002?gh_jid=8209395002",
+          "locations": [
+            "Manchester, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -90808,9 +90824,9 @@
         },
         {
           "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8209186002?gh_jid=8209186002",
+          "url": "https://sumup.com/careers/positions/8209216002?gh_jid=8209216002",
           "locations": [
-            "Guildford, England, United Kingdom"
+            "Northampton, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -91004,9 +91020,9 @@
         },
         {
           "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8209216002?gh_jid=8209216002",
+          "url": "https://sumup.com/careers/positions/8209186002?gh_jid=8209186002",
           "locations": [
-            "Northampton, England, United Kingdom"
+            "Guildford, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
