@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-06",
+  "snapshot": "2026-12-07",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -193,7 +193,6 @@
     "MOLOCO",
     "MUBI",
     "MURAL",
-    "Magic Eden",
     "MaintainX",
     "Marshmallow",
     "Matillion",
@@ -18845,6 +18844,18 @@
         "https://job-boards.greenhouse.io/pendo/jobs/8959693002",
         "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1",
         "https://jobs.ashbyhq.com/conveo/a63c7f2c-f1d6-4c8b-9a79-9a3adc3a2133"
+      ],
+      "unconfirmed": []
+    },
+    "2026-12-07": {
+      "confirmed": [
+        "https://job-boards.greenhouse.io/huntress/jobs/8194853003",
+        "https://job-boards.greenhouse.io/tanium/jobs/8439566",
+        "https://job-boards.greenhouse.io/tanium/jobs/8439702",
+        "https://jobs.ashbyhq.com/fullstory/226f02f9-4cfb-4b3a-829f-cb47e348c214",
+        "https://jobs.ashbyhq.com/lemfi/bbc01735-e58c-48a6-8924-52d16f0d0861",
+        "https://jobs.ashbyhq.com/lemfi/ed78515b-8736-49a5-af72-7f5a283a5b90",
+        "https://stripe.com/jobs/search?gh_jid=8441541"
       ],
       "unconfirmed": []
     }

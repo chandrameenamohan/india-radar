@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 797,
-  "unchecked": 2229,
+  "checked": 796,
+  "unchecked": 2230,
   "counts": {
-    "listed": 357,
+    "listed": 356,
     "no-target-roles": 440,
-    "slug-unresolved": 2206,
+    "slug-unresolved": 2207,
     "probe-failed": 0,
     "empty-board-unverified": 10,
     "not-qualified": 0,
@@ -202,7 +202,6 @@
     "MOLOCO",
     "MUBI",
     "MURAL",
-    "Magic Eden",
     "MaintainX",
     "Marshmallow",
     "Matillion",
@@ -1904,7 +1903,7 @@
     "Lovelace AI": "slug-unresolved",
     "Lucas GC": "slug-unresolved",
     "Lucem Health": "slug-unresolved",
-    "Lucid Bots": "no-target-roles",
+    "Lucid Bots": "slug-unresolved",
     "Lucid Software": "listed",
     "Luciq (formerly Instabug)": "slug-unresolved",
     "Lucira Health": "slug-unresolved",
@@ -1948,7 +1947,7 @@
     "Machina Labs": "slug-unresolved",
     "Machine Zone": "slug-unresolved",
     "Magic": "no-target-roles",
-    "Magic Eden": "listed",
+    "Magic Eden": "no-target-roles",
     "Magic Leap": "slug-unresolved",
     "MagicBus": "slug-unresolved",
     "Maimai": "slug-unresolved",
@@ -3398,10 +3397,12 @@
     "xLight": "slug-unresolved",
     "zeroheight": "slug-unresolved"
   },
-  "departed": {},
+  "departed": {
+    "Magic Eden": "no-target-roles"
+  },
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1210,
+    "slug_unresolved_with_website": 1211,
     "slug_unresolved_without_website": 996
   },
   "shared_boards": {
@@ -3433,7 +3434,7 @@
     "Finland": 11,
     "Japan": 63,
     "Singapore": 70,
-    "Australia": 86,
+    "Australia": 85,
     "New Zealand": 6
   },
   "mca": {
