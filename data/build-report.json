@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 796,
-  "unchecked": 2230,
+  "checked": 794,
+  "unchecked": 2232,
   "counts": {
-    "listed": 356,
-    "no-target-roles": 440,
-    "slug-unresolved": 2207,
+    "listed": 353,
+    "no-target-roles": 441,
+    "slug-unresolved": 2209,
     "probe-failed": 0,
     "empty-board-unverified": 10,
     "not-qualified": 0,
@@ -86,7 +86,6 @@
     "Contrast Security",
     "Conveo",
     "Cresta",
-    "Cribl",
     "Cross River Bank",
     "Culture Amp",
     "Cyberhaven",
@@ -265,7 +264,6 @@
     "Project44",
     "Prove Identity",
     "PsiQuantum",
-    "Pump",
     "Qonto",
     "Quantexa",
     "Quantum Metric",
@@ -305,7 +303,6 @@
     "Speak",
     "Spellbrush",
     "Sphere",
-    "SpotOn",
     "Spur",
     "StackAI",
     "Staffbase",
@@ -1013,7 +1010,7 @@
     "Credible Data": "slug-unresolved",
     "Creditas": "slug-unresolved",
     "Cresta": "listed",
-    "Cribl": "listed",
+    "Cribl": "slug-unresolved",
     "Critical Loop": "no-target-roles",
     "Crosby": "slug-unresolved",
     "Cross River Bank": "listed",
@@ -2498,7 +2495,7 @@
     "PullRequest": "slug-unresolved",
     "Pulley": "no-target-roles",
     "Pulse": "no-target-roles",
-    "Pump": "listed",
+    "Pump": "slug-unresolved",
     "Push Security": "slug-unresolved",
     "Pyka": "no-target-roles",
     "Pylon": "slug-unresolved",
@@ -2869,7 +2866,7 @@
     "Spire Health": "slug-unresolved",
     "Splashtop": "slug-unresolved",
     "Spline": "slug-unresolved",
-    "SpotOn": "listed",
+    "SpotOn": "no-target-roles",
     "Spotter": "no-target-roles",
     "Sprinter Health": "slug-unresolved",
     "Spur": "listed",
@@ -3398,11 +3395,13 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "Magic Eden": "no-target-roles"
+    "Cribl": "slug-unresolved",
+    "Pump": "slug-unresolved",
+    "SpotOn": "no-target-roles"
   },
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1211,
+    "slug_unresolved_with_website": 1213,
     "slug_unresolved_without_website": 996
   },
   "shared_boards": {
@@ -3421,26 +3420,26 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 114,
-    "United Kingdom": 254,
+    "India": 110,
+    "United Kingdom": 253,
     "Ireland": 51,
-    "Germany": 94,
-    "Netherlands": 44,
-    "France": 56,
-    "Spain": 66,
+    "Germany": 93,
+    "Netherlands": 43,
+    "France": 55,
+    "Spain": 65,
     "Sweden": 32,
     "Denmark": 16,
     "Norway": 9,
     "Finland": 11,
     "Japan": 63,
     "Singapore": 70,
-    "Australia": 85,
-    "New Zealand": 6
+    "Australia": 83,
+    "New Zealand": 5
   },
   "mca": {
     "records": 24102,
     "pulled": "2026-07-29",
-    "matched": 32,
+    "matched": 31,
     "held": [
       {
         "name": "6Sense",
@@ -3685,19 +3684,6 @@
         ]
       },
       {
-        "name": "MOLOCO",
-        "confidence": "prefix",
-        "candidates": [
-          {
-            "cin": "U62099HR2023FTC111870",
-            "name": "MOLOCO TECHNOLOGY INDIA PRIVATE LIMITED",
-            "incorporated": "2023-05-24",
-            "address": "5th Floor, Horizon Centre, DLF Phase V,Sector-43, Golf Course Road,,Dlf Qe,Gurgaon,Haryana,122002-India",
-            "status": "Active"
-          }
-        ]
-      },
-      {
         "name": "Netskope",
         "confidence": "prefix",
         "candidates": [
@@ -3784,19 +3770,6 @@
         ]
       },
       {
-        "name": "Pump",
-        "confidence": "prefix",
-        "candidates": [
-          {
-            "cin": "U62099TS2023FTC175387",
-            "name": "PUMP BILLING TECHNOLOGIES INDIA PRIVATE LIMITED",
-            "incorporated": "2023-07-25",
-            "address": "Flat 101,Ganesh GHR & MSY,Plaza, Vittal Rao Nagar,,Shaikpet,Hyderabad,Telangana,500081-India",
-            "status": "Active"
-          }
-        ]
-      },
-      {
         "name": "Razorpay",
         "confidence": "prefix",
         "candidates": [
@@ -3818,19 +3791,6 @@
             "name": "SEEKOUT TALENT INNOVATIONS INDIA PRIVATE LIMITED",
             "incorporated": "2023-08-25",
             "address": "4th Floor, Kabra Excelsior,,6/A, 80 Feet Rd, Koramangala 1A Block,,Bangalore South,Bangalore,Karnataka,560034-India",
-            "status": "Active"
-          }
-        ]
-      },
-      {
-        "name": "SpotOn",
-        "confidence": "prefix",
-        "candidates": [
-          {
-            "cin": "U72200MP2021FTC057239",
-            "name": "SPOTON FLEX INDIA PRIVATE LIMITED",
-            "incorporated": "2021-08-25",
-            "address": "98 PRIME CITY, VEENA NAGAR ANEX.,   SUKHLIYA,INDORE,Indore,Madhya Pradesh,452010-India",
             "status": "Active"
           }
         ]
@@ -4762,23 +4722,6 @@
             "name": "CRESTA LIMITED",
             "status": "active",
             "incorporated": "1996-08-30",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
-        "name": "Cribl",
-        "confidence": "exact",
-        "why": "silent; one exact-tier name match",
-        "candidates": [
-          {
-            "number": "14516122",
-            "name": "CRIBL UNITED KINGDOM LIMITED",
-            "status": "active",
-            "incorporated": "2022-11-30",
             "locality": "",
             "postcode": "",
             "sic": [],
