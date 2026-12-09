@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 794,
-  "unchecked": 2232,
+  "checked": 793,
+  "unchecked": 2233,
   "counts": {
     "listed": 353,
-    "no-target-roles": 441,
-    "slug-unresolved": 2209,
+    "no-target-roles": 440,
+    "slug-unresolved": 2210,
     "probe-failed": 0,
     "empty-board-unverified": 10,
     "not-qualified": 0,
@@ -971,7 +971,7 @@
     "Comprehensive": "slug-unresolved",
     "Comun": "slug-unresolved",
     "Concrete AI": "slug-unresolved",
-    "Conductor": "no-target-roles",
+    "Conductor": "slug-unresolved",
     "ConductorAI": "slug-unresolved",
     "ConductorOne": "listed",
     "Conduit": "slug-unresolved",
@@ -3394,14 +3394,10 @@
     "xLight": "slug-unresolved",
     "zeroheight": "slug-unresolved"
   },
-  "departed": {
-    "Cribl": "slug-unresolved",
-    "Pump": "slug-unresolved",
-    "SpotOn": "no-target-roles"
-  },
+  "departed": {},
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1213,
+    "slug_unresolved_with_website": 1214,
     "slug_unresolved_without_website": 996
   },
   "shared_boards": {
@@ -3420,20 +3416,20 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 110,
+    "India": 111,
     "United Kingdom": 253,
-    "Ireland": 51,
+    "Ireland": 54,
     "Germany": 93,
-    "Netherlands": 43,
-    "France": 55,
+    "Netherlands": 44,
+    "France": 56,
     "Spain": 65,
-    "Sweden": 32,
+    "Sweden": 33,
     "Denmark": 16,
     "Norway": 9,
     "Finland": 11,
     "Japan": 63,
-    "Singapore": 70,
-    "Australia": 83,
+    "Singapore": 71,
+    "Australia": 84,
     "New Zealand": 5
   },
   "mca": {
@@ -3496,6 +3492,19 @@
             "name": "AVIATRIX SYSTEMS INDIA PRIVATE LIMITED",
             "incorporated": "2021-06-25",
             "address": "5th Floor, Godrej Indiranagar,Baiyyappanahalli, Old Madras Road,Bangalore North,Bangalore,Karnataka,560038-India",
+            "status": "Active"
+          }
+        ]
+      },
+      {
+        "name": "Clear Street",
+        "confidence": "prefix",
+        "candidates": [
+          {
+            "cin": "U62099DL2024FTC438323",
+            "name": "CLEAR STREET TECHNOLOGIES INDIA PRIVATE LIMITED",
+            "incorporated": "2024-10-30",
+            "address": "C-44, Basement,Nizamuddin East,New Delhi,South Delhi,Delhi,110013-India",
             "status": "Active"
           }
         ]
