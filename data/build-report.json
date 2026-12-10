@@ -1,13 +1,13 @@
 {
   "corpus_size": 3026,
-  "checked": 793,
-  "unchecked": 2233,
+  "checked": 794,
+  "unchecked": 2232,
   "counts": {
-    "listed": 353,
-    "no-target-roles": 440,
+    "listed": 350,
+    "no-target-roles": 444,
     "slug-unresolved": 2210,
     "probe-failed": 0,
-    "empty-board-unverified": 10,
+    "empty-board-unverified": 9,
     "not-qualified": 0,
     "another-companys-board": 13
   },
@@ -27,7 +27,6 @@
     "Alpaca",
     "AlphaSense",
     "Ambient.ai",
-    "Amperity",
     "Anchorage Digital",
     "Andela",
     "Anima",
@@ -59,7 +58,6 @@
     "Blitzy",
     "Bolna",
     "Braze",
-    "CAIS",
     "Cambly",
     "Campfire",
     "Canary Technologies",
@@ -141,7 +139,6 @@
     "Granola",
     "Groww",
     "HackerRank",
-    "HaloBraid",
     "Halter",
     "Handshake",
     "Happl",
@@ -186,7 +183,6 @@
     "Legion Health",
     "Legora",
     "LemFi",
-    "Lendable",
     "Lightdash",
     "Lighthouse",
     "Lightning AI",
@@ -201,6 +197,7 @@
     "MOLOCO",
     "MUBI",
     "MURAL",
+    "Magic Eden",
     "MaintainX",
     "Marshmallow",
     "Matillion",
@@ -264,6 +261,7 @@
     "Project44",
     "Prove Identity",
     "PsiQuantum",
+    "Pump",
     "Qonto",
     "Quantexa",
     "Quantum Metric",
@@ -302,7 +300,6 @@
     "SparkCognition",
     "Speak",
     "Spellbrush",
-    "Sphere",
     "Spur",
     "StackAI",
     "Staffbase",
@@ -501,7 +498,7 @@
     "American Terawatt": "slug-unresolved",
     "Amgine Technologies (US)": "slug-unresolved",
     "Ammortal": "slug-unresolved",
-    "Amperity": "listed",
+    "Amperity": "no-target-roles",
     "Amplifier": "slug-unresolved",
     "Amplitude": "slug-unresolved",
     "Anaconda": "slug-unresolved",
@@ -779,7 +776,7 @@
     "ByteDance": "slug-unresolved",
     "C2FO": "slug-unresolved",
     "C6 Bank": "no-target-roles",
-    "CAIS": "listed",
+    "CAIS": "no-target-roles",
     "CARBON AUTONOMOUS ROBOTIC SYSTEMS": "slug-unresolved",
     "CARBON REMOVAL": "slug-unresolved",
     "CAST AI Group": "slug-unresolved",
@@ -1024,7 +1021,7 @@
     "Cube Security": "slug-unresolved",
     "Cue": "slug-unresolved",
     "CueZen": "slug-unresolved",
-    "Culdesac": "empty-board-unverified",
+    "Culdesac": "no-target-roles",
     "Culture Amp": "listed",
     "Cura OS": "slug-unresolved",
     "Curative": "slug-unresolved",
@@ -1542,7 +1539,7 @@
     "Halan": "slug-unresolved",
     "Halcyon": "no-target-roles",
     "Halcyon Carbon": "slug-unresolved",
-    "HaloBraid": "listed",
+    "HaloBraid": "no-target-roles",
     "Halter": "listed",
     "Halusky": "slug-unresolved",
     "Handshake": "listed",
@@ -1838,7 +1835,7 @@
     "LemonBox": "slug-unresolved",
     "LendARR": "slug-unresolved",
     "LendUp": "slug-unresolved",
-    "Lendable": "listed",
+    "Lendable": "slug-unresolved",
     "Lendflow": "slug-unresolved",
     "Lending Market Technology": "slug-unresolved",
     "Lendtable": "slug-unresolved",
@@ -1944,7 +1941,7 @@
     "Machina Labs": "slug-unresolved",
     "Machine Zone": "slug-unresolved",
     "Magic": "no-target-roles",
-    "Magic Eden": "no-target-roles",
+    "Magic Eden": "listed",
     "Magic Leap": "slug-unresolved",
     "MagicBus": "slug-unresolved",
     "Maimai": "slug-unresolved",
@@ -2495,7 +2492,7 @@
     "PullRequest": "slug-unresolved",
     "Pulley": "no-target-roles",
     "Pulse": "no-target-roles",
-    "Pump": "slug-unresolved",
+    "Pump": "listed",
     "Push Security": "slug-unresolved",
     "Pyka": "no-target-roles",
     "Pylon": "slug-unresolved",
@@ -2862,7 +2859,7 @@
     "Spellbrush": "listed",
     "Spendesk": "slug-unresolved",
     "Spenmo": "slug-unresolved",
-    "Sphere": "listed",
+    "Sphere": "no-target-roles",
     "Spire Health": "slug-unresolved",
     "Splashtop": "slug-unresolved",
     "Spline": "slug-unresolved",
@@ -3394,7 +3391,13 @@
     "xLight": "slug-unresolved",
     "zeroheight": "slug-unresolved"
   },
-  "departed": {},
+  "departed": {
+    "Amperity": "no-target-roles",
+    "CAIS": "no-target-roles",
+    "HaloBraid": "no-target-roles",
+    "Lendable": "slug-unresolved",
+    "Sphere": "no-target-roles"
+  },
   "websites": {
     "with_website": 1928,
     "slug_unresolved_with_website": 1214,
@@ -3417,19 +3420,19 @@
   },
   "countries": {
     "India": 111,
-    "United Kingdom": 253,
+    "United Kingdom": 246,
     "Ireland": 54,
     "Germany": 93,
-    "Netherlands": 44,
+    "Netherlands": 43,
     "France": 56,
-    "Spain": 65,
+    "Spain": 64,
     "Sweden": 33,
     "Denmark": 16,
-    "Norway": 9,
-    "Finland": 11,
-    "Japan": 63,
+    "Norway": 8,
+    "Finland": 10,
+    "Japan": 61,
     "Singapore": 71,
-    "Australia": 84,
+    "Australia": 87,
     "New Zealand": 5
   },
   "mca": {
@@ -3779,6 +3782,19 @@
         ]
       },
       {
+        "name": "Pump",
+        "confidence": "prefix",
+        "candidates": [
+          {
+            "cin": "U62099TS2023FTC175387",
+            "name": "PUMP BILLING TECHNOLOGIES INDIA PRIVATE LIMITED",
+            "incorporated": "2023-07-25",
+            "address": "Flat 101,Ganesh GHR & MSY,Plaza, Vittal Rao Nagar,,Shaikpet,Hyderabad,Telangana,500081-India",
+            "status": "Active"
+          }
+        ]
+      },
+      {
         "name": "Razorpay",
         "confidence": "prefix",
         "candidates": [
@@ -4027,23 +4043,6 @@
             "name": "ALPHASENSE LIMITED",
             "status": "active",
             "incorporated": "1996-10-16",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
-        "name": "Amperity",
-        "confidence": "exact",
-        "why": "unreachable; one exact-tier name match",
-        "candidates": [
-          {
-            "number": "13962739",
-            "name": "AMPERITY UK LIMITED",
-            "status": "active",
-            "incorporated": "2022-03-08",
             "locality": "",
             "postcode": "",
             "sic": [],
@@ -4308,43 +4307,6 @@
             "name": "BRAZE LIMITED",
             "status": "active",
             "incorporated": "2015-10-28",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
-        "name": "CAIS",
-        "confidence": "prefix",
-        "why": "silent; 3 companies reach the prefix tier",
-        "candidates": [
-          {
-            "number": "08908524",
-            "name": "CAIS CONSULTING LTD",
-            "status": "active",
-            "incorporated": "2014-02-24",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          },
-          {
-            "number": "07728034",
-            "name": "CAIS DESIGN LIMITED",
-            "status": "active",
-            "incorporated": "2011-08-03",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          },
-          {
-            "number": "17276550",
-            "name": "CAIS ENTERPRISE LIMITED",
-            "status": "active",
-            "incorporated": "2026-06-17",
             "locality": "",
             "postcode": "",
             "sic": [],
@@ -4731,23 +4693,6 @@
             "name": "CRESTA LIMITED",
             "status": "active",
             "incorporated": "1996-08-30",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
-        "name": "Culture Amp",
-        "confidence": "exact",
-        "why": "silent; one exact-tier name match",
-        "candidates": [
-          {
-            "number": "10067991",
-            "name": "CULTURE AMP LIMITED",
-            "status": "active",
-            "incorporated": "2016-03-17",
             "locality": "",
             "postcode": "",
             "sic": [],
