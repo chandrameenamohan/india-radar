@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 792,
-  "unchecked": 2234,
+  "checked": 791,
+  "unchecked": 2235,
   "counts": {
-    "listed": 351,
-    "no-target-roles": 441,
-    "slug-unresolved": 2212,
+    "listed": 354,
+    "no-target-roles": 437,
+    "slug-unresolved": 2213,
     "probe-failed": 0,
     "empty-board-unverified": 9,
     "not-qualified": 0,
@@ -60,6 +60,7 @@
     "Bolna",
     "Braze",
     "Cambly",
+    "Cambridge Mobile Telematics",
     "Campfire",
     "Canary Technologies",
     "CarbonChain",
@@ -301,6 +302,7 @@
     "SparkCognition",
     "Speak",
     "Spellbrush",
+    "SpotOn",
     "Spur",
     "StackAI",
     "Staffbase",
@@ -316,12 +318,12 @@
     "Talkdesk",
     "Tamara",
     "Tanium",
+    "TaxBit",
     "Teamworks",
     "Teleport",
     "Tem",
     "TensTorrent",
     "Teya",
-    "The Athletic",
     "Thought Machine",
     "Tide",
     "Tines",
@@ -345,6 +347,7 @@
     "Verse Medical",
     "Vest",
     "Vivodyne",
+    "Wasabi",
     "Wayflyer",
     "Whop",
     "Wispr Flow",
@@ -803,7 +806,7 @@
     "Cambio": "no-target-roles",
     "Cambium Biomaterials": "slug-unresolved",
     "Cambly": "listed",
-    "Cambridge Mobile Telematics": "no-target-roles",
+    "Cambridge Mobile Telematics": "listed",
     "Cambridge Terahertz": "slug-unresolved",
     "Cameo": "no-target-roles",
     "Campfire": "listed",
@@ -2643,7 +2646,7 @@
     "Rogo": "listed",
     "Rokid": "slug-unresolved",
     "Rokt": "slug-unresolved",
-    "Rollstack": "no-target-roles",
+    "Rollstack": "slug-unresolved",
     "RoofMarketplace": "slug-unresolved",
     "Roofstock": "no-target-roles",
     "Rootly": "slug-unresolved",
@@ -2864,7 +2867,7 @@
     "Spire Health": "slug-unresolved",
     "Splashtop": "slug-unresolved",
     "Spline": "slug-unresolved",
-    "SpotOn": "no-target-roles",
+    "SpotOn": "listed",
     "Spotter": "no-target-roles",
     "Sprinter Health": "slug-unresolved",
     "Spur": "listed",
@@ -2975,7 +2978,7 @@
     "Tato Technology Solutions": "slug-unresolved",
     "Tavern": "slug-unresolved",
     "Tavus": "no-target-roles",
-    "TaxBit": "no-target-roles",
+    "TaxBit": "listed",
     "Taxfix": "slug-unresolved",
     "Tealium": "slug-unresolved",
     "TeamNote": "slug-unresolved",
@@ -3002,7 +3005,7 @@
     "TetraScience": "slug-unresolved",
     "Teya": "listed",
     "Tezign": "slug-unresolved",
-    "The Athletic": "listed",
+    "The Athletic": "no-target-roles",
     "The Bank of London": "slug-unresolved",
     "The Brandtech Group": "slug-unresolved",
     "The Flex Company": "slug-unresolved",
@@ -3219,7 +3222,7 @@
     "Wacai": "slug-unresolved",
     "Wander.com": "slug-unresolved",
     "Warmly,": "slug-unresolved",
-    "Wasabi": "no-target-roles",
+    "Wasabi": "listed",
     "Watershed": "no-target-roles",
     "Wave": "slug-unresolved",
     "WayUp": "slug-unresolved",
@@ -3393,11 +3396,11 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "DriveWealth": "slug-unresolved"
+    "The Athletic": "no-target-roles"
   },
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1216,
+    "slug_unresolved_with_website": 1217,
     "slug_unresolved_without_website": 996
   },
   "shared_boards": {
@@ -3416,12 +3419,12 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 111,
+    "India": 112,
     "United Kingdom": 245,
     "Ireland": 55,
-    "Germany": 91,
-    "Netherlands": 43,
-    "France": 56,
+    "Germany": 92,
+    "Netherlands": 44,
+    "France": 57,
     "Spain": 64,
     "Sweden": 33,
     "Denmark": 16,
@@ -3429,7 +3432,7 @@
     "Finland": 10,
     "Japan": 63,
     "Singapore": 71,
-    "Australia": 89,
+    "Australia": 90,
     "New Zealand": 5
   },
   "mca": {
@@ -5648,33 +5651,6 @@
         ]
       },
       {
-        "name": "Lucis",
-        "confidence": "exact",
-        "why": "silent; 2 companies reach the exact tier",
-        "candidates": [
-          {
-            "number": "10495503",
-            "name": "LUCIS LTD",
-            "status": "active",
-            "incorporated": "2016-11-24",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          },
-          {
-            "number": "06862613",
-            "name": "LUCIS LTD",
-            "status": "dissolved",
-            "incorporated": "2009-03-30",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
         "name": "Luma AI",
         "confidence": "exact",
         "why": "silent; one exact-tier name match",
@@ -7009,63 +6985,6 @@
             "name": "TELEPORT LIMITED",
             "status": "dissolved",
             "incorporated": "1994-10-06",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
-        "name": "The Athletic",
-        "confidence": "prefix",
-        "why": "silent; 13 companies reach the prefix tier",
-        "candidates": [
-          {
-            "number": "11037254",
-            "name": "THE ATHLETIC CAMPUS LIMITED",
-            "status": "active",
-            "incorporated": "2017-10-30",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          },
-          {
-            "number": "07768123",
-            "name": "THE ATHLETIC EDGE LTD",
-            "status": "active",
-            "incorporated": "2011-09-09",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          },
-          {
-            "number": "12915817",
-            "name": "THE ATHLETIC GEAR SERVICES LTD",
-            "status": "active",
-            "incorporated": "2020-09-30",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          },
-          {
-            "number": "11992602",
-            "name": "THE ATHLETIC MEDIA COMPANY UK LTD.",
-            "status": "active",
-            "incorporated": "2019-05-13",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          },
-          {
-            "number": "10109645",
-            "name": "THE ATHLETIC NETWORK LTD",
-            "status": "dissolved",
-            "incorporated": "2016-04-07",
             "locality": "",
             "postcode": "",
             "sic": [],
