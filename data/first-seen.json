@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-13",
+  "snapshot": "2026-12-14",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -19396,6 +19396,31 @@
         "https://job-boards.greenhouse.io/wasabi/jobs/5507854008",
         "https://jobs.ashbyhq.com/spoton/98c6731e-1fbf-4207-aace-b9a4b0093f5f"
       ]
+    },
+    "2026-12-14": {
+      "confirmed": [
+        "https://job-boards.greenhouse.io/alpaca/jobs/6288951004",
+        "https://job-boards.greenhouse.io/anthropic/jobs/5508534008",
+        "https://job-boards.greenhouse.io/anthropic/jobs/5509432008",
+        "https://job-boards.greenhouse.io/falconx/jobs/4762938005",
+        "https://job-boards.greenhouse.io/gitlab/jobs/8980289002",
+        "https://job-boards.greenhouse.io/impact/jobs/8980846002",
+        "https://job-boards.greenhouse.io/okx/jobs/8233835003",
+        "https://job-boards.greenhouse.io/okx/jobs/8233840003",
+        "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762060005",
+        "https://jobs.ashbyhq.com/halter/24c90dec-4d0f-4b5d-824a-9a329b361043",
+        "https://jobs.ashbyhq.com/iceye/2b8752ff-5849-4de9-a01d-b736ea4b163c",
+        "https://jobs.ashbyhq.com/iceye/452839e9-ae2d-4839-b6a0-65b9156d02c3",
+        "https://jobs.ashbyhq.com/openai/eb0fb75f-82f0-4906-a815-c32f3d22ad95",
+        "https://jobs.ashbyhq.com/paddle/f517de5f-cf70-4471-8641-fb200c52bfea",
+        "https://jobs.ashbyhq.com/pennylane/8e7f3ce4-16ca-4b0e-bd0b-7e723f5bf412",
+        "https://jobs.ashbyhq.com/pennylane/bf2fbdaf-4a02-43e3-ae25-fe17c7e106e2",
+        "https://jobs.ashbyhq.com/pennylane/c0e26c1e-5615-4e5f-8969-c1d63ce47398",
+        "https://jobs.ashbyhq.com/satispay/872d4d4d-2f48-4355-a5fe-691363035056",
+        "https://www.druva.com/why-druva/explore/careers/jobs/8970144002/?gh_jid=8970144002",
+        "https://www.harness.io/company/jobs/apply?gh_jid=5324142007&gh_jid=5324142007"
+      ],
+      "unconfirmed": []
     }
   }
 }
