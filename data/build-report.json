@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 791,
-  "unchecked": 2235,
+  "checked": 790,
+  "unchecked": 2236,
   "counts": {
     "listed": 354,
-    "no-target-roles": 437,
-    "slug-unresolved": 2213,
+    "no-target-roles": 436,
+    "slug-unresolved": 2214,
     "probe-failed": 0,
     "empty-board-unverified": 9,
     "not-qualified": 0,
@@ -59,6 +59,7 @@
     "Blitzy",
     "Bolna",
     "Braze",
+    "Bringg",
     "Cambly",
     "Cambridge Mobile Telematics",
     "Campfire",
@@ -96,7 +97,6 @@
     "Depot",
     "DevRev",
     "Dialpad",
-    "Discord",
     "DistroKid",
     "Distyl AI",
     "Docker",
@@ -757,7 +757,7 @@
     "BrightAI": "no-target-roles",
     "Brightwheel": "slug-unresolved",
     "Brij": "slug-unresolved",
-    "Bringg": "no-target-roles",
+    "Bringg": "listed",
     "Brisk": "no-target-roles",
     "Brite": "slug-unresolved",
     "Broccoli AI": "slug-unresolved",
@@ -1127,7 +1127,7 @@
     "Diode Computers, Inc.": "slug-unresolved",
     "Direct Digital Holdings": "slug-unresolved",
     "DirectShifts": "slug-unresolved",
-    "Discord": "listed",
+    "Discord": "no-target-roles",
     "Diskover Data": "slug-unresolved",
     "Disqus": "slug-unresolved",
     "DistroKid": "listed",
@@ -1822,7 +1822,7 @@
     "Latchel": "slug-unresolved",
     "Lattice": "listed",
     "LaunchDarkly": "listed",
-    "LayerZero Labs": "no-target-roles",
+    "LayerZero Labs": "slug-unresolved",
     "Le Tote": "slug-unresolved",
     "Lead Bank": "slug-unresolved",
     "LeadGenius": "slug-unresolved",
@@ -3395,10 +3395,12 @@
     "xLight": "slug-unresolved",
     "zeroheight": "slug-unresolved"
   },
-  "departed": {},
+  "departed": {
+    "Discord": "no-target-roles"
+  },
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1217,
+    "slug_unresolved_with_website": 1218,
     "slug_unresolved_without_website": 996
   },
   "shared_boards": {
@@ -3418,19 +3420,19 @@
   },
   "countries": {
     "India": 112,
-    "United Kingdom": 245,
-    "Ireland": 55,
-    "Germany": 92,
-    "Netherlands": 44,
-    "France": 57,
+    "United Kingdom": 248,
+    "Ireland": 54,
+    "Germany": 90,
+    "Netherlands": 43,
+    "France": 56,
     "Spain": 64,
     "Sweden": 33,
     "Denmark": 16,
     "Norway": 8,
     "Finland": 10,
     "Japan": 63,
-    "Singapore": 70,
-    "Australia": 90,
+    "Singapore": 71,
+    "Australia": 89,
     "New Zealand": 5
   },
   "mca": {
@@ -4326,6 +4328,23 @@
         ]
       },
       {
+        "name": "Bringg",
+        "confidence": "exact",
+        "why": "unreachable; one exact-tier name match",
+        "candidates": [
+          {
+            "number": "11563258",
+            "name": "BRINGG UK LIMITED",
+            "status": "active",
+            "incorporated": "2018-09-11",
+            "locality": "",
+            "postcode": "",
+            "sic": [],
+            "kind": ""
+          }
+        ]
+      },
+      {
         "name": "Campfire",
         "confidence": "exact",
         "why": "silent; 2 companies reach the exact tier",
@@ -4704,6 +4723,23 @@
             "name": "CRESTA LIMITED",
             "status": "active",
             "incorporated": "1996-08-30",
+            "locality": "",
+            "postcode": "",
+            "sic": [],
+            "kind": ""
+          }
+        ]
+      },
+      {
+        "name": "Culture Amp",
+        "confidence": "exact",
+        "why": "silent; one exact-tier name match",
+        "candidates": [
+          {
+            "number": "10067991",
+            "name": "CULTURE AMP LIMITED",
+            "status": "active",
+            "incorporated": "2016-03-17",
             "locality": "",
             "postcode": "",
             "sic": [],
