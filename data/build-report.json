@@ -3,11 +3,11 @@
   "checked": 790,
   "unchecked": 2236,
   "counts": {
-    "listed": 354,
-    "no-target-roles": 436,
-    "slug-unresolved": 2214,
+    "listed": 352,
+    "no-target-roles": 438,
+    "slug-unresolved": 2215,
     "probe-failed": 0,
-    "empty-board-unverified": 9,
+    "empty-board-unverified": 8,
     "not-qualified": 0,
     "another-companys-board": 13
   },
@@ -300,7 +300,6 @@
     "Solve Intelligence",
     "Sorare",
     "SparkCognition",
-    "Speak",
     "Spellbrush",
     "SpotOn",
     "Spur",
@@ -345,7 +344,6 @@
     "Veriff",
     "Verkada",
     "Verse Medical",
-    "Vest",
     "Vivodyne",
     "Wasabi",
     "Wayflyer",
@@ -1186,7 +1184,7 @@
     "EarthOptics": "slug-unresolved",
     "EarthTraq": "slug-unresolved",
     "Easol": "slug-unresolved",
-    "EasyPost": "empty-board-unverified",
+    "EasyPost": "no-target-roles",
     "EchoTwin AI": "slug-unresolved",
     "EcoVadis": "slug-unresolved",
     "Ecolibrium": "slug-unresolved",
@@ -2858,7 +2856,7 @@
     "Span.IO": "slug-unresolved",
     "SparkCharge": "slug-unresolved",
     "SparkCognition": "listed",
-    "Speak": "listed",
+    "Speak": "no-target-roles",
     "Spektrum Labs": "slug-unresolved",
     "Spellbrush": "listed",
     "Spendesk": "slug-unresolved",
@@ -3180,7 +3178,7 @@
     "Verse Medical": "listed",
     "Verve Cloud": "slug-unresolved",
     "Veryfi, Inc.": "slug-unresolved",
-    "Vest": "listed",
+    "Vest": "slug-unresolved",
     "Vestwell": "no-target-roles",
     "Vestwell Holdings": "slug-unresolved",
     "Vetcove": "no-target-roles",
@@ -3396,11 +3394,12 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "Discord": "no-target-roles"
+    "Speak": "no-target-roles",
+    "Vest": "slug-unresolved"
   },
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1218,
+    "slug_unresolved_with_website": 1219,
     "slug_unresolved_without_website": 996
   },
   "shared_boards": {
@@ -3419,20 +3418,20 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 112,
-    "United Kingdom": 248,
+    "India": 111,
+    "United Kingdom": 246,
     "Ireland": 54,
-    "Germany": 90,
+    "Germany": 89,
     "Netherlands": 43,
-    "France": 56,
-    "Spain": 64,
-    "Sweden": 33,
+    "France": 59,
+    "Spain": 65,
+    "Sweden": 34,
     "Denmark": 16,
     "Norway": 8,
     "Finland": 10,
-    "Japan": 63,
-    "Singapore": 71,
-    "Australia": 89,
+    "Japan": 64,
+    "Singapore": 72,
+    "Australia": 87,
     "New Zealand": 5
   },
   "mca": {
