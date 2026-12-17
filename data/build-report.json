@@ -1,13 +1,13 @@
 {
   "corpus_size": 3026,
-  "checked": 790,
-  "unchecked": 2236,
+  "checked": 789,
+  "unchecked": 2237,
   "counts": {
-    "listed": 349,
-    "no-target-roles": 441,
+    "listed": 344,
+    "no-target-roles": 445,
     "slug-unresolved": 2215,
     "probe-failed": 0,
-    "empty-board-unverified": 8,
+    "empty-board-unverified": 9,
     "not-qualified": 0,
     "another-companys-board": 13
   },
@@ -38,7 +38,6 @@
     "Arketa",
     "Armada",
     "Ashby",
-    "Aspora",
     "Assembled",
     "AssemblyAI",
     "Astronomer",
@@ -157,7 +156,6 @@
     "ICEYE",
     "Illumio",
     "Immuta",
-    "Immutable",
     "InMobi",
     "Incode Technologies",
     "Infisical",
@@ -170,7 +168,6 @@
     "Ivalua",
     "Juicebox",
     "Junction",
-    "KODEX",
     "Karat",
     "Kaseya",
     "Keyrock",
@@ -270,7 +267,6 @@
     "Razorpay",
     "Reflection AI",
     "Replit",
-    "Rigetti Computing",
     "Rillet",
     "Ripple",
     "Roboflow",
@@ -315,7 +311,6 @@
     "Tamara",
     "Tanium",
     "TaxBit",
-    "Teamworks",
     "Teleport",
     "Tem",
     "TensTorrent",
@@ -563,7 +558,7 @@
     "Ask Parable": "slug-unresolved",
     "AskElephant.ai": "slug-unresolved",
     "Aspire": "slug-unresolved",
-    "Aspora": "listed",
+    "Aspora": "no-target-roles",
     "Assembled": "listed",
     "AssemblyAI": "listed",
     "Asset Entities": "slug-unresolved",
@@ -1645,7 +1640,7 @@
     "Imbue": "no-target-roles",
     "Imgix": "slug-unresolved",
     "Immuta": "listed",
-    "Immutable": "listed",
+    "Immutable": "empty-board-unverified",
     "Impart Security": "slug-unresolved",
     "Imply Data": "no-target-roles",
     "Impossible Metals": "slug-unresolved",
@@ -1739,7 +1734,7 @@
     "KERNEL": "slug-unresolved",
     "KINTSUGI AI": "slug-unresolved",
     "KIOSK": "slug-unresolved",
-    "KODEX": "listed",
+    "KODEX": "no-target-roles",
     "KOPIN": "slug-unresolved",
     "KYG Trade": "slug-unresolved",
     "Kable": "slug-unresolved",
@@ -2622,7 +2617,7 @@
     "Ribbon Health": "slug-unresolved",
     "Ridecell": "slug-unresolved",
     "Ridwell": "slug-unresolved",
-    "Rigetti Computing": "listed",
+    "Rigetti Computing": "no-target-roles",
     "Rilian Technologies": "slug-unresolved",
     "Rillet": "listed",
     "Rinsed": "slug-unresolved",
@@ -2978,7 +2973,7 @@
     "Tealium": "slug-unresolved",
     "TeamNote": "slug-unresolved",
     "TeamSense": "no-target-roles",
-    "Teamworks": "listed",
+    "Teamworks": "no-target-roles",
     "Teespring": "slug-unresolved",
     "Teleport": "listed",
     "Tem": "listed",
@@ -3391,9 +3386,11 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "Andela": "no-target-roles",
-    "Clever": "no-target-roles",
-    "Nirvana": "no-target-roles"
+    "Aspora": "no-target-roles",
+    "Immutable": "empty-board-unverified",
+    "KODEX": "no-target-roles",
+    "Rigetti Computing": "no-target-roles",
+    "Teamworks": "no-target-roles"
   },
   "websites": {
     "with_website": 1928,
@@ -3416,20 +3413,20 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 110,
-    "United Kingdom": 244,
-    "Ireland": 54,
-    "Germany": 89,
+    "India": 109,
+    "United Kingdom": 240,
+    "Ireland": 51,
+    "Germany": 88,
     "Netherlands": 43,
-    "France": 58,
+    "France": 60,
     "Spain": 65,
     "Sweden": 34,
     "Denmark": 16,
     "Norway": 8,
     "Finland": 10,
     "Japan": 64,
-    "Singapore": 72,
-    "Australia": 87,
+    "Singapore": 71,
+    "Australia": 81,
     "New Zealand": 5
   },
   "mca": {
@@ -3472,26 +3469,6 @@
             "name": "ASAPP SERVICES INDIA PRIVATE LIMITED",
             "incorporated": "2023-04-26",
             "address": "Survey No 414/190/13, Suite No 208, 2nd Floor,PSR Complex, Govinda Reddy Layout,Bangalore South,Bangalore,Karnataka,560076-India",
-            "status": "Active"
-          }
-        ]
-      },
-      {
-        "name": "Aspora",
-        "confidence": "prefix",
-        "candidates": [
-          {
-            "cin": "U66190GJ2025FTC167916",
-            "name": "ASPORA FINANCIAL SERVICES (IFSC) PRIVATE LIMITED",
-            "incorporated": "2025-09-18",
-            "address": "Cabin No. 03-05,3rd floor,Flexone, Building 15C2 ,,Gandhi Nagar,Gandhi Nagar,Gujarat,382050-India",
-            "status": "Active"
-          },
-          {
-            "cin": "U66120GJ2026FTC176126",
-            "name": "ASPORA STOCK BROKING (IFSC) PRIVATE LIMITED",
-            "incorporated": "2026-04-06",
-            "address": "Cabin No. 04-16 4th floor,Building 15C2, Flexone,Gandhi Nagar,Gandhi Nagar,Gujarat,382050-India",
             "status": "Active"
           }
         ]
@@ -4092,23 +4069,6 @@
         ]
       },
       {
-        "name": "Arketa",
-        "confidence": "exact",
-        "why": "silent; one exact-tier name match",
-        "candidates": [
-          {
-            "number": "06461694",
-            "name": "ARKETA LIMITED",
-            "status": "dissolved",
-            "incorporated": "2008-01-02",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
         "name": "ARQ",
         "confidence": "exact",
         "why": "silent; 3 companies reach the exact tier",
@@ -4324,6 +4284,33 @@
             "name": "CAMPFIRE LTD",
             "status": "dissolved",
             "incorporated": "2018-01-08",
+            "locality": "",
+            "postcode": "",
+            "sic": [],
+            "kind": ""
+          }
+        ]
+      },
+      {
+        "name": "Canary Technologies",
+        "confidence": "exact",
+        "why": "silent; 2 companies reach the exact tier",
+        "candidates": [
+          {
+            "number": "15515060",
+            "name": "CANARY TECHNOLOGIES LTD",
+            "status": "active",
+            "incorporated": "2024-02-22",
+            "locality": "",
+            "postcode": "",
+            "sic": [],
+            "kind": ""
+          },
+          {
+            "number": "11949019",
+            "name": "CANARY TECHNOLOGIES LTD.",
+            "status": "dissolved",
+            "incorporated": "2019-04-16",
             "locality": "",
             "postcode": "",
             "sic": [],
