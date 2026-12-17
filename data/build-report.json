@@ -3,8 +3,8 @@
   "checked": 790,
   "unchecked": 2236,
   "counts": {
-    "listed": 352,
-    "no-target-roles": 438,
+    "listed": 349,
+    "no-target-roles": 441,
     "slug-unresolved": 2215,
     "probe-failed": 0,
     "empty-board-unverified": 8,
@@ -29,7 +29,6 @@
     "AlphaSense",
     "Ambient.ai",
     "Anchorage Digital",
-    "Andela",
     "Anima",
     "Anthropic",
     "Anyscale",
@@ -72,7 +71,6 @@
     "Cinder",
     "CircleCI",
     "Clear Street",
-    "Clever",
     "ClickUp",
     "Clipboard",
     "Coalition",
@@ -227,7 +225,6 @@
     "Netskope",
     "Nextiva",
     "Niantic Spatial",
-    "Nirvana",
     "Nitricity",
     "Notabene",
     "Notion",
@@ -506,7 +503,7 @@
     "Anaconda": "slug-unresolved",
     "Anchorage Digital": "listed",
     "Andalusia Labs": "slug-unresolved",
-    "Andela": "listed",
+    "Andela": "no-target-roles",
     "Anduril": "slug-unresolved",
     "Angle Health": "no-target-roles",
     "Anima": "listed",
@@ -913,7 +910,7 @@
     "Clearing Co of San Francisco": "slug-unresolved",
     "Clearwater Analytics Holdings": "slug-unresolved",
     "Clerq": "slug-unresolved",
-    "Clever": "listed",
+    "Clever": "no-target-roles",
     "ClickHouse": "slug-unresolved",
     "ClickUp": "listed",
     "ClinTrial Research": "slug-unresolved",
@@ -2157,7 +2154,7 @@
     "NimbleRx": "slug-unresolved",
     "Ninite": "slug-unresolved",
     "NinjaOne": "slug-unresolved",
-    "Nirvana": "listed",
+    "Nirvana": "no-target-roles",
     "Nisos Holdings": "slug-unresolved",
     "Nitricity": "listed",
     "Niural": "slug-unresolved",
@@ -3394,8 +3391,9 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "Speak": "no-target-roles",
-    "Vest": "slug-unresolved"
+    "Andela": "no-target-roles",
+    "Clever": "no-target-roles",
+    "Nirvana": "no-target-roles"
   },
   "websites": {
     "with_website": 1928,
@@ -3418,12 +3416,12 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 111,
-    "United Kingdom": 246,
+    "India": 110,
+    "United Kingdom": 244,
     "Ireland": 54,
     "Germany": 89,
     "Netherlands": 43,
-    "France": 59,
+    "France": 58,
     "Spain": 65,
     "Sweden": 34,
     "Denmark": 16,
@@ -3716,26 +3714,6 @@
             "name": "NETSKOPE SOFTWARE INDIA PRIVATE LIMITED",
             "incorporated": "2013-03-01",
             "address": "KNOWLEDGE COURT, WING B, 1ST FLR, PLOT NO 9,   SURVEY NO 77, DODDANAKUNDI PHASE 1 INDUS,TRIAL AREA,WHITEFIELD ROAD BANGALORE,Bangalore,Karnataka,560048-India",
-            "status": "Active"
-          }
-        ]
-      },
-      {
-        "name": "Nirvana",
-        "confidence": "prefix",
-        "candidates": [
-          {
-            "cin": "U51100MH2015FTC264733",
-            "name": "NIRVANA DIGITAL STUDIOS PRIVATE LIMITED",
-            "incorporated": "2015-05-21",
-            "address": "B-30,1ST FLOOR, KIRAN VILLA   PEDDER ROAD,MUMBAI,Mumbai City,Maharashtra,400026-India",
-            "status": "Active"
-          },
-          {
-            "cin": "U62090UP2025FTC217785",
-            "name": "NIRVANA LAB INDIA PRIVATE LIMITED",
-            "incorporated": "2025-02-27",
-            "address": "A-05,DLF GARDEN CITY,Mohanlalganj,Lucknow,Uttar Pradesh,226301-India",
             "status": "Active"
           }
         ]
@@ -4055,23 +4033,6 @@
             "name": "ALPHASENSE LIMITED",
             "status": "active",
             "incorporated": "1996-10-16",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
-        "name": "Andela",
-        "confidence": "exact",
-        "why": "silent; one exact-tier name match",
-        "candidates": [
-          {
-            "number": "13352524",
-            "name": "ANDELA LIMITED",
-            "status": "dissolved",
-            "incorporated": "2021-04-22",
             "locality": "",
             "postcode": "",
             "sic": [],
