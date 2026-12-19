@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-18",
+  "snapshot": "2026-12-19",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -19982,6 +19982,14 @@
         "https://symphony.com/company/apply?gh_jid=8210519",
         "https://www.fivetran.com/careers/job?gh_jid=8236649003",
         "https://www.scandit.com/careers/job-description/?gh_jid=8266685"
+      ],
+      "unconfirmed": []
+    },
+    "2026-12-19": {
+      "confirmed": [
+        "https://jobs.ashbyhq.com/ramp/085e48b9-793b-4d35-840f-bd3f36640648",
+        "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b",
+        "https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1"
       ],
       "unconfirmed": []
     }
