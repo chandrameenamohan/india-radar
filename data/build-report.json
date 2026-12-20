@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 787,
-  "unchecked": 2239,
+  "checked": 784,
+  "unchecked": 2242,
   "counts": {
     "listed": 344,
-    "no-target-roles": 443,
-    "slug-unresolved": 2217,
+    "no-target-roles": 440,
+    "slug-unresolved": 2220,
     "probe-failed": 0,
     "empty-board-unverified": 9,
     "not-qualified": 0,
@@ -2274,7 +2274,7 @@
     "Orca Security": "listed",
     "Orchard": "no-target-roles",
     "Origin Quantum": "slug-unresolved",
-    "Ossium Health": "no-target-roles",
+    "Ossium Health": "slug-unresolved",
     "Oura": "slug-unresolved",
     "OutRival, Inc.": "slug-unresolved",
     "OutSystems": "slug-unresolved",
@@ -2547,7 +2547,7 @@
     "Rapyd": "slug-unresolved",
     "Rarestep": "slug-unresolved",
     "Raven Tech": "slug-unresolved",
-    "Raycast": "no-target-roles",
+    "Raycast": "slug-unresolved",
     "Razorpay": "listed",
     "Reach": "slug-unresolved",
     "ReadMe": "no-target-roles",
@@ -3125,7 +3125,7 @@
     "UserGems": "no-target-roles",
     "Uzum": "slug-unresolved",
     "VAST Data": "slug-unresolved",
-    "VENTIVA": "no-target-roles",
+    "VENTIVA": "slug-unresolved",
     "VFN Holdings": "slug-unresolved",
     "VI1": "slug-unresolved",
     "VILLAGE PLATFORMS": "slug-unresolved",
@@ -3388,8 +3388,8 @@
   "departed": {},
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1221,
-    "slug_unresolved_without_website": 996
+    "slug_unresolved_with_website": 1223,
+    "slug_unresolved_without_website": 997
   },
   "shared_boards": {
     "Bright": "BrightAI",
@@ -3408,7 +3408,7 @@
   },
   "countries": {
     "India": 109,
-    "United Kingdom": 239,
+    "United Kingdom": 241,
     "Ireland": 51,
     "Germany": 88,
     "Netherlands": 43,
