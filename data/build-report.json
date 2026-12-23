@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 784,
-  "unchecked": 2242,
+  "checked": 783,
+  "unchecked": 2243,
   "counts": {
     "listed": 344,
-    "no-target-roles": 440,
-    "slug-unresolved": 2220,
+    "no-target-roles": 439,
+    "slug-unresolved": 2221,
     "probe-failed": 0,
     "empty-board-unverified": 9,
     "not-qualified": 0,
@@ -44,6 +44,7 @@
     "AtoB",
     "Attentive",
     "Attotude",
+    "Augmodo",
     "Aviatrix",
     "Avoca",
     "Baseten",
@@ -94,7 +95,6 @@
     "Depot",
     "DevRev",
     "Dialpad",
-    "DistroKid",
     "Distyl AI",
     "Docker",
     "Drata",
@@ -586,7 +586,7 @@
     "Attotude": "listed",
     "Audioshake": "slug-unresolved",
     "Augment Markets": "slug-unresolved",
-    "Augmodo": "no-target-roles",
+    "Augmodo": "listed",
     "Aurelian": "no-target-roles",
     "Auterion Group": "slug-unresolved",
     "Automat": "no-target-roles",
@@ -1080,7 +1080,7 @@
     "Decagon": "slug-unresolved",
     "Decart": "slug-unresolved",
     "Deed": "slug-unresolved",
-    "Deel": "no-target-roles",
+    "Deel": "slug-unresolved",
     "DeepL": "listed",
     "DeepSeek": "slug-unresolved",
     "Deepgram": "listed",
@@ -1120,7 +1120,7 @@
     "Discord": "no-target-roles",
     "Diskover Data": "slug-unresolved",
     "Disqus": "slug-unresolved",
-    "DistroKid": "listed",
+    "DistroKid": "no-target-roles",
     "Distyl AI": "listed",
     "Ditto": "slug-unresolved",
     "Djamo": "slug-unresolved",
@@ -2636,7 +2636,7 @@
     "Rogo": "listed",
     "Rokid": "slug-unresolved",
     "Rokt": "slug-unresolved",
-    "Rollstack": "slug-unresolved",
+    "Rollstack": "no-target-roles",
     "RoofMarketplace": "slug-unresolved",
     "Roofstock": "no-target-roles",
     "Rootly": "slug-unresolved",
@@ -2657,7 +2657,7 @@
     "SEALSQ": "slug-unresolved",
     "SEER Intel Holdings": "slug-unresolved",
     "SES": "no-target-roles",
-    "SFOX": "no-target-roles",
+    "SFOX": "slug-unresolved",
     "SIERRA INTERNATIONAL NETWORK": "slug-unresolved",
     "SIMSALASIM": "slug-unresolved",
     "SIZABLE ENERGY": "slug-unresolved",
@@ -3386,11 +3386,11 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "PandaDoc": "no-target-roles"
+    "DistroKid": "no-target-roles"
   },
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1223,
+    "slug_unresolved_with_website": 1224,
     "slug_unresolved_without_website": 997
   },
   "shared_boards": {
@@ -3409,9 +3409,9 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 110,
+    "India": 111,
     "United Kingdom": 243,
-    "Ireland": 54,
+    "Ireland": 55,
     "Germany": 88,
     "Netherlands": 45,
     "France": 61,
@@ -3421,8 +3421,8 @@
     "Norway": 9,
     "Finland": 10,
     "Japan": 65,
-    "Singapore": 71,
-    "Australia": 83,
+    "Singapore": 69,
+    "Australia": 84,
     "New Zealand": 4
   },
   "mca": {
@@ -5414,23 +5414,6 @@
             "name": "JUNCTION LTD",
             "status": "dissolved",
             "incorporated": "2004-02-20",
-            "locality": "",
-            "postcode": "",
-            "sic": [],
-            "kind": ""
-          }
-        ]
-      },
-      {
-        "name": "Kaseya",
-        "confidence": "prefix",
-        "why": "silent; one prefix-tier name match",
-        "candidates": [
-          {
-            "number": "05752088",
-            "name": "KASEYA INTERNATIONAL (UK) LIMITED",
-            "status": "active",
-            "incorporated": "2006-03-22",
             "locality": "",
             "postcode": "",
             "sic": [],
