@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 783,
-  "unchecked": 2243,
+  "checked": 782,
+  "unchecked": 2244,
   "counts": {
-    "listed": 344,
-    "no-target-roles": 439,
-    "slug-unresolved": 2221,
+    "listed": 345,
+    "no-target-roles": 437,
+    "slug-unresolved": 2222,
     "probe-failed": 0,
     "empty-board-unverified": 9,
     "not-qualified": 0,
@@ -15,7 +15,6 @@
     "1Password",
     "6Sense",
     "9fin",
-    "A24 Films",
     "ARQ",
     "ASAPP",
     "AXONIUS",
@@ -95,6 +94,7 @@
     "Depot",
     "DevRev",
     "Dialpad",
+    "DistroKid",
     "Distyl AI",
     "Docker",
     "Drata",
@@ -266,6 +266,7 @@
     "Ramp",
     "Razorpay",
     "Reflection AI",
+    "Render",
     "Replit",
     "Rillet",
     "Ripple",
@@ -374,7 +375,7 @@
     "99minutos": "slug-unresolved",
     "9fin": "listed",
     "9gag": "slug-unresolved",
-    "A24 Films": "listed",
+    "A24 Films": "no-target-roles",
     "ABXR Labs": "slug-unresolved",
     "ACKWEST Group": "slug-unresolved",
     "AFFERENCE": "slug-unresolved",
@@ -1120,7 +1121,7 @@
     "Discord": "no-target-roles",
     "Diskover Data": "slug-unresolved",
     "Disqus": "slug-unresolved",
-    "DistroKid": "no-target-roles",
+    "DistroKid": "listed",
     "Distyl AI": "listed",
     "Ditto": "slug-unresolved",
     "Djamo": "slug-unresolved",
@@ -1274,7 +1275,7 @@
     "FARWORLD LABS": "slug-unresolved",
     "FAZZ": "slug-unresolved",
     "FINNY AI": "slug-unresolved",
-    "FINSTER AI": "no-target-roles",
+    "FINSTER AI": "slug-unresolved",
     "FLOWER CO.": "slug-unresolved",
     "FOSSA": "no-target-roles",
     "FUTURA": "slug-unresolved",
@@ -2592,7 +2593,7 @@
     "Remi": "no-target-roles",
     "Remix": "slug-unresolved",
     "Remote": "no-target-roles",
-    "Render": "no-target-roles",
+    "Render": "listed",
     "Renew Residential": "slug-unresolved",
     "Rentberry": "slug-unresolved",
     "Replicate": "slug-unresolved",
@@ -3386,12 +3387,12 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "DistroKid": "no-target-roles"
+    "A24 Films": "no-target-roles"
   },
   "websites": {
     "with_website": 1928,
     "slug_unresolved_with_website": 1224,
-    "slug_unresolved_without_website": 997
+    "slug_unresolved_without_website": 998
   },
   "shared_boards": {
     "Bright": "BrightAI",
@@ -3411,18 +3412,18 @@
   "countries": {
     "India": 111,
     "United Kingdom": 243,
-    "Ireland": 55,
+    "Ireland": 54,
     "Germany": 88,
     "Netherlands": 45,
-    "France": 61,
+    "France": 62,
     "Spain": 66,
     "Sweden": 32,
     "Denmark": 16,
     "Norway": 9,
     "Finland": 10,
-    "Japan": 65,
-    "Singapore": 69,
-    "Australia": 84,
+    "Japan": 66,
+    "Singapore": 70,
+    "Australia": 83,
     "New Zealand": 4
   },
   "mca": {
