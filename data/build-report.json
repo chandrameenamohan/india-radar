@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 782,
-  "unchecked": 2244,
+  "checked": 781,
+  "unchecked": 2245,
   "counts": {
-    "listed": 344,
+    "listed": 343,
     "no-target-roles": 438,
-    "slug-unresolved": 2222,
+    "slug-unresolved": 2223,
     "probe-failed": 0,
     "empty-board-unverified": 9,
     "not-qualified": 0,
@@ -206,7 +206,6 @@
     "MindTickle",
     "Minio",
     "Mirelo",
-    "Miro",
     "Mixpanel",
     "Mollie",
     "Moniepoint",
@@ -1085,7 +1084,7 @@
     "DeepSeek": "slug-unresolved",
     "Deepgram": "listed",
     "Deepnight": "slug-unresolved",
-    "Deepnote": "no-target-roles",
+    "Deepnote": "slug-unresolved",
     "Deeptune": "slug-unresolved",
     "Definely": "slug-unresolved",
     "Degreed": "no-target-roles",
@@ -2026,7 +2025,7 @@
     "Mio": "slug-unresolved",
     "Mirage": "no-target-roles",
     "Mirelo": "listed",
-    "Miro": "listed",
+    "Miro": "no-target-roles",
     "Miso": "slug-unresolved",
     "Mistral AI": "slug-unresolved",
     "Mixpanel": "listed",
@@ -3386,12 +3385,11 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "AppDirect": "no-target-roles",
-    "DistroKid": "no-target-roles"
+    "Miro": "no-target-roles"
   },
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1224,
+    "slug_unresolved_with_website": 1225,
     "slug_unresolved_without_website": 998
   },
   "shared_boards": {
@@ -3411,7 +3409,7 @@
   },
   "countries": {
     "India": 109,
-    "United Kingdom": 242,
+    "United Kingdom": 241,
     "Ireland": 54,
     "Germany": 88,
     "Netherlands": 45,
@@ -3421,7 +3419,7 @@
     "Denmark": 16,
     "Norway": 9,
     "Finland": 10,
-    "Japan": 66,
+    "Japan": 65,
     "Singapore": 70,
     "Australia": 83,
     "New Zealand": 4

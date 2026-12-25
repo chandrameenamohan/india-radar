@@ -3,8 +3,8 @@
   "snapshot": "2026-12-25",
   "integrity": {
     "corpus_size": 3026,
-    "checked": 782,
-    "unchecked": 2244
+    "checked": 781,
+    "unchecked": 2245
   },
   "companies": [
     {
@@ -7743,20 +7743,6 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Senior Cloud Network Engineer",
-          "url": "https://aviatrix.com/careers/?gh_jid=4750333005",
-          "locations": [
-            "Bengaluru, Karnataka, India (APAC)"
-          ],
-          "countries": [
-            "India"
-          ],
-          "workplace": null,
-          "department": "Customer Engineering",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
           "title": "Sr. Cloud Network Engineer",
           "url": "https://aviatrix.com/careers/?gh_jid=4751789005",
           "locations": [
@@ -8715,12 +8701,12 @@
         },
         {
           "title": "Account Executive, Enterprise",
-          "url": "https://job-boards.greenhouse.io/braze/jobs/8186090",
+          "url": "https://job-boards.greenhouse.io/braze/jobs/8306114",
           "locations": [
-            "London"
+            "Berlin"
           ],
           "countries": [
-            "United Kingdom"
+            "Germany"
           ],
           "workplace": null,
           "department": "Sales",
@@ -8729,12 +8715,12 @@
         },
         {
           "title": "Account Executive, Enterprise",
-          "url": "https://job-boards.greenhouse.io/braze/jobs/8306114",
+          "url": "https://job-boards.greenhouse.io/braze/jobs/8186090",
           "locations": [
-            "Berlin"
+            "London"
           ],
           "countries": [
-            "Germany"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Sales",
@@ -8757,20 +8743,6 @@
         },
         {
           "title": "Account Executive, Enterprise - Financial Services",
-          "url": "https://job-boards.greenhouse.io/braze/jobs/8284843",
-          "locations": [
-            "Sydney"
-          ],
-          "countries": [
-            "Australia"
-          ],
-          "workplace": null,
-          "department": "Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Account Executive, Enterprise - Financial Services",
           "url": "https://job-boards.greenhouse.io/braze/jobs/8415902",
           "locations": [
             "Remote - Australia"
@@ -8779,6 +8751,20 @@
             "Australia"
           ],
           "workplace": "remote",
+          "department": "Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Account Executive, Enterprise - Financial Services",
+          "url": "https://job-boards.greenhouse.io/braze/jobs/8284843",
+          "locations": [
+            "Sydney"
+          ],
+          "countries": [
+            "Australia"
+          ],
+          "workplace": null,
           "department": "Sales",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
@@ -8813,6 +8799,20 @@
         },
         {
           "title": "Account Executive - Open Application",
+          "url": "https://job-boards.greenhouse.io/braze/jobs/8131994",
+          "locations": [
+            "Berlin"
+          ],
+          "countries": [
+            "Germany"
+          ],
+          "workplace": null,
+          "department": "Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Account Executive - Open Application",
           "url": "https://job-boards.greenhouse.io/braze/jobs/8131983",
           "locations": [
             "London"
@@ -8830,20 +8830,6 @@
           "url": "https://job-boards.greenhouse.io/braze/jobs/8141353",
           "locations": [
             "Munich"
-          ],
-          "countries": [
-            "Germany"
-          ],
-          "workplace": null,
-          "department": "Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Account Executive - Open Application",
-          "url": "https://job-boards.greenhouse.io/braze/jobs/8131994",
-          "locations": [
-            "Berlin"
           ],
           "countries": [
             "Germany"
@@ -8883,12 +8869,12 @@
         },
         {
           "title": "Account Executive, Strategic Enterprise",
-          "url": "https://job-boards.greenhouse.io/braze/jobs/8442870",
+          "url": "https://job-boards.greenhouse.io/braze/jobs/8500375",
           "locations": [
-            "London"
+            "Berlin"
           ],
           "countries": [
-            "United Kingdom"
+            "Germany"
           ],
           "workplace": null,
           "department": "Sales",
@@ -8897,12 +8883,12 @@
         },
         {
           "title": "Account Executive, Strategic Enterprise",
-          "url": "https://job-boards.greenhouse.io/braze/jobs/8500375",
+          "url": "https://job-boards.greenhouse.io/braze/jobs/8442870",
           "locations": [
-            "Berlin"
+            "London"
           ],
           "countries": [
-            "Germany"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Sales",
@@ -9009,6 +8995,34 @@
         },
         {
           "title": "Email Deliverability Consultant",
+          "url": "https://job-boards.greenhouse.io/braze/jobs/8416600",
+          "locations": [
+            "London"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Customer Experience",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Email Deliverability Consultant",
+          "url": "https://job-boards.greenhouse.io/braze/jobs/8416579",
+          "locations": [
+            "Remote - France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": "remote",
+          "department": "Customer Experience",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Email Deliverability Consultant",
           "url": "https://job-boards.greenhouse.io/braze/jobs/8416592",
           "locations": [
             "Remote - Germany"
@@ -9051,20 +9065,6 @@
         },
         {
           "title": "Email Deliverability Consultant",
-          "url": "https://job-boards.greenhouse.io/braze/jobs/8416600",
-          "locations": [
-            "London"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Customer Experience",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Email Deliverability Consultant",
           "url": "https://job-boards.greenhouse.io/braze/jobs/8413792",
           "locations": [
             "Paris"
@@ -9073,20 +9073,6 @@
             "France"
           ],
           "workplace": null,
-          "department": "Customer Experience",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Email Deliverability Consultant",
-          "url": "https://job-boards.greenhouse.io/braze/jobs/8416579",
-          "locations": [
-            "Remote - France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": "remote",
           "department": "Customer Experience",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
@@ -9312,20 +9298,6 @@
           ],
           "workplace": null,
           "department": "Customer Experience",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Senior Director, Marketing",
-          "url": "https://job-boards.greenhouse.io/braze/jobs/8212960",
-          "locations": [
-            "Tokyo"
-          ],
-          "countries": [
-            "Japan"
-          ],
-          "workplace": null,
-          "department": "Marketing",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -21492,20 +21464,6 @@
           ],
           "countries": [
             "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Account Executives",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Enterprise Account Executive, Japan | FSI",
-          "url": "https://job-boards.greenhouse.io/dataiku/jobs/5592425004",
-          "locations": [
-            "Japan, Tokyo"
-          ],
-          "countries": [
-            "Japan"
           ],
           "workplace": null,
           "department": "Account Executives",
@@ -46632,6 +46590,20 @@
       "slug": "legora",
       "roles": [
         {
+          "title": "Revenue Operations Manager, Field Operations",
+          "url": "https://jobs.ashbyhq.com/legora/6e0c0546-10bc-46c1-880d-3624230b9795",
+          "locations": [
+            "Sydney"
+          ],
+          "countries": [
+            "Australia"
+          ],
+          "workplace": "onsite",
+          "department": "Finance",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
           "title": "People Advisor",
           "url": "https://jobs.ashbyhq.com/legora/4dcae997-183b-408c-b701-1390f86a27c8",
           "locations": [
@@ -46642,6 +46614,20 @@
           ],
           "workplace": "onsite",
           "department": "People",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Revenue Operations Manager, Field Operations",
+          "url": "https://jobs.ashbyhq.com/legora/766a7f00-7836-497d-b8f9-24cd1454a6ff",
+          "locations": [
+            "London"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": "onsite",
+          "department": "Finance",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -47488,6 +47474,20 @@
           ],
           "workplace": "onsite",
           "department": "Product",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Revenue Operations Manager, Field Operations - SMB",
+          "url": "https://jobs.ashbyhq.com/legora/d18b37e3-7f22-4f61-9b1c-480ef0a965e9",
+          "locations": [
+            "Stockholm HQ"
+          ],
+          "countries": [
+            "Sweden"
+          ],
+          "workplace": "onsite",
+          "department": "Finance",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -51877,111 +51877,6 @@
       "date": "2025-12-15",
       "source_url": "https://techcrunch.com/2025/12/15/mirelo-raises-41m-from-index-and-a16z-to-solve-ai-videos-silent-problem/",
       "qualified_by": "amount",
-      "salary": null,
-      "mca": null,
-      "uk": null
-    },
-    {
-      "name": "Miro",
-      "ats": "ashby",
-      "slug": "miro",
-      "roles": [
-        {
-          "title": "Strategic Account Executive",
-          "url": "https://jobs.ashbyhq.com/miro/9044dc63-bc57-4432-a775-7305e39469b7",
-          "locations": [
-            "Tokyo"
-          ],
-          "countries": [
-            "Japan"
-          ],
-          "workplace": null,
-          "department": "Miro",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Technical Account Manager, Japan",
-          "url": "https://jobs.ashbyhq.com/miro/2185d4ce-4f16-4644-926d-0218f9b48994",
-          "locations": [
-            "Tokyo"
-          ],
-          "countries": [
-            "Japan"
-          ],
-          "workplace": null,
-          "department": "Miro",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Solutions Architect",
-          "url": "https://jobs.ashbyhq.com/miro/2701b589-4c6e-4bcf-97d4-0e86e9e089f3",
-          "locations": [
-            "Tokyo"
-          ],
-          "countries": [
-            "Japan"
-          ],
-          "workplace": null,
-          "department": "Miro",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Country Manager, Japan",
-          "url": "https://jobs.ashbyhq.com/miro/8c97b5a6-7018-445a-8a3b-f1ab356b7cac",
-          "locations": [
-            "Tokyo"
-          ],
-          "countries": [
-            "Japan"
-          ],
-          "workplace": null,
-          "department": "Miro",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Strategic Account Executive",
-          "url": "https://jobs.ashbyhq.com/miro/d26cbe9b-bc43-4291-8801-a97649fcdf42",
-          "locations": [
-            "Tokyo"
-          ],
-          "countries": [
-            "Japan"
-          ],
-          "workplace": null,
-          "department": "Miro",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Test job",
-          "url": "https://jobs.ashbyhq.com/miro/0188f184-1376-4565-8dd5-6fffefc5984d",
-          "locations": [
-            "London"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Airtable",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        }
-      ],
-      "countries": [
-        "United Kingdom",
-        "Japan"
-      ],
-      "cities": [],
-      "amount": null,
-      "currency": null,
-      "round_letter": null,
-      "date": null,
-      "source_url": "https://www.forbes.com/companies/miro/",
-      "qualified_by": "stage",
       "salary": null,
       "mca": null,
       "uk": null
@@ -59826,7 +59721,7 @@
         },
         {
           "title": "Senior Executive Assistant - CEO Office",
-          "url": "https://job-boards.greenhouse.io/okx/jobs/7697795003",
+          "url": "https://job-boards.greenhouse.io/okx/jobs/8061249003",
           "locations": [
             "Singapore, Singapore"
           ],
@@ -59840,7 +59735,7 @@
         },
         {
           "title": "Senior Executive Assistant - CEO Office",
-          "url": "https://job-boards.greenhouse.io/okx/jobs/8061249003",
+          "url": "https://job-boards.greenhouse.io/okx/jobs/7697795003",
           "locations": [
             "Singapore, Singapore"
           ],
@@ -59952,12 +59847,12 @@
         },
         {
           "title": "Senior Manager PR and Communications APAC",
-          "url": "https://job-boards.greenhouse.io/okx/jobs/8089237003",
+          "url": "https://job-boards.greenhouse.io/okx/jobs/8089223003",
           "locations": [
-            "Singapore, Singapore"
+            "Australia; Sydney, New South Wales, Australia"
           ],
           "countries": [
-            "Singapore"
+            "Australia"
           ],
           "workplace": null,
           "department": "Global Marketing and Growth",
@@ -59966,12 +59861,12 @@
         },
         {
           "title": "Senior Manager PR and Communications APAC",
-          "url": "https://job-boards.greenhouse.io/okx/jobs/8089223003",
+          "url": "https://job-boards.greenhouse.io/okx/jobs/8089237003",
           "locations": [
-            "Australia; Sydney, New South Wales, Australia"
+            "Singapore, Singapore"
           ],
           "countries": [
-            "Australia"
+            "Singapore"
           ],
           "workplace": null,
           "department": "Global Marketing and Growth",
@@ -80290,12 +80185,12 @@
         },
         {
           "title": "Customer Success Manager (French-speaking)",
-          "url": "https://stripe.com/jobs/search?gh_jid=8469387",
+          "url": "https://stripe.com/jobs/search?gh_jid=8469389",
           "locations": [
-            "London"
+            "Dublin"
           ],
           "countries": [
-            "United Kingdom"
+            "Ireland"
           ],
           "workplace": null,
           "department": "1340 Customer Success Management",
@@ -80304,12 +80199,12 @@
         },
         {
           "title": "Customer Success Manager (French-speaking)",
-          "url": "https://stripe.com/jobs/search?gh_jid=8469389",
+          "url": "https://stripe.com/jobs/search?gh_jid=8469387",
           "locations": [
-            "Dublin"
+            "London"
           ],
           "countries": [
-            "Ireland"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "1340 Customer Success Management",
@@ -80586,12 +80481,12 @@
         },
         {
           "title": "Enterprise Account Executive - Grower",
-          "url": "https://stripe.com/jobs/search?gh_jid=8330789",
+          "url": "https://stripe.com/jobs/search?gh_jid=8336023",
           "locations": [
-            "Auckland, New Zealand"
+            "Sydney Or Melbourne"
           ],
           "countries": [
-            "New Zealand"
+            "Australia"
           ],
           "workplace": null,
           "department": "1195 Account Executives (APAC)",
@@ -80600,12 +80495,12 @@
         },
         {
           "title": "Enterprise Account Executive - Grower",
-          "url": "https://stripe.com/jobs/search?gh_jid=8336023",
+          "url": "https://stripe.com/jobs/search?gh_jid=8330789",
           "locations": [
-            "Sydney Or Melbourne"
+            "Auckland, New Zealand"
           ],
           "countries": [
-            "Australia"
+            "New Zealand"
           ],
           "workplace": null,
           "department": "1195 Account Executives (APAC)",
@@ -81178,20 +81073,6 @@
         },
         {
           "title": "Integration Reliability Engineer, Technical Operations",
-          "url": "https://stripe.com/jobs/search?gh_jid=8282171",
-          "locations": [
-            "Singapore"
-          ],
-          "countries": [
-            "Singapore"
-          ],
-          "workplace": null,
-          "department": "8278 MaaS APAC",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Integration Reliability Engineer, Technical Operations",
           "url": "https://stripe.com/jobs/search?gh_jid=8186445",
           "locations": [
             "Singapore"
@@ -81201,6 +81082,20 @@
           ],
           "workplace": null,
           "department": "8548 Payins - Eng",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Integration Reliability Engineer, Technical Operations",
+          "url": "https://stripe.com/jobs/search?gh_jid=8282171",
+          "locations": [
+            "Singapore"
+          ],
+          "countries": [
+            "Singapore"
+          ],
+          "workplace": null,
+          "department": "8278 MaaS APAC",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -82329,12 +82224,12 @@
         },
         {
           "title": "Software Engineer, Intern",
-          "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+          "url": "https://stripe.com/jobs/search?gh_jid=8130883",
           "locations": [
-            "London"
+            "Singapore"
           ],
           "countries": [
-            "United Kingdom"
+            "Singapore"
           ],
           "workplace": null,
           "department": "5112 General University",
@@ -82343,12 +82238,12 @@
         },
         {
           "title": "Software Engineer, Intern",
-          "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+          "url": "https://stripe.com/jobs/search?gh_jid=8130867",
           "locations": [
-            "Singapore"
+            "London"
           ],
           "countries": [
-            "Singapore"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "5112 General University",
@@ -82650,20 +82545,6 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Specialist Solutions Architect, Fraud & Risk (Asia-Pacific)",
-          "url": "https://stripe.com/jobs/search?gh_jid=8225567",
-          "locations": [
-            "Singapore"
-          ],
-          "countries": [
-            "Singapore"
-          ],
-          "workplace": null,
-          "department": "1154 Specialized Solutions Architecture",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
           "title": "Staff Backend Engineer, Supportability Decisions",
           "url": "https://stripe.com/jobs/search?gh_jid=8261010",
           "locations": [
@@ -82763,6 +82644,20 @@
         },
         {
           "title": "Staff Security Engineer, Abuse Control",
+          "url": "https://stripe.com/jobs/search?gh_jid=8174963",
+          "locations": [
+            "Dublin"
+          ],
+          "countries": [
+            "Ireland"
+          ],
+          "workplace": null,
+          "department": "8611 Security Analytics",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Staff Security Engineer, Abuse Control",
           "url": "https://stripe.com/jobs/search?gh_jid=8211180",
           "locations": [
             "London"
@@ -82783,20 +82678,6 @@
           ],
           "countries": [
             "Germany"
-          ],
-          "workplace": null,
-          "department": "8611 Security Analytics",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Staff Security Engineer, Abuse Control",
-          "url": "https://stripe.com/jobs/search?gh_jid=8174963",
-          "locations": [
-            "Dublin"
-          ],
-          "countries": [
-            "Ireland"
           ],
           "workplace": null,
           "department": "8611 Security Analytics",
@@ -83124,20 +83005,6 @@
       "slug": "sumup",
       "roles": [
         {
-          "title": "Account Executive",
-          "url": "https://sumup.com/careers/positions/8097315002?gh_jid=8097315002",
-          "locations": [
-            "London, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Direct Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
           "title": "Account Executive ( SMB )",
           "url": "https://sumup.com/careers/positions/8388078002?gh_jid=8388078002",
           "locations": [
@@ -83237,6 +83104,20 @@
         },
         {
           "title": "Commercial(e) Terrain - Ind\u00e9pendant (Freelance)",
+          "url": "https://sumup.com/careers/positions/8354977002?gh_jid=8354977002",
+          "locations": [
+            "Courbevoie, Hauts-de-Seine, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Commercial(e) Terrain - Ind\u00e9pendant (Freelance)",
           "url": "https://sumup.com/careers/positions/7875407002?gh_jid=7875407002",
           "locations": [
             "Nanterre, Hauts-de-Seine, France; Nanterre, Hauts-de-Seine, France"
@@ -83264,20 +83145,6 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Commercial(e) Terrain - Ind\u00e9pendant (Freelance)",
-          "url": "https://sumup.com/careers/positions/8354977002?gh_jid=8354977002",
-          "locations": [
-            "Courbevoie, Hauts-de-Seine, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
           "title": "Compliance Officer",
           "url": "https://sumup.com/careers/positions/8938525002?gh_jid=8938525002",
           "locations": [
@@ -83294,6 +83161,34 @@
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) ind\u00e9pendant",
           "url": "https://sumup.com/careers/positions/8992962002?gh_jid=8992962002",
+          "locations": [
+            "Bordeaux, Gironde, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8370153002?gh_jid=8370153002",
+          "locations": [
+            "Mont-de-Marsan, Landes, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8370115002?gh_jid=8370115002",
           "locations": [
             "Bordeaux, Gironde, France"
           ],
@@ -83334,52 +83229,10 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8370115002?gh_jid=8370115002",
-          "locations": [
-            "Bordeaux, Gironde, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8370153002?gh_jid=8370153002",
-          "locations": [
-            "Mont-de-Marsan, Landes, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)  ind\u00e9pendant",
           "url": "https://sumup.com/careers/positions/7875410002?gh_jid=7875410002",
           "locations": [
             "Courbevoie, Hauts-de-Seine, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8354971002?gh_jid=8354971002",
-          "locations": [
-            "Boulogne-Billancourt, Hauts-de-Seine, France"
           ],
           "countries": [
             "France"
@@ -83405,65 +83258,9 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8949592002?gh_jid=8949592002",
+          "url": "https://sumup.com/careers/positions/8354971002?gh_jid=8354971002",
           "locations": [
-            "Montreuil, Seine-Saint-Denis, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8927958002?gh_jid=8927958002",
-          "locations": [
-            "Arles, Bouches-du-Rh\u00f4ne, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8947069002?gh_jid=8947069002",
-          "locations": [
-            "Bagnolet, Seine-Saint-Denis, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8699015002?gh_jid=8699015002",
-          "locations": [
-            "Dijon, C\u00f4te-d\u2019Or, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/7868915002?gh_jid=7868915002",
-          "locations": [
-            "Strasbourg, Bas-Rhin, France"
+            "Boulogne-Billancourt, Hauts-de-Seine, France"
           ],
           "countries": [
             "France"
@@ -83478,48 +83275,6 @@
           "url": "https://sumup.com/careers/positions/8013034002?gh_jid=8013034002",
           "locations": [
             "Lyon, Rh\u00f4ne, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8947064002?gh_jid=8947064002",
-          "locations": [
-            "Aubervilliers, Seine-Saint-Denis, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8947080002?gh_jid=8947080002",
-          "locations": [
-            "Pantin, Seine-Saint-Denis, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8947077002?gh_jid=8947077002",
-          "locations": [
-            "Montreuil, Seine-Saint-Denis, France"
           ],
           "countries": [
             "France"
@@ -83573,9 +83328,9 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8887224002?gh_jid=8887224002",
+          "url": "https://sumup.com/careers/positions/7868915002?gh_jid=7868915002",
           "locations": [
-            "Montpellier, H\u00e9rault, France"
+            "Strasbourg, Bas-Rhin, France"
           ],
           "countries": [
             "France"
@@ -83590,6 +83345,118 @@
           "url": "https://sumup.com/careers/positions/8511538002?gh_jid=8511538002",
           "locations": [
             "N\u00eemes, Gard, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8927958002?gh_jid=8927958002",
+          "locations": [
+            "Arles, Bouches-du-Rh\u00f4ne, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8887224002?gh_jid=8887224002",
+          "locations": [
+            "Montpellier, H\u00e9rault, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8949592002?gh_jid=8949592002",
+          "locations": [
+            "Montreuil, Seine-Saint-Denis, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8947080002?gh_jid=8947080002",
+          "locations": [
+            "Pantin, Seine-Saint-Denis, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8947077002?gh_jid=8947077002",
+          "locations": [
+            "Montreuil, Seine-Saint-Denis, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8947069002?gh_jid=8947069002",
+          "locations": [
+            "Bagnolet, Seine-Saint-Denis, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8947064002?gh_jid=8947064002",
+          "locations": [
+            "Aubervilliers, Seine-Saint-Denis, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e) - Ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8699015002?gh_jid=8699015002",
+          "locations": [
+            "Dijon, C\u00f4te-d\u2019Or, France"
           ],
           "countries": [
             "France"
@@ -83615,9 +83482,9 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)",
-          "url": "https://sumup.com/careers/positions/7875347002?gh_jid=7875347002",
+          "url": "https://sumup.com/careers/positions/7875376002?gh_jid=7875376002",
           "locations": [
-            "Caen, Calvados, France"
+            "Le Havre, Seine-Maritime, France"
           ],
           "countries": [
             "France"
@@ -83629,9 +83496,9 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)",
-          "url": "https://sumup.com/careers/positions/7875376002?gh_jid=7875376002",
+          "url": "https://sumup.com/careers/positions/7875347002?gh_jid=7875347002",
           "locations": [
-            "Le Havre, Seine-Maritime, France"
+            "Caen, Calvados, France"
           ],
           "countries": [
             "France"
@@ -83671,20 +83538,6 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8992974002?gh_jid=8992974002",
-          "locations": [
-            "Bayonne, Pyr\u00e9n\u00e9es-Atlantiques, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0ind\u00e9pendant",
           "url": "https://sumup.com/careers/positions/8911577002?gh_jid=8911577002",
           "locations": [
             "Limoges, Haute-Vienne, France"
@@ -83699,23 +83552,9 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8488967002?gh_jid=8488967002",
+          "url": "https://sumup.com/careers/positions/8992974002?gh_jid=8992974002",
           "locations": [
-            "Biarritz, Pyr\u00e9n\u00e9es-Atlantiques, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/7871974002?gh_jid=7871974002",
-          "locations": [
-            "Limoges, Haute-Vienne, France"
+            "Bayonne, Pyr\u00e9n\u00e9es-Atlantiques, France"
           ],
           "countries": [
             "France"
@@ -83741,9 +83580,9 @@
         },
         {
           "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0ind\u00e9pendant",
-          "url": "https://sumup.com/careers/positions/8370140002?gh_jid=8370140002",
+          "url": "https://sumup.com/careers/positions/7871974002?gh_jid=7871974002",
           "locations": [
-            "Arcachon, Gironde, France"
+            "Limoges, Haute-Vienne, France"
           ],
           "countries": [
             "France"
@@ -83758,6 +83597,34 @@
           "url": "https://sumup.com/careers/positions/8370147002?gh_jid=8370147002",
           "locations": [
             "Lacanau, Gironde, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8370140002?gh_jid=8370140002",
+          "locations": [
+            "Arcachon, Gironde, France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Conseiller(\u00e8re) commercial(e) terrain exp\u00e9riment\u00e9(e)\u00a0ind\u00e9pendant",
+          "url": "https://sumup.com/careers/positions/8488967002?gh_jid=8488967002",
+          "locations": [
+            "Biarritz, Pyr\u00e9n\u00e9es-Atlantiques, France"
           ],
           "countries": [
             "France"
@@ -83895,9 +83762,9 @@
         },
         {
           "title": "Erfahrener Au\u00dfendienstmitarbeiter (m/w/d)",
-          "url": "https://sumup.com/careers/positions/7869240002?gh_jid=7869240002",
+          "url": "https://sumup.com/careers/positions/8317973002?gh_jid=8317973002",
           "locations": [
-            "Dortmund, North Rhine-Westphalia, Germany"
+            "D\u00fcsseldorf, North Rhine-Westphalia, Germany"
           ],
           "countries": [
             "Germany"
@@ -83909,9 +83776,9 @@
         },
         {
           "title": "Erfahrener Au\u00dfendienstmitarbeiter (m/w/d)",
-          "url": "https://sumup.com/careers/positions/8317973002?gh_jid=8317973002",
+          "url": "https://sumup.com/careers/positions/7869240002?gh_jid=7869240002",
           "locations": [
-            "D\u00fcsseldorf, North Rhine-Westphalia, Germany"
+            "Dortmund, North Rhine-Westphalia, Germany"
           ],
           "countries": [
             "Germany"
@@ -83993,48 +83860,6 @@
         },
         {
           "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8871001002?gh_jid=8871001002",
-          "locations": [
-            "Offaly, Ireland"
-          ],
-          "countries": [
-            "Ireland"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8472179002?gh_jid=8472179002",
-          "locations": [
-            "Dartford, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8660631002?gh_jid=8660631002",
-          "locations": [
-            "Kilkenny, Ireland"
-          ],
-          "countries": [
-            "Ireland"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
           "url": "https://sumup.com/careers/positions/8125775002?gh_jid=8125775002",
           "locations": [
             "Dublin, Dublin, Ireland"
@@ -84049,26 +83874,12 @@
         },
         {
           "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8883203002?gh_jid=8883203002",
+          "url": "https://sumup.com/careers/positions/8874457002?gh_jid=8874457002",
           "locations": [
-            "Canterbury, England, United Kingdom"
+            "Paris, Paris, France"
           ],
           "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8883202002?gh_jid=8883202002",
-          "locations": [
-            "Maidstone, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
+            "France"
           ],
           "workplace": null,
           "department": "Field Sales",
@@ -84105,9 +83916,9 @@
         },
         {
           "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8878871002?gh_jid=8878871002",
+          "url": "https://sumup.com/careers/positions/8878859002?gh_jid=8878859002",
           "locations": [
-            "Crewe, England, United Kingdom"
+            "Liverpool, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -84133,9 +83944,51 @@
         },
         {
           "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8878859002?gh_jid=8878859002",
+          "url": "https://sumup.com/careers/positions/8878871002?gh_jid=8878871002",
           "locations": [
-            "Liverpool, England, United Kingdom"
+            "Crewe, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8209395002?gh_jid=8209395002",
+          "locations": [
+            "Manchester, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8660631002?gh_jid=8660631002",
+          "locations": [
+            "Kilkenny, Ireland"
+          ],
+          "countries": [
+            "Ireland"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8472179002?gh_jid=8472179002",
+          "locations": [
+            "Dartford, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -84203,6 +84056,20 @@
         },
         {
           "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8871001002?gh_jid=8871001002",
+          "locations": [
+            "Offaly, Ireland"
+          ],
+          "countries": [
+            "Ireland"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
           "url": "https://sumup.com/careers/positions/8871020002?gh_jid=8871020002",
           "locations": [
             "Tipperary, Ireland"
@@ -84217,12 +84084,26 @@
         },
         {
           "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8874457002?gh_jid=8874457002",
+          "url": "https://sumup.com/careers/positions/8883203002?gh_jid=8883203002",
           "locations": [
-            "Paris, Paris, France"
+            "Canterbury, England, United Kingdom"
           ],
           "countries": [
-            "France"
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Experienced Field Sales Consultant",
+          "url": "https://sumup.com/careers/positions/8883202002?gh_jid=8883202002",
+          "locations": [
+            "Maidstone, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Field Sales",
@@ -84251,20 +84132,6 @@
           ],
           "countries": [
             "Ireland"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Experienced Field Sales Consultant",
-          "url": "https://sumup.com/careers/positions/8209395002?gh_jid=8209395002",
-          "locations": [
-            "Manchester, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
           ],
           "workplace": null,
           "department": "Field Sales",
@@ -84497,443 +84364,9 @@
         },
         {
           "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8958573002?gh_jid=8958573002",
-          "locations": [
-            "Exeter, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/7785918002?gh_jid=7785918002",
-          "locations": [
-            "Edinburgh, Scotland, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/7786541002?gh_jid=7786541002",
-          "locations": [
-            "Cardiff, Wales, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/7786542002?gh_jid=7786542002",
-          "locations": [
-            "Belfast, Northern Ireland, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/7786771002?gh_jid=7786771002",
-          "locations": [
-            "Colchester, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/7810133002?gh_jid=7810133002",
-          "locations": [
-            "Norwich, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/7810136002?gh_jid=7810136002",
-          "locations": [
-            "Peterborough, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/7810142002?gh_jid=7810142002",
-          "locations": [
-            "Ipswich, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/7810145002?gh_jid=7810145002",
-          "locations": [
-            "Stevenage, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/7810159002?gh_jid=7810159002",
-          "locations": [
-            "Southend-on-Sea, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/7810182002?gh_jid=7810182002",
-          "locations": [
-            "Chelmsford, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8209155002?gh_jid=8209155002",
-          "locations": [
-            "St Albans, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8209162002?gh_jid=8209162002",
-          "locations": [
-            "Luton, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
           "url": "https://sumup.com/careers/positions/8209165002?gh_jid=8209165002",
           "locations": [
             "Enfield, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8209186002?gh_jid=8209186002",
-          "locations": [
-            "Guildford, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8209216002?gh_jid=8209216002",
-          "locations": [
-            "Northampton, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8209409002?gh_jid=8209409002",
-          "locations": [
-            "Swansea, Wales, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8221929002?gh_jid=8221929002",
-          "locations": [
-            "Hemel Hempstead, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8381301002?gh_jid=8381301002",
-          "locations": [
-            "Coventry, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8456529002?gh_jid=8456529002",
-          "locations": [
-            "Sheffield, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8456531002?gh_jid=8456531002",
-          "locations": [
-            "Leeds, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8456534002?gh_jid=8456534002",
-          "locations": [
-            "York, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8456536002?gh_jid=8456536002",
-          "locations": [
-            "Bradford, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8456541002?gh_jid=8456541002",
-          "locations": [
-            "Derby, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8456554002?gh_jid=8456554002",
-          "locations": [
-            "Nottingham, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8456566002?gh_jid=8456566002",
-          "locations": [
-            "Sheffield, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8493810002?gh_jid=8493810002",
-          "locations": [
-            "Oxford, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8526376002?gh_jid=8526376002",
-          "locations": [
-            "Cambridge, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8542561002?gh_jid=8542561002",
-          "locations": [
-            "Worcester, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8638015002?gh_jid=8638015002",
-          "locations": [
-            "Twickenham, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8638021002?gh_jid=8638021002",
-          "locations": [
-            "Portsmouth, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8638023002?gh_jid=8638023002",
-          "locations": [
-            "Southampton, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -84959,9 +84392,205 @@
         },
         {
           "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8644570002?gh_jid=8644570002",
+          "url": "https://sumup.com/careers/positions/8638023002?gh_jid=8638023002",
           "locations": [
-            "Redhill, England, United Kingdom"
+            "Southampton, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8638021002?gh_jid=8638021002",
+          "locations": [
+            "Portsmouth, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8638015002?gh_jid=8638015002",
+          "locations": [
+            "Twickenham, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8542561002?gh_jid=8542561002",
+          "locations": [
+            "Worcester, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8526376002?gh_jid=8526376002",
+          "locations": [
+            "Cambridge, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8493810002?gh_jid=8493810002",
+          "locations": [
+            "Oxford, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8456566002?gh_jid=8456566002",
+          "locations": [
+            "Sheffield, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8456554002?gh_jid=8456554002",
+          "locations": [
+            "Nottingham, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8456541002?gh_jid=8456541002",
+          "locations": [
+            "Derby, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8456536002?gh_jid=8456536002",
+          "locations": [
+            "Bradford, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8456534002?gh_jid=8456534002",
+          "locations": [
+            "York, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8456531002?gh_jid=8456531002",
+          "locations": [
+            "Leeds, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8456529002?gh_jid=8456529002",
+          "locations": [
+            "Sheffield, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8381301002?gh_jid=8381301002",
+          "locations": [
+            "Coventry, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8958573002?gh_jid=8958573002",
+          "locations": [
+            "Exeter, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -84976,6 +84605,300 @@
           "url": "https://sumup.com/careers/positions/8958575002?gh_jid=8958575002",
           "locations": [
             "Bournemouth, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8221929002?gh_jid=8221929002",
+          "locations": [
+            "Hemel Hempstead, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8209409002?gh_jid=8209409002",
+          "locations": [
+            "Swansea, Wales, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8209216002?gh_jid=8209216002",
+          "locations": [
+            "Northampton, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8209186002?gh_jid=8209186002",
+          "locations": [
+            "Guildford, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8644570002?gh_jid=8644570002",
+          "locations": [
+            "Redhill, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8209162002?gh_jid=8209162002",
+          "locations": [
+            "Luton, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8209155002?gh_jid=8209155002",
+          "locations": [
+            "St Albans, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/7810182002?gh_jid=7810182002",
+          "locations": [
+            "Chelmsford, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/7810159002?gh_jid=7810159002",
+          "locations": [
+            "Southend-on-Sea, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/7810145002?gh_jid=7810145002",
+          "locations": [
+            "Stevenage, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/7810142002?gh_jid=7810142002",
+          "locations": [
+            "Ipswich, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/7810136002?gh_jid=7810136002",
+          "locations": [
+            "Peterborough, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/7810133002?gh_jid=7810133002",
+          "locations": [
+            "Norwich, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/7786771002?gh_jid=7786771002",
+          "locations": [
+            "Colchester, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/7786542002?gh_jid=7786542002",
+          "locations": [
+            "Belfast, Northern Ireland, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/7786541002?gh_jid=7786541002",
+          "locations": [
+            "Cardiff, Wales, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/7785918002?gh_jid=7785918002",
+          "locations": [
+            "Edinburgh, Scotland, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8905986002?gh_jid=8905986002",
+          "locations": [
+            "Durham, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8981073002?gh_jid=8981073002",
+          "locations": [
+            "Harrow, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8981069002?gh_jid=8981069002",
+          "locations": [
+            "Romford, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8493802002?gh_jid=8493802002",
+          "locations": [
+            "London, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -85015,34 +84938,6 @@
         },
         {
           "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8981069002?gh_jid=8981069002",
-          "locations": [
-            "Romford, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8905985002?gh_jid=8905985002",
-          "locations": [
-            "Newcastle upon Tyne, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
           "url": "https://sumup.com/careers/positions/8902360002?gh_jid=8902360002",
           "locations": [
             "Middlesbrough, England, United Kingdom"
@@ -85057,37 +84952,9 @@
         },
         {
           "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8493802002?gh_jid=8493802002",
+          "url": "https://sumup.com/careers/positions/8905985002?gh_jid=8905985002",
           "locations": [
-            "London, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8905986002?gh_jid=8905986002",
-          "locations": [
-            "Durham, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8981073002?gh_jid=8981073002",
-          "locations": [
-            "Harrow, England, United Kingdom"
+            "Newcastle upon Tyne, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -88148,9 +88015,9 @@
         },
         {
           "title": "Director of Engineering, Commercial Services",
-          "url": "https://job-boards.greenhouse.io/tide/jobs/8213969003",
+          "url": "https://job-boards.greenhouse.io/tide/jobs/8215174003",
           "locations": [
-            "India, Bengaluru"
+            "India, Hyderabad"
           ],
           "countries": [
             "India"
@@ -88162,9 +88029,9 @@
         },
         {
           "title": "Director of Engineering, Commercial Services",
-          "url": "https://job-boards.greenhouse.io/tide/jobs/8215174003",
+          "url": "https://job-boards.greenhouse.io/tide/jobs/8213969003",
           "locations": [
-            "India, Hyderabad"
+            "India, Bengaluru"
           ],
           "countries": [
             "India"
@@ -88666,6 +88533,20 @@
         },
         {
           "title": "VP Engineering, Ongoing Monitoring",
+          "url": "https://job-boards.greenhouse.io/tide/jobs/7993896003",
+          "locations": [
+            "India, Hyderabad"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "One Platform",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "VP Engineering, Ongoing Monitoring",
           "url": "https://job-boards.greenhouse.io/tide/jobs/7993908003",
           "locations": [
             "Berlin, Germany"
@@ -88686,20 +88567,6 @@
           ],
           "countries": [
             "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "One Platform",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "VP Engineering, Ongoing Monitoring",
-          "url": "https://job-boards.greenhouse.io/tide/jobs/7993896003",
-          "locations": [
-            "India, Hyderabad"
-          ],
-          "countries": [
-            "India"
           ],
           "workplace": null,
           "department": "One Platform",
