@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-24",
+  "snapshot": "2026-12-25",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -22,7 +22,6 @@
     "Anima",
     "Anthropic",
     "Anyscale",
-    "AppDirect",
     "Applied Intuition",
     "AppsFlyer",
     "Arketa",
@@ -85,7 +84,6 @@
     "Depot",
     "DevRev",
     "Dialpad",
-    "DistroKid",
     "Distyl AI",
     "Docker",
     "Drata",
@@ -214,6 +212,7 @@
     "Netskope",
     "Nextiva",
     "Niantic Spatial",
+    "Nirvana",
     "Nitricity",
     "Notabene",
     "Notion",
@@ -20260,6 +20259,50 @@
       "unconfirmed": [
         "https://job-boards.greenhouse.io/distrokid/jobs/4552213009",
         "https://jobs.ashbyhq.com/render/b8f242d7-8043-4d2f-a38e-748c0b6f8613"
+      ]
+    },
+    "2026-12-25": {
+      "confirmed": [
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=8407883002",
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=8928999002",
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=8974241002",
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=8982361002",
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002",
+        "https://job-boards.greenhouse.io/alphasense/jobs/8999443002",
+        "https://job-boards.greenhouse.io/alphasense/jobs/8999444002",
+        "https://job-boards.greenhouse.io/alphasense/jobs/8999445002",
+        "https://job-boards.greenhouse.io/alphasense/jobs/8999446002",
+        "https://job-boards.greenhouse.io/alphasense/jobs/8999452002",
+        "https://job-boards.greenhouse.io/coherehealth/jobs/8231486003",
+        "https://job-boards.greenhouse.io/flexport/jobs/8512746",
+        "https://job-boards.greenhouse.io/gitlab/jobs/8993714002",
+        "https://job-boards.greenhouse.io/gitlab/jobs/8998729002",
+        "https://job-boards.greenhouse.io/gleanwork/jobs/4766971005",
+        "https://job-boards.greenhouse.io/intercom/jobs/8508873",
+        "https://job-boards.greenhouse.io/intercom/jobs/8509526",
+        "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6306649004",
+        "https://job-boards.greenhouse.io/monzo/jobs/8405454",
+        "https://job-boards.greenhouse.io/okx/jobs/8242928003",
+        "https://job-boards.greenhouse.io/okx/jobs/8242931003",
+        "https://job-boards.greenhouse.io/onetrust/jobs/8498795",
+        "https://job-boards.greenhouse.io/onetrust/jobs/8506987",
+        "https://job-boards.greenhouse.io/onetrust/jobs/8506993",
+        "https://job-boards.greenhouse.io/xendit/jobs/8242299003",
+        "https://jobs.ashbyhq.com/conveo/dfb1812e-26f8-4325-aa45-e590069b6c47",
+        "https://jobs.ashbyhq.com/fundamental/55d5992b-a51d-46a8-b872-a3c00a9bba9b",
+        "https://jobs.ashbyhq.com/pennylane/204653e7-0050-4bbf-8416-d62e31831dc4",
+        "https://jobs.ashbyhq.com/pennylane/5887bbb6-42fe-4405-8775-67dfa4f21407",
+        "https://jobs.ashbyhq.com/permutive/607f3d6b-a116-4b78-95bf-47f4407b8dce",
+        "https://jobs.ashbyhq.com/permutive/7e2cb6dd-5415-42a8-a9bf-28b84da1072a",
+        "https://jobs.ashbyhq.com/quantexa/fe4f519b-6e78-44ed-804f-4a55530a3bfa",
+        "https://jobs.lever.co/asapp-2/a558596a-ade8-4412-949e-c63dc42133b4",
+        "https://www.kaseya.com/careers/jobs/id/6268050004/?gh_jid=6268050004",
+        "https://www.kaseya.com/careers/jobs/id/6285223004/?gh_jid=6285223004"
+      ],
+      "unconfirmed": [
+        "https://jobs.ashbyhq.com/nirvana/56493739-d8a5-4287-9dcc-a192c3f01ffa",
+        "https://jobs.ashbyhq.com/nirvana/b67945a2-0ae6-499e-ab77-d95197ed1e49"
       ]
     }
   }

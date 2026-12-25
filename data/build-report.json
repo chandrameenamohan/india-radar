@@ -3,8 +3,8 @@
   "checked": 782,
   "unchecked": 2244,
   "counts": {
-    "listed": 345,
-    "no-target-roles": 437,
+    "listed": 344,
+    "no-target-roles": 438,
     "slug-unresolved": 2222,
     "probe-failed": 0,
     "empty-board-unverified": 9,
@@ -31,7 +31,6 @@
     "Anima",
     "Anthropic",
     "Anyscale",
-    "AppDirect",
     "Applied Intuition",
     "AppsFlyer",
     "Arketa",
@@ -94,7 +93,6 @@
     "Depot",
     "DevRev",
     "Dialpad",
-    "DistroKid",
     "Distyl AI",
     "Docker",
     "Drata",
@@ -223,6 +221,7 @@
     "Netskope",
     "Nextiva",
     "Niantic Spatial",
+    "Nirvana",
     "Nitricity",
     "Notabene",
     "Notion",
@@ -514,7 +513,7 @@
     "Apiphani": "no-target-roles",
     "Apollo": "no-target-roles",
     "Apollo.io": "slug-unresolved",
-    "AppDirect": "listed",
+    "AppDirect": "no-target-roles",
     "AppWork Technologies": "slug-unresolved",
     "Applause Group": "slug-unresolved",
     "Applied Compute": "slug-unresolved",
@@ -1121,7 +1120,7 @@
     "Discord": "no-target-roles",
     "Diskover Data": "slug-unresolved",
     "Disqus": "slug-unresolved",
-    "DistroKid": "listed",
+    "DistroKid": "no-target-roles",
     "Distyl AI": "listed",
     "Ditto": "slug-unresolved",
     "Djamo": "slug-unresolved",
@@ -2150,7 +2149,7 @@
     "NimbleRx": "slug-unresolved",
     "Ninite": "slug-unresolved",
     "NinjaOne": "slug-unresolved",
-    "Nirvana": "no-target-roles",
+    "Nirvana": "listed",
     "Nisos Holdings": "slug-unresolved",
     "Nitricity": "listed",
     "Niural": "slug-unresolved",
@@ -3387,7 +3386,8 @@
     "zeroheight": "slug-unresolved"
   },
   "departed": {
-    "A24 Films": "no-target-roles"
+    "AppDirect": "no-target-roles",
+    "DistroKid": "no-target-roles"
   },
   "websites": {
     "with_website": 1928,
@@ -3410,8 +3410,8 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 111,
-    "United Kingdom": 243,
+    "India": 109,
+    "United Kingdom": 242,
     "Ireland": 54,
     "Germany": 88,
     "Netherlands": 45,
@@ -3429,7 +3429,7 @@
   "mca": {
     "records": 24102,
     "pulled": "2026-07-29",
-    "matched": 31,
+    "matched": 29,
     "held": [
       {
         "name": "6Sense",
@@ -3693,14 +3693,21 @@
         ]
       },
       {
-        "name": "Orca Security",
+        "name": "Nirvana",
         "confidence": "prefix",
         "candidates": [
           {
-            "cin": "U62099KA2025FTC201999",
-            "name": "ORCA SECURITY GLOBAL PRIVATE LIMITED",
-            "incorporated": "2025-04-25",
-            "address": "Clayworks South End, 1st Floor,,No. 38/C/23, Basavanagudi,Bangalore South,Bangalore,Karnataka,560004-India",
+            "cin": "U51100MH2015FTC264733",
+            "name": "NIRVANA DIGITAL STUDIOS PRIVATE LIMITED",
+            "incorporated": "2015-05-21",
+            "address": "B-30,1ST FLOOR, KIRAN VILLA   PEDDER ROAD,MUMBAI,Mumbai City,Maharashtra,400026-India",
+            "status": "Active"
+          },
+          {
+            "cin": "U62090UP2025FTC217785",
+            "name": "NIRVANA LAB INDIA PRIVATE LIMITED",
+            "incorporated": "2025-02-27",
+            "address": "A-05,DLF GARDEN CITY,Mohanlalganj,Lucknow,Uttar Pradesh,226301-India",
             "status": "Active"
           }
         ]
