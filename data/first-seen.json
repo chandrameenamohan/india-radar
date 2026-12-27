@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-26",
+  "snapshot": "2026-12-27",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -20311,6 +20311,23 @@
       "confirmed": [
         "https://job-boards.greenhouse.io/anthropic/jobs/5519906008",
         "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
+      ],
+      "unconfirmed": []
+    },
+    "2026-12-27": {
+      "confirmed": [
+        "https://job-boards.greenhouse.io/celonis/jobs/8243581003?gh_jid=8243581003",
+        "https://job-boards.greenhouse.io/celonis/jobs/8243582003?gh_jid=8243582003",
+        "https://job-boards.greenhouse.io/celonis/jobs/8243583003?gh_jid=8243583003",
+        "https://job-boards.greenhouse.io/celonis/jobs/8243584003?gh_jid=8243584003",
+        "https://job-boards.greenhouse.io/celonis/jobs/8243586003?gh_jid=8243586003",
+        "https://job-boards.greenhouse.io/celonis/jobs/8243587003?gh_jid=8243587003",
+        "https://job-boards.greenhouse.io/celonis/jobs/8243588003?gh_jid=8243588003",
+        "https://job-boards.greenhouse.io/celonis/jobs/8243589003?gh_jid=8243589003",
+        "https://job-boards.greenhouse.io/intercom/jobs/8508889",
+        "https://jobs.lever.co/nium/8add67c4-fa1f-4987-acf0-b424bebb6a05",
+        "https://orca.security/about/careers/6283241004?gh_jid=6283241004",
+        "https://www.axonius.com/company/careers/open-jobs?gh_jid=8227791003"
       ],
       "unconfirmed": []
     }
