@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-27",
+  "snapshot": "2026-12-29",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -209,7 +209,6 @@
     "Nash",
     "Neo4j",
     "Netskope",
-    "Nextiva",
     "Niantic Spatial",
     "Nirvana",
     "Nitricity",
@@ -20328,6 +20327,44 @@
         "https://jobs.lever.co/nium/8add67c4-fa1f-4987-acf0-b424bebb6a05",
         "https://orca.security/about/careers/6283241004?gh_jid=6283241004",
         "https://www.axonius.com/company/careers/open-jobs?gh_jid=8227791003"
+      ],
+      "unconfirmed": []
+    },
+    "2026-12-29": {
+      "confirmed": [
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=8910828002",
+        "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5020770101",
+        "https://job-boards.greenhouse.io/chainguard/jobs/4738976006",
+        "https://job-boards.greenhouse.io/flexport/jobs/8401594",
+        "https://job-boards.greenhouse.io/gleanwork/jobs/4767037005",
+        "https://job-boards.greenhouse.io/hackerrank/jobs/8517579",
+        "https://job-boards.greenhouse.io/okx/jobs/8243597003",
+        "https://job-boards.greenhouse.io/quince/jobs/5516798008",
+        "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754447005",
+        "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764211005",
+        "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767128005",
+        "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005",
+        "https://job-boards.greenhouse.io/tide/jobs/8237638003",
+        "https://jobs.ashbyhq.com/Ashby/5fa5ac40-ae29-4a5c-9a61-cc702fe4295d",
+        "https://jobs.ashbyhq.com/kraken.com/18e177ce-40e6-4a43-99d2-35d96f12c8a9",
+        "https://jobs.ashbyhq.com/legora/f82e126d-6eb3-4cdc-9adb-f98a67dfb817",
+        "https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b",
+        "https://jobs.ashbyhq.com/n8n/a443f3d2-a2e6-4cb6-a443-3e8bcf447776",
+        "https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9",
+        "https://jobs.ashbyhq.com/photoroom/0b858315-5ed3-4200-a398-f3638d1c4a04",
+        "https://jobs.ashbyhq.com/photoroom/73bf92ec-317c-4fb1-b964-1465958d9fc6",
+        "https://jobs.ashbyhq.com/photoroom/8ed0f597-bbc4-49ed-be93-8793e36b132c",
+        "https://jobs.ashbyhq.com/photoroom/d8d11cd1-5445-4d2a-bea9-654f1eb2914b",
+        "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e",
+        "https://jobs.ashbyhq.com/sarvam/c2e2e658-aa79-4805-a5ca-b33b9092b75b",
+        "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19",
+        "https://jobs.ashbyhq.com/satispay/ea6b0c86-3598-498f-beb3-e3b0897aa101",
+        "https://jobs.ashbyhq.com/trulioo/6e59ac13-99d8-461e-a107-f7c0fb520fd3",
+        "https://jobs.lever.co/airslate/65b92dec-8594-4b9e-afb0-59d79450f1ca",
+        "https://ripple.com/careers/all-jobs/job/8511562?gh_jid=8511562",
+        "https://stripe.com/jobs/search?gh_jid=8473601",
+        "https://stripe.com/jobs/search?gh_jid=8495249",
+        "https://www.druva.com/why-druva/explore/careers/jobs/8958152002/?gh_jid=8958152002"
       ],
       "unconfirmed": []
     }
