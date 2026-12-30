@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-29",
+  "snapshot": "2026-12-30",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -164,6 +164,7 @@
     "Komodo Health",
     "Kong",
     "Kpler",
+    "LanceDB",
     "LangChain",
     "Lattice",
     "LaunchDarkly",
@@ -20367,6 +20368,47 @@
         "https://www.druva.com/why-druva/explore/careers/jobs/8958152002/?gh_jid=8958152002"
       ],
       "unconfirmed": []
+    },
+    "2026-12-30": {
+      "confirmed": [
+        "https://boards.greenhouse.io/ivalua/jobs/8484230?gh_jid=8484230",
+        "https://job-boards.greenhouse.io/chainguard/jobs/4737470006",
+        "https://job-boards.greenhouse.io/gleanwork/jobs/4766480005",
+        "https://job-boards.greenhouse.io/grafanalabs/jobs/6308200004",
+        "https://job-boards.greenhouse.io/intercom/jobs/8511171",
+        "https://job-boards.greenhouse.io/intercom/jobs/8511181",
+        "https://job-boards.greenhouse.io/intercom/jobs/8511225",
+        "https://job-boards.greenhouse.io/intercom/jobs/8518046",
+        "https://job-boards.greenhouse.io/intercom/jobs/8518050",
+        "https://job-boards.greenhouse.io/intercom/jobs/8518056",
+        "https://job-boards.greenhouse.io/intercom/jobs/8521388",
+        "https://job-boards.greenhouse.io/okx/jobs/8244563003",
+        "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005",
+        "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005",
+        "https://job-boards.greenhouse.io/staffbase/jobs/9002004002",
+        "https://job-boards.greenhouse.io/staffbase/jobs/9002009002",
+        "https://job-boards.greenhouse.io/tide/jobs/8029933003",
+        "https://jobs.ashbyhq.com/bolna/a001799a-515e-4616-ab3e-ed2ffe66d71e",
+        "https://jobs.ashbyhq.com/kong/f5e3489e-3458-458d-8689-839bdc1f2cc3",
+        "https://jobs.ashbyhq.com/legora/aee9300a-6a7d-4cd3-84f6-dd09506a8bce",
+        "https://jobs.ashbyhq.com/legora/f91d5ed6-e449-40bd-a934-3459a64644fb",
+        "https://jobs.ashbyhq.com/legora/f9397a8d-3eaf-4e8c-a530-f08affa28057",
+        "https://jobs.ashbyhq.com/pennylane/2c67312b-7dc1-4fa1-bd40-9eddd26033c9",
+        "https://jobs.ashbyhq.com/pennylane/cb3355e9-590a-41b7-b989-a764b0727e5c",
+        "https://jobs.ashbyhq.com/pleo/5beda9a3-0466-43e5-a201-883eaa3a28a9",
+        "https://jobs.ashbyhq.com/qonto/42c6d7fe-93dd-4fa8-bb35-2a13c2433f35",
+        "https://jobs.ashbyhq.com/tem/4c643625-7ec6-4c22-ac37-c0a8ab27a854",
+        "https://jobs.ashbyhq.com/tem/6dc1b641-8887-4403-92d9-b90a45fd432c",
+        "https://jobs.ashbyhq.com/tem/be80be71-a06b-494a-ab1d-1e74600d2f75",
+        "https://jobs.ashbyhq.com/zilch/edb8d02f-b2d0-4f16-83a8-988839556c00",
+        "https://www.vectra.ai/about/jobs?gh_jid=8509068",
+        "https://www.vectra.ai/about/jobs?gh_jid=8521033"
+      ],
+      "unconfirmed": [
+        "https://jobs.ashbyhq.com/lancedb/b7c432d5-1501-41e7-bed2-647bca49aec1",
+        "https://jobs.ashbyhq.com/lancedb/be8a0e53-8e8e-4493-9e64-a91c0d330fbd",
+        "https://jobs.ashbyhq.com/lancedb/d72f807c-7d73-4356-8f49-4597293aa5ef"
+      ]
     }
   }
 }
