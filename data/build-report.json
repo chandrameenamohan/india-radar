@@ -3,8 +3,8 @@
   "checked": 779,
   "unchecked": 2247,
   "counts": {
-    "listed": 343,
-    "no-target-roles": 436,
+    "listed": 344,
+    "no-target-roles": 435,
     "slug-unresolved": 2225,
     "probe-failed": 0,
     "empty-board-unverified": 9,
@@ -270,6 +270,7 @@
     "Ripple",
     "Roboflow",
     "Rogo",
+    "Rollstack",
     "SOLIDROAD",
     "SambaNova Systems",
     "Sarvam",
@@ -2635,7 +2636,7 @@
     "Rogo": "listed",
     "Rokid": "slug-unresolved",
     "Rokt": "slug-unresolved",
-    "Rollstack": "no-target-roles",
+    "Rollstack": "listed",
     "RoofMarketplace": "slug-unresolved",
     "Roofstock": "no-target-roles",
     "Rootly": "slug-unresolved",
@@ -3406,13 +3407,13 @@
     "Insider": "Business Insider"
   },
   "countries": {
-    "India": 108,
-    "United Kingdom": 242,
+    "India": 109,
+    "United Kingdom": 243,
     "Ireland": 53,
     "Germany": 90,
-    "Netherlands": 46,
+    "Netherlands": 45,
     "France": 62,
-    "Spain": 66,
+    "Spain": 67,
     "Sweden": 31,
     "Denmark": 16,
     "Norway": 9,
@@ -3704,6 +3705,19 @@
             "name": "NIRVANA LAB INDIA PRIVATE LIMITED",
             "incorporated": "2025-02-27",
             "address": "A-05,DLF GARDEN CITY,Mohanlalganj,Lucknow,Uttar Pradesh,226301-India",
+            "status": "Active"
+          }
+        ]
+      },
+      {
+        "name": "Orca Security",
+        "confidence": "prefix",
+        "candidates": [
+          {
+            "cin": "U62099KA2025FTC201999",
+            "name": "ORCA SECURITY GLOBAL PRIVATE LIMITED",
+            "incorporated": "2025-04-25",
+            "address": "Clayworks South End, 1st Floor,,No. 38/C/23, Basavanagudi,Bangalore South,Bangalore,Karnataka,560004-India",
             "status": "Active"
           }
         ]
