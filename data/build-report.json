@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 779,
-  "unchecked": 2247,
+  "checked": 778,
+  "unchecked": 2248,
   "counts": {
     "listed": 344,
-    "no-target-roles": 435,
-    "slug-unresolved": 2225,
+    "no-target-roles": 434,
+    "slug-unresolved": 2226,
     "probe-failed": 0,
     "empty-board-unverified": 9,
     "not-qualified": 0,
@@ -1276,7 +1276,7 @@
     "FINNY AI": "slug-unresolved",
     "FINSTER AI": "slug-unresolved",
     "FLOWER CO.": "slug-unresolved",
-    "FOSSA": "no-target-roles",
+    "FOSSA": "slug-unresolved",
     "FUTURA": "slug-unresolved",
     "Fable Security": "no-target-roles",
     "Fabric8Labs": "slug-unresolved",
@@ -3389,7 +3389,7 @@
   "websites": {
     "with_website": 1928,
     "slug_unresolved_with_website": 1227,
-    "slug_unresolved_without_website": 998
+    "slug_unresolved_without_website": 999
   },
   "shared_boards": {
     "Bright": "BrightAI",
@@ -3412,13 +3412,13 @@
     "Ireland": 53,
     "Germany": 90,
     "Netherlands": 45,
-    "France": 62,
+    "France": 61,
     "Spain": 67,
     "Sweden": 31,
     "Denmark": 16,
     "Norway": 9,
     "Finland": 10,
-    "Japan": 65,
+    "Japan": 64,
     "Singapore": 71,
     "Australia": 83,
     "New Zealand": 4

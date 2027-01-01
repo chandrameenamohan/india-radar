@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2026-12-31",
+  "snapshot": "2027-01-01",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -20445,6 +20445,24 @@
         "https://jobs.ashbyhq.com/rollstack/66a99f3e-9489-473d-a5ce-0b4f5d2e079c",
         "https://jobs.ashbyhq.com/rollstack/ce139659-7865-4234-9ed1-4e565db43800"
       ]
+    },
+    "2027-01-01": {
+      "confirmed": [
+        "https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002",
+        "https://job-boards.greenhouse.io/alphasense/jobs/9004318002",
+        "https://job-boards.greenhouse.io/alphasense/jobs/9004319002",
+        "https://job-boards.greenhouse.io/coherehealth/jobs/8232377003",
+        "https://job-boards.greenhouse.io/grafanalabs/jobs/6116456004",
+        "https://job-boards.greenhouse.io/okx/jobs/8247105003",
+        "https://jobs.ashbyhq.com/Snyk/8459d7d4-150a-4a32-bf7a-b718504faf27",
+        "https://jobs.ashbyhq.com/kraken.com/70a3dbfe-1f52-478b-b4c2-394ed6aa5429",
+        "https://jobs.ashbyhq.com/satispay/f882aff6-1eac-484c-8b07-e22981d07325",
+        "https://jobs.ashbyhq.com/tem/7e778836-c8b7-4e20-b937-9356909a56c3",
+        "https://jobs.ashbyhq.com/tem/ab2a7f41-aab9-4124-8a3e-04b5be872d58",
+        "https://n26.com/en-eu/careers/positions/8500585?gh_jid=8500585",
+        "https://www.crossriver.com/greenhouse?gh_jid=8247420003"
+      ],
+      "unconfirmed": []
     }
   }
 }
