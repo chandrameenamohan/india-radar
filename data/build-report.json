@@ -1,11 +1,11 @@
 {
   "corpus_size": 3026,
-  "checked": 778,
-  "unchecked": 2248,
+  "checked": 777,
+  "unchecked": 2249,
   "counts": {
     "listed": 344,
-    "no-target-roles": 434,
-    "slug-unresolved": 2226,
+    "no-target-roles": 433,
+    "slug-unresolved": 2227,
     "probe-failed": 0,
     "empty-board-unverified": 9,
     "not-qualified": 0,
@@ -1740,7 +1740,7 @@
     "Kable": "slug-unresolved",
     "Kajabi": "slug-unresolved",
     "Kalibrr": "slug-unresolved",
-    "Kalshi": "no-target-roles",
+    "Kalshi": "slug-unresolved",
     "Kamion": "slug-unresolved",
     "Karat": "listed",
     "Karat Financial": "slug-unresolved",
@@ -3388,7 +3388,7 @@
   "departed": {},
   "websites": {
     "with_website": 1928,
-    "slug_unresolved_with_website": 1227,
+    "slug_unresolved_with_website": 1228,
     "slug_unresolved_without_website": 999
   },
   "shared_boards": {

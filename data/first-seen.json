@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot": "2027-01-01",
+  "snapshot": "2027-01-02",
   "note": "first_seen is the snapshot date a role's URL first appeared in a build. A role is confirmed only where its company's board was read on the previous snapshot AND on this one \u2014 both sides genuinely observed. Everything else is unconfirmed: we saw it for the first time, which is not the same as it being new. Only confirmed roles may be called new.",
   "observed": [
     "1Password",
@@ -20461,6 +20461,21 @@
         "https://jobs.ashbyhq.com/tem/ab2a7f41-aab9-4124-8a3e-04b5be872d58",
         "https://n26.com/en-eu/careers/positions/8500585?gh_jid=8500585",
         "https://www.crossriver.com/greenhouse?gh_jid=8247420003"
+      ],
+      "unconfirmed": []
+    },
+    "2027-01-02": {
+      "confirmed": [
+        "https://avathon.com/company/careers-job-listing/?gh_jid=4767763005",
+        "https://avathon.com/company/careers-job-listing/?gh_jid=4767764005",
+        "https://avathon.com/company/careers-job-listing/?gh_jid=4767765005",
+        "https://avathon.com/company/careers-job-listing/?gh_jid=4767766005",
+        "https://avathon.com/company/careers-job-listing/?gh_jid=4767767005",
+        "https://avathon.com/company/careers-job-listing/?gh_jid=4767768005",
+        "https://avathon.com/company/careers-job-listing/?gh_jid=4767769005",
+        "https://jobs.ashbyhq.com/Pear-VC/2a7c03f0-0a74-4d74-9f71-3ee1aea0834e",
+        "https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440",
+        "https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740"
       ],
       "unconfirmed": []
     }

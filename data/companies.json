@@ -1,10 +1,10 @@
 {
   "schema_version": 10,
-  "snapshot": "2027-01-01",
+  "snapshot": "2027-01-02",
   "integrity": {
     "corpus_size": 3026,
-    "checked": 778,
-    "unchecked": 2248
+    "checked": 777,
+    "unchecked": 2249
   },
   "companies": [
     {
@@ -1746,12 +1746,12 @@
         },
         {
           "title": "Director, Engineering, AI Search",
-          "url": "https://job-boards.greenhouse.io/algolia/jobs/6078955004",
+          "url": "https://job-boards.greenhouse.io/algolia/jobs/6234808004",
           "locations": [
-            "Paris, France"
+            "London, England"
           ],
           "countries": [
-            "France"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "R&D",
@@ -1760,12 +1760,12 @@
         },
         {
           "title": "Director, Engineering, AI Search",
-          "url": "https://job-boards.greenhouse.io/algolia/jobs/6234808004",
+          "url": "https://job-boards.greenhouse.io/algolia/jobs/6078955004",
           "locations": [
-            "London, England"
+            "Paris, France"
           ],
           "countries": [
-            "United Kingdom"
+            "France"
           ],
           "workplace": null,
           "department": "R&D",
@@ -1780,20 +1780,6 @@
           ],
           "countries": [
             "Netherlands"
-          ],
-          "workplace": "remote",
-          "department": "Direct Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Enterprise Account Executive, DACH",
-          "url": "https://job-boards.greenhouse.io/algolia/jobs/6288718004",
-          "locations": [
-            "Remote - France"
-          ],
-          "countries": [
-            "France"
           ],
           "workplace": "remote",
           "department": "Direct Sales",
@@ -1829,6 +1815,20 @@
           "hire_from_abroad": "unknown"
         },
         {
+          "title": "Enterprise Account Executive, DACH",
+          "url": "https://job-boards.greenhouse.io/algolia/jobs/6288718004",
+          "locations": [
+            "Remote - France"
+          ],
+          "countries": [
+            "France"
+          ],
+          "workplace": "remote",
+          "department": "Direct Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
           "title": "Principal Software Engineer, Frontend Experiences",
           "url": "https://job-boards.greenhouse.io/algolia/jobs/6185779004",
           "locations": [
@@ -1844,12 +1844,12 @@
         },
         {
           "title": "Senior Partner Manager - Italy, Spain and The Netherlands",
-          "url": "https://job-boards.greenhouse.io/algolia/jobs/6200980004",
+          "url": "https://job-boards.greenhouse.io/algolia/jobs/6200979004",
           "locations": [
-            "Paris, France"
+            "London, England"
           ],
           "countries": [
-            "France"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Partners & Alliances",
@@ -1858,12 +1858,12 @@
         },
         {
           "title": "Senior Partner Manager - Italy, Spain and The Netherlands",
-          "url": "https://job-boards.greenhouse.io/algolia/jobs/6200979004",
+          "url": "https://job-boards.greenhouse.io/algolia/jobs/6200980004",
           "locations": [
-            "London, England"
+            "Paris, France"
           ],
           "countries": [
-            "United Kingdom"
+            "France"
           ],
           "workplace": null,
           "department": "Partners & Alliances",
@@ -3833,6 +3833,20 @@
         },
         {
           "title": "Applied AI Architect",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+          "locations": [
+            "Mumbai, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Applied AI",
+          "visa": "yes",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Applied AI Architect",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509643008",
           "locations": [
             "Tokyo, Japan"
@@ -3860,10 +3874,10 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Applied AI Architect",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5424310008",
+          "title": "Applied AI Architect, Beneficial Deployment",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
           "locations": [
-            "Mumbai, India"
+            "Bangalore, India"
           ],
           "countries": [
             "India"
@@ -3881,20 +3895,6 @@
           ],
           "countries": [
             "Australia"
-          ],
-          "workplace": null,
-          "department": "Applied AI",
-          "visa": "yes",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Applied AI Architect, Beneficial Deployment",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5486776008",
-          "locations": [
-            "Bangalore, India"
-          ],
-          "countries": [
-            "India"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -4001,12 +4001,12 @@
         },
         {
           "title": "Applied AI Architect, Industries",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
           "locations": [
-            "London, UK"
+            "Paris, France"
           ],
           "countries": [
-            "United Kingdom"
+            "France"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -4015,12 +4015,12 @@
         },
         {
           "title": "Applied AI Architect, Industries",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5482967008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502013008",
           "locations": [
-            "Paris, France"
+            "London, UK"
           ],
           "countries": [
-            "France"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -4071,12 +4071,12 @@
         },
         {
           "title": "Applied AI Architect, Partnerships",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
           "locations": [
-            "London, UK"
+            "Sydney, Australia"
           ],
           "countries": [
-            "United Kingdom"
+            "Australia"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -4099,12 +4099,12 @@
         },
         {
           "title": "Applied AI Architect, Partnerships",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472677008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432583008",
           "locations": [
-            "Sydney, Australia"
+            "London, UK"
           ],
           "countries": [
-            "Australia"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Applied AI",
@@ -5149,20 +5149,6 @@
         },
         {
           "title": "Regional Research Economist, Economic Research",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
-          "locations": [
-            "Sydney, Australia"
-          ],
-          "countries": [
-            "Australia"
-          ],
-          "workplace": null,
-          "department": "Public Benefit",
-          "visa": "yes",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Regional Research Economist, Economic Research",
           "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231200008",
           "locations": [
             "London, UK"
@@ -5177,12 +5163,26 @@
         },
         {
           "title": "Regional Research Economist, Economic Research",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460515008",
           "locations": [
-            "Singapore"
+            "Sydney, Australia"
           ],
           "countries": [
-            "Singapore"
+            "Australia"
+          ],
+          "workplace": null,
+          "department": "Public Benefit",
+          "visa": "yes",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Regional Research Economist, Economic Research",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
+          "locations": [
+            "Tokyo, Japan"
+          ],
+          "countries": [
+            "Japan"
           ],
           "workplace": null,
           "department": "Public Benefit",
@@ -5205,12 +5205,12 @@
         },
         {
           "title": "Regional Research Economist, Economic Research",
-          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460521008",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5231205008",
           "locations": [
-            "Tokyo, Japan"
+            "Singapore"
           ],
           "countries": [
-            "Japan"
+            "Singapore"
           ],
           "workplace": null,
           "department": "Public Benefit",
@@ -10455,7 +10455,7 @@
         },
         {
           "title": "Regional Sales Director",
-          "url": "https://www.catonetworks.com/careers/careers-post/4988956101?gh_jid=4988956101",
+          "url": "https://www.catonetworks.com/careers/careers-post/5075196101?gh_jid=5075196101",
           "locations": [
             "Hamburg, Hamburg, Germany"
           ],
@@ -10469,7 +10469,7 @@
         },
         {
           "title": "Regional Sales Director",
-          "url": "https://www.catonetworks.com/careers/careers-post/5075196101?gh_jid=5075196101",
+          "url": "https://www.catonetworks.com/careers/careers-post/4988956101?gh_jid=4988956101",
           "locations": [
             "Hamburg, Hamburg, Germany"
           ],
@@ -16165,20 +16165,6 @@
       "roles": [
         {
           "title": "DACH Senior Solution Engineer (f/m/d)",
-          "url": "https://job-boards.greenhouse.io/contentful/jobs/8327853",
-          "locations": [
-            "Munich, Bavaria, Germany"
-          ],
-          "countries": [
-            "Germany"
-          ],
-          "workplace": null,
-          "department": "Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "DACH Senior Solution Engineer (f/m/d)",
           "url": "https://job-boards.greenhouse.io/contentful/jobs/8209860",
           "locations": [
             "London, England, United Kingdom"
@@ -16192,69 +16178,13 @@
           "hire_from_abroad": "unknown"
         },
         {
-          "title": "Enterprise Account Executive - DACH (f/m/d)",
-          "url": "https://job-boards.greenhouse.io/contentful/jobs/8193675",
-          "locations": [
-            "London, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Enterprise Account Executive DACH (f/m/d)",
-          "url": "https://job-boards.greenhouse.io/contentful/jobs/8330477",
+          "title": "DACH Senior Solution Engineer (f/m/d)",
+          "url": "https://job-boards.greenhouse.io/contentful/jobs/8327853",
           "locations": [
             "Munich, Bavaria, Germany"
           ],
           "countries": [
             "Germany"
-          ],
-          "workplace": null,
-          "department": "Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Enterprise Account Executive - French (f/h/x)",
-          "url": "https://job-boards.greenhouse.io/contentful/jobs/8330428",
-          "locations": [
-            "Paris, France"
-          ],
-          "countries": [
-            "France"
-          ],
-          "workplace": null,
-          "department": "Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Enterprise Account Executive - German Speaking (f/m/d)",
-          "url": "https://job-boards.greenhouse.io/contentful/jobs/8197219",
-          "locations": [
-            "London, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Enterprise Account Executive UKI (f/m/d)",
-          "url": "https://job-boards.greenhouse.io/contentful/jobs/8330490",
-          "locations": [
-            "London, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
           ],
           "workplace": null,
           "department": "Sales",
@@ -16305,12 +16235,12 @@
         },
         {
           "title": "Mid Market Account Executive - France (f/m/d)",
-          "url": "https://job-boards.greenhouse.io/contentful/jobs/8197036",
+          "url": "https://job-boards.greenhouse.io/contentful/jobs/8193736",
           "locations": [
-            "Paris, France"
+            "London, England, United Kingdom"
           ],
           "countries": [
-            "France"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "Sales",
@@ -16319,12 +16249,12 @@
         },
         {
           "title": "Mid Market Account Executive - France (f/m/d)",
-          "url": "https://job-boards.greenhouse.io/contentful/jobs/8193736",
+          "url": "https://job-boards.greenhouse.io/contentful/jobs/8197036",
           "locations": [
-            "London, England, United Kingdom"
+            "Paris, France"
           ],
           "countries": [
-            "United Kingdom"
+            "France"
           ],
           "workplace": null,
           "department": "Sales",
@@ -17295,20 +17225,6 @@
           ],
           "workplace": "remote",
           "department": "Customer Experience",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Senior Software Engineer (Cloud API)",
-          "url": "https://jobs.ashbyhq.com/Cyberhaven/c10007e9-2f9d-4901-8726-435742e658d3",
-          "locations": [
-            "Bangalore"
-          ],
-          "countries": [
-            "India"
-          ],
-          "workplace": "hybrid",
-          "department": "Development",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -29727,12 +29643,12 @@
         },
         {
           "title": "Commercial Account Executive",
-          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4766480005",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765721005",
           "locations": [
-            "Amsterdam, Netherlands"
+            "Sydney, Australia"
           ],
           "countries": [
-            "Netherlands"
+            "Australia"
           ],
           "workplace": null,
           "department": "507 Account Executives",
@@ -29741,12 +29657,12 @@
         },
         {
           "title": "Commercial Account Executive",
-          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765721005",
+          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4766480005",
           "locations": [
-            "Sydney, Australia"
+            "Amsterdam, Netherlands"
           ],
           "countries": [
-            "Australia"
+            "Netherlands"
           ],
           "workplace": null,
           "department": "507 Account Executives",
@@ -29946,20 +29862,6 @@
           ],
           "workplace": null,
           "department": "Support",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Solutions Engineer (EMEA Shift)",
-          "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4747460005",
-          "locations": [
-            "Bangalore, India"
-          ],
-          "countries": [
-            "India"
-          ],
-          "workplace": null,
-          "department": "503 Solutions Engineering",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         }
@@ -53626,6 +53528,34 @@
           ],
           "workplace": null,
           "department": "Marketing",
+          "visa": "unknown",
+          "hire_from_abroad": "yes"
+        },
+        {
+          "title": "Senior Product Manager - Screening & Alerts Platform",
+          "url": "https://n26.com/en-eu/careers/positions/8523740?gh_jid=8523740",
+          "locations": [
+            "Barcelona"
+          ],
+          "countries": [
+            "Spain"
+          ],
+          "workplace": null,
+          "department": "Product - Customer Risk Lifecycle",
+          "visa": "unknown",
+          "hire_from_abroad": "yes"
+        },
+        {
+          "title": "Senior Product Manager - Screening & Alerts Platform",
+          "url": "https://n26.com/en-eu/careers/positions/8500440?gh_jid=8500440",
+          "locations": [
+            "Berlin"
+          ],
+          "countries": [
+            "Germany"
+          ],
+          "workplace": null,
+          "department": "Product - Customer Risk Lifecycle",
           "visa": "unknown",
           "hire_from_abroad": "yes"
         },
@@ -77353,6 +77283,76 @@
       "slug": "avathon",
       "roles": [
         {
+          "title": "AI Engineer, Data Foundation",
+          "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767763005",
+          "locations": [
+            "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Forward Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "AI Engineer, Manufacturing Intelligence",
+          "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767768005",
+          "locations": [
+            "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "AI Engineer (SLM)",
+          "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4691970005",
+          "locations": [
+            "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "AI Engineer, Spares Planning",
+          "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767765005",
+          "locations": [
+            "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "AI Scientist, Spares Planning",
+          "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767766005",
+          "locations": [
+            "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
           "title": "Brand Designer",
           "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4755752005",
           "locations": [
@@ -77363,6 +77363,34 @@
           ],
           "workplace": null,
           "department": "Marketing",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Cloud Ops Lead (India)",
+          "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767769005",
+          "locations": [
+            "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Design Lead, Manufacturing Intelligence",
+          "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767767005",
+          "locations": [
+            "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Forward Engineering",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -77381,6 +77409,34 @@
           "hire_from_abroad": "unknown"
         },
         {
+          "title": "Engineering Lead (SCM Planning) - Product Engineering",
+          "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4714155005",
+          "locations": [
+            "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Forward Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Engineering Lead, Sourcing Strategy & Material Cost",
+          "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4767764005",
+          "locations": [
+            "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Engineering",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
           "title": "Sales Force Administrator",
           "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4736153005",
           "locations": [
@@ -77391,6 +77447,20 @@
           ],
           "workplace": null,
           "department": "Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Senior Engineer - Computational Knowledge Graph",
+          "url": "https://avathon.com/company/careers-job-listing/?gh_jid=4714150005",
+          "locations": [
+            "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Engineering",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -77731,6 +77801,20 @@
           ],
           "workplace": "remote",
           "department": "Phaselab",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Growth Marketer (India)",
+          "url": "https://jobs.ashbyhq.com/Pear-VC/2a7c03f0-0a74-4d74-9f71-3ee1aea0834e",
+          "locations": [
+            "Bangalore"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Optexity",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         }
@@ -79425,12 +79509,12 @@
         },
         {
           "title": "Customer Success Manager (French-speaking)",
-          "url": "https://stripe.com/jobs/search?gh_jid=8469387",
+          "url": "https://stripe.com/jobs/search?gh_jid=8469389",
           "locations": [
-            "London"
+            "Dublin"
           ],
           "countries": [
-            "United Kingdom"
+            "Ireland"
           ],
           "workplace": null,
           "department": "1340 Customer Success Management",
@@ -79439,12 +79523,12 @@
         },
         {
           "title": "Customer Success Manager (French-speaking)",
-          "url": "https://stripe.com/jobs/search?gh_jid=8469389",
+          "url": "https://stripe.com/jobs/search?gh_jid=8469387",
           "locations": [
-            "Dublin"
+            "London"
           ],
           "countries": [
-            "Ireland"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "1340 Customer Success Management",
@@ -79537,13 +79621,12 @@
         },
         {
           "title": "Deal Strategist",
-          "url": "https://stripe.com/jobs/search?gh_jid=8396168",
+          "url": "https://stripe.com/jobs/search?gh_jid=8473601",
           "locations": [
-            "Dublin/London"
+            "Singapore"
           ],
           "countries": [
-            "United Kingdom",
-            "Ireland"
+            "Singapore"
           ],
           "workplace": null,
           "department": "1510 Global Business Services",
@@ -79552,12 +79635,13 @@
         },
         {
           "title": "Deal Strategist",
-          "url": "https://stripe.com/jobs/search?gh_jid=8473601",
+          "url": "https://stripe.com/jobs/search?gh_jid=8396168",
           "locations": [
-            "Singapore"
+            "Dublin/London"
           ],
           "countries": [
-            "Singapore"
+            "United Kingdom",
+            "Ireland"
           ],
           "workplace": null,
           "department": "1510 Global Business Services",
@@ -79749,12 +79833,12 @@
         },
         {
           "title": "Enterprise Account Executive - Grower",
-          "url": "https://stripe.com/jobs/search?gh_jid=8330789",
+          "url": "https://stripe.com/jobs/search?gh_jid=8336023",
           "locations": [
-            "Auckland, New Zealand"
+            "Sydney Or Melbourne"
           ],
           "countries": [
-            "New Zealand"
+            "Australia"
           ],
           "workplace": null,
           "department": "1195 Account Executives (APAC)",
@@ -79763,12 +79847,12 @@
         },
         {
           "title": "Enterprise Account Executive - Grower",
-          "url": "https://stripe.com/jobs/search?gh_jid=8336023",
+          "url": "https://stripe.com/jobs/search?gh_jid=8330789",
           "locations": [
-            "Sydney Or Melbourne"
+            "Auckland, New Zealand"
           ],
           "countries": [
-            "Australia"
+            "New Zealand"
           ],
           "workplace": null,
           "department": "1195 Account Executives (APAC)",
@@ -79987,20 +80071,6 @@
         },
         {
           "title": "Fraud Strategist",
-          "url": "https://stripe.com/jobs/search?gh_jid=8477968",
-          "locations": [
-            "London"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "3134 Fraud Risk Strategy",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Fraud Strategist",
           "url": "https://stripe.com/jobs/search?gh_jid=8195058",
           "locations": [
             "Singapore"
@@ -80010,6 +80080,20 @@
           ],
           "workplace": null,
           "department": "3130 Credit Risk Strategy",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Fraud Strategist",
+          "url": "https://stripe.com/jobs/search?gh_jid=8477968",
+          "locations": [
+            "London"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "3134 Fraud Risk Strategy",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -80341,20 +80425,6 @@
         },
         {
           "title": "Integration Reliability Engineer, Technical Operations",
-          "url": "https://stripe.com/jobs/search?gh_jid=8186445",
-          "locations": [
-            "Singapore"
-          ],
-          "countries": [
-            "Singapore"
-          ],
-          "workplace": null,
-          "department": "8548 Payins - Eng",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Integration Reliability Engineer, Technical Operations",
           "url": "https://stripe.com/jobs/search?gh_jid=8282171",
           "locations": [
             "Singapore"
@@ -80364,6 +80434,20 @@
           ],
           "workplace": null,
           "department": "8278 MaaS APAC",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Integration Reliability Engineer, Technical Operations",
+          "url": "https://stripe.com/jobs/search?gh_jid=8186445",
+          "locations": [
+            "Singapore"
+          ],
+          "countries": [
+            "Singapore"
+          ],
+          "workplace": null,
+          "department": "8548 Payins - Eng",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -80721,12 +80805,12 @@
         },
         {
           "title": "Payments Performance Strategist",
-          "url": "https://stripe.com/jobs/search?gh_jid=8405746",
+          "url": "https://stripe.com/jobs/search?gh_jid=8405752",
           "locations": [
-            "Dublin"
+            "London"
           ],
           "countries": [
-            "Ireland"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "1342 Payment Performance",
@@ -80735,12 +80819,12 @@
         },
         {
           "title": "Payments Performance Strategist",
-          "url": "https://stripe.com/jobs/search?gh_jid=8405752",
+          "url": "https://stripe.com/jobs/search?gh_jid=8405746",
           "locations": [
-            "London"
+            "Dublin"
           ],
           "countries": [
-            "United Kingdom"
+            "Ireland"
           ],
           "workplace": null,
           "department": "1342 Payment Performance",
@@ -81324,9 +81408,9 @@
         },
         {
           "title": "SDC Recruiter",
-          "url": "https://stripe.com/jobs/search?gh_jid=8237526",
+          "url": "https://stripe.com/jobs/search?gh_jid=8288879",
           "locations": [
-            "Bengaluru"
+            "Bangalore"
           ],
           "countries": [
             "India"
@@ -81338,9 +81422,9 @@
         },
         {
           "title": "SDC Recruiter",
-          "url": "https://stripe.com/jobs/search?gh_jid=8288879",
+          "url": "https://stripe.com/jobs/search?gh_jid=8237526",
           "locations": [
-            "Bangalore"
+            "Bengaluru"
           ],
           "countries": [
             "India"
@@ -81492,12 +81576,12 @@
         },
         {
           "title": "Software Engineer, Intern",
-          "url": "https://stripe.com/jobs/search?gh_jid=8130883",
+          "url": "https://stripe.com/jobs/search?gh_jid=8130867",
           "locations": [
-            "Singapore"
+            "London"
           ],
           "countries": [
-            "Singapore"
+            "United Kingdom"
           ],
           "workplace": null,
           "department": "5112 General University",
@@ -81506,12 +81590,12 @@
         },
         {
           "title": "Software Engineer, Intern",
-          "url": "https://stripe.com/jobs/search?gh_jid=8130867",
+          "url": "https://stripe.com/jobs/search?gh_jid=8130883",
           "locations": [
-            "London"
+            "Singapore"
           ],
           "countries": [
-            "United Kingdom"
+            "Singapore"
           ],
           "workplace": null,
           "department": "5112 General University",
@@ -81898,20 +81982,6 @@
         },
         {
           "title": "Staff Security Engineer, Abuse Control",
-          "url": "https://stripe.com/jobs/search?gh_jid=8356917",
-          "locations": [
-            "Barcelona"
-          ],
-          "countries": [
-            "Spain"
-          ],
-          "workplace": null,
-          "department": "8611 Security Analytics",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Staff Security Engineer, Abuse Control",
           "url": "https://stripe.com/jobs/search?gh_jid=8174963",
           "locations": [
             "Dublin"
@@ -81946,6 +82016,20 @@
           ],
           "countries": [
             "Germany"
+          ],
+          "workplace": null,
+          "department": "8611 Security Analytics",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Staff Security Engineer, Abuse Control",
+          "url": "https://stripe.com/jobs/search?gh_jid=8356917",
+          "locations": [
+            "Barcelona"
+          ],
+          "countries": [
+            "Spain"
           ],
           "workplace": null,
           "department": "8611 Security Analytics",
@@ -84108,9 +84192,23 @@
         },
         {
           "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8905985002?gh_jid=8905985002",
+          "url": "https://sumup.com/careers/positions/8902360002?gh_jid=8902360002",
           "locations": [
-            "Newcastle upon Tyne, England, United Kingdom"
+            "Middlesbrough, England, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8905986002?gh_jid=8905986002",
+          "locations": [
+            "Durham, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -84136,9 +84234,23 @@
         },
         {
           "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8493802002?gh_jid=8493802002",
+          "url": "https://sumup.com/careers/positions/8973948002?gh_jid=8973948002",
           "locations": [
-            "London, England, United Kingdom"
+            "Stirling, Scotland, United Kingdom"
+          ],
+          "countries": [
+            "United Kingdom"
+          ],
+          "workplace": null,
+          "department": "Field Sales",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Field Sales Executive",
+          "url": "https://sumup.com/careers/positions/8905985002?gh_jid=8905985002",
+          "locations": [
+            "Newcastle upon Tyne, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -84178,37 +84290,9 @@
         },
         {
           "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8905986002?gh_jid=8905986002",
+          "url": "https://sumup.com/careers/positions/8493802002?gh_jid=8493802002",
           "locations": [
-            "Durham, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8902360002?gh_jid=8902360002",
-          "locations": [
-            "Middlesbrough, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "Field Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Field Sales Executive",
-          "url": "https://sumup.com/careers/positions/8973948002?gh_jid=8973948002",
-          "locations": [
-            "Stirling, Scotland, United Kingdom"
+            "London, England, United Kingdom"
           ],
           "countries": [
             "United Kingdom"
@@ -84663,20 +84747,6 @@
           ],
           "workplace": null,
           "department": "Direct Sales",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Senior Partnerships Marketing Manager (B2C)",
-          "url": "https://sumup.com/careers/positions/8996630002?gh_jid=8996630002",
-          "locations": [
-            "London, England, United Kingdom"
-          ],
-          "countries": [
-            "United Kingdom"
-          ],
-          "workplace": null,
-          "department": "General Marketing",
           "visa": "unknown",
           "hire_from_abroad": "unknown"
         },
@@ -88984,20 +89054,6 @@
         },
         {
           "title": "Forward Deployed Engineer",
-          "url": "https://job-boards.greenhouse.io/turing/jobs/6301629004",
-          "locations": [
-            "Gurugram, Haryana, India"
-          ],
-          "countries": [
-            "India"
-          ],
-          "workplace": null,
-          "department": "Enterprise AI",
-          "visa": "unknown",
-          "hire_from_abroad": "unknown"
-        },
-        {
-          "title": "Forward Deployed Engineer",
           "url": "https://job-boards.greenhouse.io/turing/jobs/6301666004",
           "locations": [
             "Mumbai, Maharashtra, India"
@@ -89015,6 +89071,20 @@
           "url": "https://job-boards.greenhouse.io/turing/jobs/6192725004",
           "locations": [
             "Bengaluru, Karnataka, India"
+          ],
+          "countries": [
+            "India"
+          ],
+          "workplace": null,
+          "department": "Enterprise AI",
+          "visa": "unknown",
+          "hire_from_abroad": "unknown"
+        },
+        {
+          "title": "Forward Deployed Engineer",
+          "url": "https://job-boards.greenhouse.io/turing/jobs/6301629004",
+          "locations": [
+            "Gurugram, Haryana, India"
           ],
           "countries": [
             "India"
